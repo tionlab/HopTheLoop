@@ -1,0 +1,635 @@
+{
+ "slime_g": {
+  "name": "초록 슬라임",
+  "region": "field",
+  "level": 1,
+  "size": 44,
+  "boss": false,
+  "hp": 68,
+  "atk": 2,
+  "exp": 19,
+  "coin": 2,
+  "drops": [
+   {
+    "item": "jelly_g",
+    "chance": 0.6
+   }
+  ],
+  "sheet": "monsters/slime_g.png",
+  "atlas": "monsters/slime_g.json"
+ },
+ "tumble": {
+  "name": "풀뭉치",
+  "region": "field",
+  "level": 3,
+  "size": 46,
+  "boss": false,
+  "hp": 124,
+  "atk": 2,
+  "exp": 33,
+  "coin": 4,
+  "drops": [
+   {
+    "item": "grass_seed",
+    "chance": 0.6
+   },
+   {
+    "item": "weed_fiber",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/tumble.png",
+  "atlas": "monsters/tumble.json"
+ },
+ "mouse": {
+  "name": "밭쥐 도둑",
+  "region": "field",
+  "level": 5,
+  "size": 46,
+  "boss": false,
+  "hp": 180,
+  "atk": 3,
+  "exp": 47,
+  "coin": 6,
+  "drops": [
+   {
+    "item": "acorn",
+    "chance": 0.6
+   },
+   {
+    "item": "carrot",
+    "chance": 0.4
+   }
+  ],
+  "sheet": "monsters/mouse.png",
+  "atlas": "monsters/mouse.json"
+ },
+ "bee": {
+  "name": "화난 벌",
+  "region": "field",
+  "level": 7,
+  "size": 44,
+  "boss": false,
+  "hp": 236,
+  "atk": 3,
+  "exp": 61,
+  "coin": 8,
+  "drops": [
+   {
+    "item": "bee_fluff",
+    "chance": 0.6
+   },
+   {
+    "item": "honey",
+    "chance": 0.15
+   }
+  ],
+  "sheet": "monsters/bee.png",
+  "atlas": "monsters/bee.json"
+ },
+ "king_slime": {
+  "name": "왕 슬라임",
+  "region": "field",
+  "level": 10,
+  "size": 130,
+  "boss": true,
+  "hp": 3840,
+  "atk": 5,
+  "exp": 2460,
+  "coin": 440,
+  "drops": [
+   {
+    "item": "king_jelly",
+    "chance": 1
+   }
+  ],
+  "sheet": "monsters/king_slime.png",
+  "atlas": "monsters/king_slime.json"
+ },
+ "slime_p": {
+  "name": "보라 슬라임",
+  "region": "forest",
+  "level": 10,
+  "size": 46,
+  "boss": false,
+  "hp": 320,
+  "atk": 3,
+  "exp": 82,
+  "coin": 11,
+  "drops": [
+   {
+    "item": "jelly_p",
+    "chance": 0.6
+   }
+  ],
+  "sheet": "monsters/slime_p.png",
+  "atlas": "monsters/slime_p.json"
+ },
+ "shroom": {
+  "name": "독버섯 꼬마",
+  "region": "forest",
+  "level": 12,
+  "size": 48,
+  "boss": false,
+  "hp": 376,
+  "atk": 3,
+  "exp": 96,
+  "coin": 13,
+  "drops": [
+   {
+    "item": "spore",
+    "chance": 0.5
+   },
+   {
+    "item": "mushroom",
+    "chance": 0.4
+   }
+  ],
+  "sheet": "monsters/shroom.png",
+  "atlas": "monsters/shroom.json"
+ },
+ "vine": {
+  "name": "가시 덩굴",
+  "region": "forest",
+  "level": 14,
+  "size": 54,
+  "boss": false,
+  "hp": 432,
+  "atk": 4,
+  "exp": 110,
+  "coin": 15,
+  "drops": [
+   {
+    "item": "thorn",
+    "chance": 0.6
+   },
+   {
+    "item": "weed_fiber",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/vine.png",
+  "atlas": "monsters/vine.json"
+ },
+ "wisp": {
+  "name": "도깨비불",
+  "region": "forest",
+  "level": 16,
+  "size": 44,
+  "boss": false,
+  "hp": 488,
+  "atk": 4,
+  "exp": 124,
+  "coin": 17,
+  "drops": [
+   {
+    "item": "wisp_ember",
+    "chance": 0.45
+   }
+  ],
+  "sheet": "monsters/wisp.png",
+  "atlas": "monsters/wisp.json"
+ },
+ "toad": {
+  "name": "늪 두꺼비",
+  "region": "forest",
+  "level": 18,
+  "size": 54,
+  "boss": false,
+  "hp": 544,
+  "atk": 4,
+  "exp": 138,
+  "coin": 19,
+  "drops": [
+   {
+    "item": "toad_oil",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/toad.png",
+  "atlas": "monsters/toad.json"
+ },
+ "vine_chief": {
+  "name": "덩굴 대장",
+  "region": "forest",
+  "level": 20,
+  "size": 150,
+  "boss": true,
+  "hp": 7200,
+  "atk": 7,
+  "exp": 4560,
+  "coin": 840,
+  "drops": [
+   {
+    "item": "chief_petal",
+    "chance": 1
+   }
+  ],
+  "sheet": "monsters/vine_chief.png",
+  "atlas": "monsters/vine_chief.json"
+ },
+ "slime_b": {
+  "name": "물방울 슬라임",
+  "region": "water",
+  "level": 18,
+  "size": 46,
+  "boss": false,
+  "hp": 544,
+  "atk": 4,
+  "exp": 138,
+  "coin": 19,
+  "drops": [
+   {
+    "item": "jelly_b",
+    "chance": 0.6
+   }
+  ],
+  "sheet": "monsters/slime_b.png",
+  "atlas": "monsters/slime_b.json"
+ },
+ "crab": {
+  "name": "집게 가재",
+  "region": "water",
+  "level": 20,
+  "size": 50,
+  "boss": false,
+  "hp": 600,
+  "atk": 4,
+  "exp": 152,
+  "coin": 21,
+  "drops": [
+   {
+    "item": "claw",
+    "chance": 0.5
+   },
+   {
+    "item": "river_stone",
+    "chance": 0.3
+   }
+  ],
+  "sheet": "monsters/crab.png",
+  "atlas": "monsters/crab.json"
+ },
+ "reedling": {
+  "name": "갈대 정령",
+  "region": "water",
+  "level": 22,
+  "size": 56,
+  "boss": false,
+  "hp": 656,
+  "atk": 5,
+  "exp": 166,
+  "coin": 23,
+  "drops": [
+   {
+    "item": "reed_tuft",
+    "chance": 0.5
+   },
+   {
+    "item": "reed",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/reedling.png",
+  "atlas": "monsters/reedling.json"
+ },
+ "bat": {
+  "name": "동굴 박쥐",
+  "region": "water",
+  "level": 24,
+  "size": 48,
+  "boss": false,
+  "hp": 712,
+  "atk": 5,
+  "exp": 180,
+  "coin": 25,
+  "drops": [
+   {
+    "item": "bat_fur",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/bat.png",
+  "atlas": "monsters/bat.json"
+ },
+ "catfish": {
+  "name": "늪의 왕 메기",
+  "region": "water",
+  "level": 25,
+  "size": 160,
+  "boss": true,
+  "hp": 8880,
+  "atk": 8,
+  "exp": 5610,
+  "coin": 1040,
+  "drops": [
+   {
+    "item": "catfish_whisker",
+    "chance": 1
+   }
+  ],
+  "sheet": "monsters/catfish.png",
+  "atlas": "monsters/catfish.json"
+ },
+ "pebble": {
+  "name": "돌멩이 꼬마",
+  "region": "highland",
+  "level": 25,
+  "size": 50,
+  "boss": false,
+  "hp": 740,
+  "atk": 5,
+  "exp": 187,
+  "coin": 26,
+  "drops": [
+   {
+    "item": "pebble_core",
+    "chance": 0.45
+   },
+   {
+    "item": "copper",
+    "chance": 0.2
+   }
+  ],
+  "sheet": "monsters/pebble.png",
+  "atlas": "monsters/pebble.json"
+ },
+ "puff": {
+  "name": "바람 솜털",
+  "region": "highland",
+  "level": 27,
+  "size": 50,
+  "boss": false,
+  "hp": 796,
+  "atk": 5,
+  "exp": 201,
+  "coin": 28,
+  "drops": [
+   {
+    "item": "wind_fluff",
+    "chance": 0.55
+   }
+  ],
+  "sheet": "monsters/puff.png",
+  "atlas": "monsters/puff.json"
+ },
+ "whirl": {
+  "name": "돌개바람",
+  "region": "highland",
+  "level": 29,
+  "size": 56,
+  "boss": false,
+  "hp": 852,
+  "atk": 5,
+  "exp": 215,
+  "coin": 30,
+  "drops": [
+   {
+    "item": "dust",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/whirl.png",
+  "atlas": "monsters/whirl.json"
+ },
+ "lizard": {
+  "name": "수정 도마뱀",
+  "region": "highland",
+  "level": 31,
+  "size": 54,
+  "boss": false,
+  "hp": 908,
+  "atk": 6,
+  "exp": 229,
+  "coin": 32,
+  "drops": [
+   {
+    "item": "scale",
+    "chance": 0.5
+   },
+   {
+    "item": "crystal",
+    "chance": 0.15
+   }
+  ],
+  "sheet": "monsters/lizard.png",
+  "atlas": "monsters/lizard.json"
+ },
+ "rock_giant": {
+  "name": "바위 거인",
+  "region": "highland",
+  "level": 32,
+  "size": 170,
+  "boss": true,
+  "hp": 11232,
+  "atk": 9,
+  "exp": 7080,
+  "coin": 1320,
+  "drops": [
+   {
+    "item": "giant_heart",
+    "chance": 1
+   }
+  ],
+  "sheet": "monsters/rock_giant.png",
+  "atlas": "monsters/rock_giant.json"
+ },
+ "slime_s": {
+  "name": "눈뭉치 슬라임",
+  "region": "snow",
+  "level": 33,
+  "size": 48,
+  "boss": false,
+  "hp": 964,
+  "atk": 6,
+  "exp": 243,
+  "coin": 34,
+  "drops": [
+   {
+    "item": "jelly_s",
+    "chance": 0.6
+   }
+  ],
+  "sheet": "monsters/slime_s.png",
+  "atlas": "monsters/slime_s.json"
+ },
+ "icebat": {
+  "name": "고드름 박쥐",
+  "region": "snow",
+  "level": 35,
+  "size": 50,
+  "boss": false,
+  "hp": 1020,
+  "atk": 6,
+  "exp": 257,
+  "coin": 36,
+  "drops": [
+   {
+    "item": "ice_wing",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/icebat.png",
+  "atlas": "monsters/icebat.json"
+ },
+ "frostpup": {
+  "name": "서리 늑대",
+  "region": "snow",
+  "level": 37,
+  "size": 56,
+  "boss": false,
+  "hp": 1076,
+  "atk": 6,
+  "exp": 271,
+  "coin": 38,
+  "drops": [
+   {
+    "item": "frost_fur",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/frostpup.png",
+  "atlas": "monsters/frostpup.json"
+ },
+ "snowimp": {
+  "name": "장난꾸러기 눈사람",
+  "region": "snow",
+  "level": 39,
+  "size": 58,
+  "boss": false,
+  "hp": 1132,
+  "atk": 7,
+  "exp": 285,
+  "coin": 40,
+  "drops": [
+   {
+    "item": "coal",
+    "chance": 0.55
+   }
+  ],
+  "sheet": "monsters/snowimp.png",
+  "atlas": "monsters/snowimp.json"
+ },
+ "frost_bear": {
+  "name": "서리 큰곰",
+  "region": "snow",
+  "level": 40,
+  "size": 175,
+  "boss": true,
+  "hp": 13920,
+  "atk": 10,
+  "exp": 8760,
+  "coin": 1640,
+  "drops": [
+   {
+    "item": "bear_tuft",
+    "chance": 1
+   }
+  ],
+  "sheet": "monsters/frost_bear.png",
+  "atlas": "monsters/frost_bear.json"
+ },
+ "doll": {
+  "name": "고리 인형",
+  "region": "ruins",
+  "level": 41,
+  "size": 54,
+  "boss": false,
+  "hp": 1188,
+  "atk": 7,
+  "exp": 299,
+  "coin": 42,
+  "drops": [
+   {
+    "item": "gear",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/doll.png",
+  "atlas": "monsters/doll.json"
+ },
+ "shadowvine": {
+  "name": "그림자 덩굴",
+  "region": "ruins",
+  "level": 43,
+  "size": 58,
+  "boss": false,
+  "hp": 1244,
+  "atk": 7,
+  "exp": 313,
+  "coin": 44,
+  "drops": [
+   {
+    "item": "shadow_thorn",
+    "chance": 0.5
+   }
+  ],
+  "sheet": "monsters/shadowvine.png",
+  "atlas": "monsters/shadowvine.json"
+ },
+ "bell": {
+  "name": "녹슨 방울",
+  "region": "ruins",
+  "level": 45,
+  "size": 54,
+  "boss": false,
+  "hp": 1300,
+  "atk": 7,
+  "exp": 327,
+  "coin": 46,
+  "drops": [
+   {
+    "item": "bell_shard",
+    "chance": 0.5
+   },
+   {
+    "item": "ring_piece",
+    "chance": 0.12
+   }
+  ],
+  "sheet": "monsters/bell.png",
+  "atlas": "monsters/bell.json"
+ },
+ "lostlight": {
+  "name": "빛 잃은 정령",
+  "region": "ruins",
+  "level": 47,
+  "size": 50,
+  "boss": false,
+  "hp": 1356,
+  "atk": 8,
+  "exp": 341,
+  "coin": 48,
+  "drops": [
+   {
+    "item": "light_dust",
+    "chance": 0.5
+   },
+   {
+    "item": "ring_piece",
+    "chance": 0.12
+   }
+  ],
+  "sheet": "monsters/lostlight.png",
+  "atlas": "monsters/lostlight.json"
+ },
+ "vine_king": {
+  "name": "넝쿨왕",
+  "region": "ruins",
+  "level": 50,
+  "size": 190,
+  "boss": true,
+  "hp": 17280,
+  "atk": 12,
+  "exp": 10860,
+  "coin": 2040,
+  "drops": [
+   {
+    "item": "king_seed",
+    "chance": 1
+   }
+  ],
+  "sheet": "monsters/vine_king.png",
+  "atlas": "monsters/vine_king.json"
+ }
+}

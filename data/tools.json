@@ -1,0 +1,370 @@
+{
+ "sword": [
+  {
+   "plus": 1,
+   "coins": 200,
+   "materials": [
+    {
+     "item": "jelly_g",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "plus": 2,
+   "coins": 500,
+   "materials": [
+    {
+     "item": "grass_seed",
+     "count": 10
+    },
+    {
+     "item": "acorn",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "plus": 3,
+   "coins": 1000,
+   "materials": [
+    {
+     "item": "jelly_p",
+     "count": 12
+    },
+    {
+     "item": "thorn",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "plus": 4,
+   "coins": 1800,
+   "materials": [
+    {
+     "item": "wisp_ember",
+     "count": 6
+    },
+    {
+     "item": "toad_oil",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "plus": 5,
+   "coins": 3000,
+   "materials": [
+    {
+     "item": "claw",
+     "count": 10
+    },
+    {
+     "item": "jelly_b",
+     "count": 12
+    }
+   ]
+  },
+  {
+   "plus": 6,
+   "coins": 4500,
+   "materials": [
+    {
+     "item": "copper",
+     "count": 15
+    },
+    {
+     "item": "pebble_core",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "plus": 7,
+   "coins": 6500,
+   "materials": [
+    {
+     "item": "iron",
+     "count": 15
+    },
+    {
+     "item": "scale",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "plus": 8,
+   "coins": 9000,
+   "materials": [
+    {
+     "item": "crystal",
+     "count": 12
+    },
+    {
+     "item": "frost_fur",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "plus": 9,
+   "coins": 20000,
+   "materials": [
+    {
+     "item": "ice_shard",
+     "count": 15
+    },
+    {
+     "item": "gear",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "plus": 10,
+   "coins": 30000,
+   "materials": [
+    {
+     "item": "ring_piece",
+     "count": 6
+    },
+    {
+     "item": "light_dust",
+     "count": 10
+    }
+   ]
+  }
+ ],
+ "sickle": [
+  {
+   "tier": 0,
+   "coins": 0,
+   "materials": [],
+   "effect": "한 번에 덩굴풀 1포기"
+  },
+  {
+   "tier": 1,
+   "coins": 800,
+   "materials": [
+    {
+     "item": "weed_fiber",
+     "count": 30
+    },
+    {
+     "item": "branch",
+     "count": 10
+    }
+   ],
+   "effect": "제초 기운 소모 절반"
+  },
+  {
+   "tier": 2,
+   "coins": 5000,
+   "materials": [
+    {
+     "item": "copper",
+     "count": 10
+    },
+    {
+     "item": "thorn",
+     "count": 15
+    }
+   ],
+   "effect": "덩굴 섬유 2배"
+  },
+  {
+   "tier": 3,
+   "coins": 20000,
+   "materials": [
+    {
+     "item": "iron",
+     "count": 15
+    },
+    {
+     "item": "crystal",
+     "count": 5
+    }
+   ],
+   "effect": "큰 덩굴풀도 한 번에"
+  }
+ ],
+ "rod": [
+  {
+   "tier": 0,
+   "coins": 0,
+   "materials": [],
+   "effect": "입질까지 6~20초"
+  },
+  {
+   "tier": 1,
+   "coins": 1500,
+   "materials": [
+    {
+     "item": "reed",
+     "count": 20
+    },
+    {
+     "item": "branch",
+     "count": 10
+    }
+   ],
+   "effect": "입질까지 5~16초"
+  },
+  {
+   "tier": 2,
+   "coins": 6000,
+   "materials": [
+    {
+     "item": "claw",
+     "count": 10
+    },
+    {
+     "item": "river_stone",
+     "count": 10
+    }
+   ],
+   "effect": "귀한 물고기 확률 2배"
+  },
+  {
+   "tier": 3,
+   "coins": 24000,
+   "materials": [
+    {
+     "item": "crystal",
+     "count": 8
+    },
+    {
+     "item": "ice_shard",
+     "count": 8
+    }
+   ],
+   "effect": "입질까지 3~10초"
+  }
+ ],
+ "pickaxe": [
+  {
+   "tier": 0,
+   "coins": 0,
+   "materials": [],
+   "effect": "광맥 3번 쳐서 캐기"
+  },
+  {
+   "tier": 1,
+   "coins": 4000,
+   "materials": [
+    {
+     "item": "copper",
+     "count": 20
+    }
+   ],
+   "effect": "2번 쳐서 캐기"
+  },
+  {
+   "tier": 2,
+   "coins": 12000,
+   "materials": [
+    {
+     "item": "iron",
+     "count": 20
+    },
+    {
+     "item": "crystal",
+     "count": 6
+    }
+   ],
+   "effect": "광석 2배"
+  },
+  {
+   "tier": 3,
+   "coins": 40000,
+   "materials": [
+    {
+     "item": "crystal",
+     "count": 20
+    },
+    {
+     "item": "gear",
+     "count": 10
+    }
+   ],
+   "effect": "한 번에 캐기"
+  }
+ ],
+ "bag": [
+  {
+   "tier": 0,
+   "coins": 0,
+   "materials": [],
+   "effect": "가방 20칸"
+  },
+  {
+   "tier": 1,
+   "coins": 2000,
+   "materials": [
+    {
+     "item": "weed_fiber",
+     "count": 40
+    }
+   ],
+   "effect": "30칸"
+  },
+  {
+   "tier": 2,
+   "coins": 8000,
+   "materials": [
+    {
+     "item": "reed",
+     "count": 30
+    },
+    {
+     "item": "bat_fur",
+     "count": 10
+    }
+   ],
+   "effect": "40칸"
+  },
+  {
+   "tier": 3,
+   "coins": 30000,
+   "materials": [
+    {
+     "item": "frost_fur",
+     "count": 15
+    },
+    {
+     "item": "wind_fluff",
+     "count": 15
+    }
+   ],
+   "effect": "50칸"
+  }
+ ],
+ "house": [
+  {
+   "stage": 0,
+   "coins": 0,
+   "slots": 8,
+   "name": "기본 토끼굴 · 가구 8개"
+  },
+  {
+   "stage": 1,
+   "coins": 3000,
+   "slots": 16,
+   "name": "넓은 방 · 가구 16개"
+  },
+  {
+   "stage": 2,
+   "coins": 15000,
+   "slots": 24,
+   "name": "다락 추가 · 가구 24개"
+  },
+  {
+   "stage": 3,
+   "coins": 120000,
+   "slots": 32,
+   "name": "고리 창이 달린 큰 굴 · 가구 32개"
+  }
+ ]
+}

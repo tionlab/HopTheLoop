@@ -1,0 +1,11 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <section class="box">
+    <% rows.forEach((r) => { %>
+      <form class="row" method="post" action="/cook/<%= r.code %>">
+        <img src="<%= assets %><%= items[r.code].icon %>" alt=""><span><b><%= items[r.code].name %></b><small><%= r.need %></small></span>
+        <% if (r.ok) { %><button>만들기</button><% } else { %><span class="tag dim">재료 부족</span><% } %>
+      </form>
+    <% }) %>
+  </section>
+</main>

@@ -1,0 +1,1123 @@
+[
+ {
+  "id": "s3_01",
+  "title": "고원 측량",
+  "giver": "somi",
+  "map": "f_clover",
+  "level": 27,
+  "after": "m601",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "h_plateau",
+    "count": 4
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1390,
+   "coins": 500,
+   "items": []
+  },
+  "summary": "솜뭉치가 고원은 바람이 세서 지도가 날아간다고 걱정한다. 고원 네 곳을 살피고 온다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_02",
+  "title": "바람 솜 이불",
+  "giver": "tailor",
+  "map": "v_market",
+  "level": 27,
+  "after": "m602",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "wind_fluff",
+    "count": 15,
+    "npc": "tailor"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3190,
+   "coins": 1145,
+   "items": []
+  },
+  "summary": "푹신이 바람 솜으로 이불을 짓는다. 덮으면 몸이 살짝 뜬다는 소문이 있다.",
+  "minutes": 17
+ },
+ {
+  "id": "s3_03",
+  "title": "고원의 건초",
+  "giver": "windkeeper",
+  "map": "h_plateau",
+  "level": 27,
+  "after": "m607",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "dry_grass",
+    "count": 30,
+    "npc": "windkeeper"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 880,
+   "coins": 315,
+   "items": []
+  },
+  "summary": "메에 바람지기가 겨울 건초를 모은다. 바람 냄새로 내일 날씨를 맞힌다.",
+  "minutes": 5
+ },
+ {
+  "id": "s3_04",
+  "title": "돌멩이 심",
+  "giver": "smith",
+  "map": "v_market",
+  "level": 27,
+  "after": "m603",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "pebble_core",
+    "count": 12,
+    "npc": "smith"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3130,
+   "coins": 1125,
+   "items": []
+  },
+  "summary": "가시 대장이 돌멩이 꼬마의 심으로 숫돌을 만든다. 처음으로 '고맙다.'고 두 마디를 한다.",
+  "minutes": 17
+ },
+ {
+  "id": "s3_05",
+  "title": "광부의 하루",
+  "giver": "miner",
+  "map": "h_quarry",
+  "level": 27,
+  "after": "m604",
+  "objectives": [
+   {
+    "type": "mine",
+    "count": 40
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 2160,
+   "coins": 775,
+   "items": []
+  },
+  "summary": "단단 광부가 곡괭이는 팔이 아니라 허리로 치는 거라고 한다. 광맥 마흔 번을 치고 나면 손에 물집이 잡힌다.",
+  "minutes": 11
+ },
+ {
+  "id": "s3_06",
+  "title": "구리 냄비",
+  "giver": "cafeowner",
+  "map": "v_cafe",
+  "level": 27,
+  "after": "m604",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "copper",
+    "count": 20,
+    "npc": "cafeowner"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1370,
+   "coins": 495,
+   "items": []
+  },
+  "summary": "카페 냄비가 낡았다. 구리 광석을 가져다주면 가시 대장이 새 냄비를 두드려 준다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_07",
+  "title": "철 못",
+  "giver": "carpenter",
+  "map": "v_market",
+  "level": 27,
+  "after": "m605",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "iron",
+    "count": 20,
+    "npc": "carpenter"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1460,
+   "coins": 525,
+   "items": []
+  },
+  "summary": "뚝딱 목수가 축제 무대를 손본다며 못을 찾는다. 무슨 축제냐고 물으면 그냥 버릇이라고 얼버무린다.",
+  "minutes": 8
+ },
+ {
+  "id": "s3_08",
+  "title": "돌개바람 주의",
+  "giver": "captain",
+  "map": "v_plaza",
+  "level": 27,
+  "after": "m606",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "whirl",
+    "count": 30
+   },
+   {
+    "type": "kill",
+    "monster": "pebble",
+    "count": 30
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 5980,
+   "coins": 2150,
+   "items": []
+  },
+  "summary": "채석장 가는 길을 토벌대가 맡는다. 초코의 목도리가 바람에 날아가 한참을 쫓는다.",
+  "minutes": 32
+ },
+ {
+  "id": "s3_09",
+  "title": "바람 가루",
+  "giver": "herbalist",
+  "map": "w_hut",
+  "level": 27,
+  "after": "m606",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "dust",
+    "count": 12,
+    "npc": "herbalist"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3240,
+   "coins": 1165,
+   "items": []
+  },
+  "summary": "솔잎 약초사가 바람 가루를 약에 섞는다. 숲에서는 구할 수 없는 재료라며 드물게 웃는다.",
+  "minutes": 17
+ },
+ {
+  "id": "s3_10",
+  "title": "광부들의 새참",
+  "giver": "windkeeper",
+  "map": "h_plateau",
+  "level": 27,
+  "after": "m607",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "rice_cake",
+    "count": 5
+   },
+   {
+    "type": "deliver",
+    "item": "rice_cake",
+    "count": 5,
+    "npc": "miner"
+   }
+  ],
+  "done_at": "spot",
+  "reward": {
+   "exp": 1400,
+   "coins": 505,
+   "items": []
+  },
+  "summary": "풍차가 다시 돌자 바람지기가 채석장에 꿀떡을 보내고 싶어 한다. 광부는 말없이 다섯 개를 다 먹는다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_11",
+  "title": "까망의 곡괭이",
+  "giver": "kkamang",
+  "map": "w_marsh",
+  "level": 27,
+  "after": "m608",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "iron",
+    "count": 10,
+    "npc": "kkamang"
+   },
+   {
+    "type": "deliver",
+    "item": "branch",
+    "count": 10,
+    "npc": "kkamang"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1440,
+   "coins": 520,
+   "items": []
+  },
+  "summary": "까망의 곡괭이 자루가 부러졌다. 재료를 건네면 '…고맙다고는 안 해.'라고 한다. 손이 떨리고 있다.",
+  "minutes": 8
+ },
+ {
+  "id": "s3_12",
+  "title": "거인이 자던 자리",
+  "giver": "miner",
+  "map": "h_quarry",
+  "level": 27,
+  "after": "m609",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "h_quarry",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 760,
+   "coins": 275,
+   "items": []
+  },
+  "summary": "바위 거인이 누워 있던 자리를 살핀다. 거인은 덩굴에 덮여 잠든 고리석의 일부였다는 흔적이 남아 있다.",
+  "minutes": 4
+ },
+ {
+  "id": "s3_13",
+  "title": "수정 물고기",
+  "giver": "frog",
+  "map": "r_pond",
+  "level": 31,
+  "after": "m701",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "f_crystalfish",
+    "count": 1,
+    "npc": "frog"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1560,
+   "coins": 565,
+   "items": []
+  },
+  "summary": "개굴 영감이 동굴 물에 수정처럼 비치는 물고기가 산다고 한다. 낚아다 주면 햇빛에 비춰 본다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_14",
+  "title": "비늘 방패",
+  "giver": "captain",
+  "map": "v_plaza",
+  "level": 31,
+  "after": "m702",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "scale",
+    "count": 15,
+    "npc": "captain"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4010,
+   "coins": 1445,
+   "items": []
+  },
+  "summary": "든든 대장이 견습들의 방패에 수정 비늘을 덧댄다. 초코의 방패에 제일 먼저 붙인다.",
+  "minutes": 19
+ },
+ {
+  "id": "s3_15",
+  "title": "수정 조각 등",
+  "giver": "carpenter",
+  "map": "v_market",
+  "level": 31,
+  "after": "m703",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "crystal",
+    "count": 12,
+    "npc": "carpenter"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1470,
+   "coins": 530,
+   "items": []
+  },
+  "summary": "뚝딱 목수가 수정을 깎아 등갓을 만든다. 광장 가로등에 달 것이라고 한다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_16",
+  "title": "수정 사탕",
+  "giver": "kid_kong",
+  "map": "v_plaza",
+  "level": 31,
+  "after": "m703",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "crystal_candy",
+    "count": 3
+   },
+   {
+    "type": "deliver",
+    "item": "crystal_candy",
+    "count": 3,
+    "npc": "kid_kong"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1260,
+   "coins": 455,
+   "items": []
+  },
+  "summary": "콩이가 수정을 먹어 보고 싶다고 조른다. 꿀로 조린 수정 사탕을 만들어 준다. 이가 시리다.",
+  "minutes": 6
+ },
+ {
+  "id": "s3_17",
+  "title": "남은 벽화",
+  "giver": "librarian",
+  "map": "v_hall",
+  "level": 31,
+  "after": "m705",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "h_crystal",
+    "count": 4
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1690,
+   "coins": 610,
+   "items": []
+  },
+  "summary": "부엉 사서가 벽화가 세 점만은 아닐 거라고 한다. 동굴을 더 살펴 작은 그림 조각을 찾는다.",
+  "minutes": 8
+ },
+ {
+  "id": "s3_18",
+  "title": "촌장의 편지",
+  "giver": "elder",
+  "map": "v_hall",
+  "level": 31,
+  "after": "m705",
+  "objectives": [
+   {
+    "type": "talk",
+    "npc": "frog"
+   },
+   {
+    "type": "talk",
+    "npc": "windkeeper"
+   },
+   {
+    "type": "talk",
+    "npc": "beekeeper"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 950,
+   "coins": 340,
+   "items": []
+  },
+  "summary": "옛일을 털어놓은 촌장이 축제를 기억하는 어른들에게 편지를 쓴다. 세 사람에게 전하고 답을 듣는다.",
+  "minutes": 4
+ },
+ {
+  "id": "s3_19",
+  "title": "한 그릇 더",
+  "giver": "kkamang",
+  "map": "w_marsh",
+  "level": 31,
+  "after": "m707",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "herb_porridge",
+    "count": 2
+   },
+   {
+    "type": "deliver",
+    "item": "herb_porridge",
+    "count": 2,
+    "npc": "kkamang"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1130,
+   "coins": 405,
+   "items": []
+  },
+  "summary": "까망이 처음으로 부탁을 한다. '…그 죽. 한 그릇 더.' 두 그릇을 가져가면 하나를 주인공 쪽으로 민다.",
+  "minutes": 5
+ },
+ {
+  "id": "s3_20",
+  "title": "동굴의 도마뱀",
+  "giver": "miner",
+  "map": "h_quarry",
+  "level": 31,
+  "after": "m708",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "lizard",
+    "count": 40
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4450,
+   "coins": 1605,
+   "items": []
+  },
+  "summary": "수정 도마뱀이 갱도 버팀목을 갉는다. 광부는 돌은 믿어도 도마뱀은 못 믿는다고 한다.",
+  "minutes": 21
+ },
+ {
+  "id": "s3_21",
+  "title": "눈길 트기",
+  "giver": "innkeeper",
+  "map": "s_town",
+  "level": 36,
+  "after": "m802",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "slime_s",
+    "count": 40
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 5130,
+   "coins": 1850,
+   "items": []
+  },
+  "summary": "뒤뚱 여관지기가 고갯길의 눈뭉치 슬라임 때문에 손님이 못 온다고 한다. 길을 트고 오면 코코아가 기다린다.",
+  "minutes": 21
+ },
+ {
+  "id": "s3_22",
+  "title": "여관의 장작",
+  "giver": "innkeeper",
+  "map": "s_town",
+  "level": 36,
+  "after": "m802",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "branch",
+    "count": 30,
+    "npc": "innkeeper"
+   },
+   {
+    "type": "deliver",
+    "item": "pine_cone",
+    "count": 15,
+    "npc": "innkeeper"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1810,
+   "coins": 650,
+   "items": []
+  },
+  "summary": "여관 난로가 꺼져 간다. 나뭇가지와 솔방울을 넉넉히 나른다. 솔방울은 불쏘시개로 좋다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_23",
+  "title": "솔방울 수프",
+  "giver": "innkeeper",
+  "map": "s_town",
+  "level": 36,
+  "after": "m803",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "pine_soup",
+    "count": 4
+   },
+   {
+    "type": "deliver",
+    "item": "pine_soup",
+    "count": 4,
+    "npc": "innkeeper"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1650,
+   "coins": 595,
+   "items": []
+  },
+  "summary": "눈꽃 마을 사람들이 며칠째 찬 것만 먹었다. 솔방울 수프를 끓여 여관에 돌린다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_24",
+  "title": "눈꽃풀 차",
+  "giver": "herbalist",
+  "map": "w_hut",
+  "level": 36,
+  "after": "m803",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "snow_herb",
+    "count": 15,
+    "npc": "herbalist"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1390,
+   "coins": 500,
+   "items": []
+  },
+  "summary": "솔잎 약초사가 눈 속에서만 피는 눈꽃풀을 부탁한다. 멀리서 온 풀이라며 조심스럽게 받는다.",
+  "minutes": 6
+ },
+ {
+  "id": "s3_25",
+  "title": "얼음 날개 풍경",
+  "giver": "snowsmith",
+  "map": "s_town",
+  "level": 36,
+  "after": "m804",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "ice_wing",
+    "count": 12,
+    "npc": "snowsmith"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3450,
+   "coins": 1245,
+   "items": []
+  },
+  "summary": "소복이 얼음 날개 조각으로 풍경을 만든다. 바람이 불면 눈 내리는 소리가 난다고 한다.",
+  "minutes": 14
+ },
+ {
+  "id": "s3_26",
+  "title": "얼음 조각",
+  "giver": "snowsmith",
+  "map": "s_town",
+  "level": 36,
+  "after": "m804",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "ice_shard",
+    "count": 15,
+    "npc": "snowsmith"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1240,
+   "coins": 450,
+   "items": []
+  },
+  "summary": "소복이 호수 얼음으로 토끼를 깎는다. 주인공을 닮았다고 하지만 귀가 조금 짧다.",
+  "minutes": 5
+ },
+ {
+  "id": "s3_27",
+  "title": "눈꽃 빙수",
+  "giver": "kid_bam",
+  "map": "v_plaza",
+  "level": 36,
+  "after": "m804",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "snow_ice",
+    "count": 3
+   },
+   {
+    "type": "deliver",
+    "item": "snow_ice",
+    "count": 3,
+    "npc": "kid_bam"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1550,
+   "coins": 560,
+   "items": []
+  },
+  "summary": "밤이가 눈을 먹어 보고 싶다고 한다. 얼음 결정과 숲딸기로 빙수를 만들어 꼬마 셋에게 나눠 준다.",
+  "minutes": 6
+ },
+ {
+  "id": "s3_28",
+  "title": "얼음 밑 식구들",
+  "giver": "frog",
+  "map": "r_pond",
+  "level": 36,
+  "after": "m805",
+  "objectives": [
+   {
+    "type": "fishkinds",
+    "count": 20
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 7190,
+   "coins": 2595,
+   "items": []
+  },
+  "summary": "개굴 영감의 도감이 스무 종류를 바라본다. 얼음 구멍 낚시 이야기를 듣고 영감이 부러워한다.",
+  "minutes": 29
+ },
+ {
+  "id": "s3_29",
+  "title": "서리 털 장갑",
+  "giver": "tailor",
+  "map": "v_market",
+  "level": 36,
+  "after": "m806",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "frost_fur",
+    "count": 15,
+    "npc": "tailor"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4860,
+   "coins": 1755,
+   "items": []
+  },
+  "summary": "푹신이 눈꽃 마을에 보낼 장갑을 뜬다. 한 켤레는 주인공 몫이라고 한다.",
+  "minutes": 20
+ },
+ {
+  "id": "s3_30",
+  "title": "눈 위의 길",
+  "giver": "somi",
+  "map": "f_clover",
+  "level": 36,
+  "after": "m806",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "s_pass",
+    "count": 4
+   },
+   {
+    "type": "explore",
+    "map": "s_lake",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 2690,
+   "coins": 970,
+   "items": []
+  },
+  "summary": "솜뭉치가 눈 덮인 곳은 길이 안 보인다고 한다. 고개와 호수를 살펴 지도에 점을 찍는다.",
+  "minutes": 11
+ },
+ {
+  "id": "s3_31",
+  "title": "눈사람의 단추",
+  "giver": "snowsmith",
+  "map": "s_town",
+  "level": 36,
+  "after": "m807",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "coal",
+    "count": 12,
+    "npc": "snowsmith"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3190,
+   "coins": 1150,
+   "items": []
+  },
+  "summary": "장난꾸러기 눈사람이 흘린 숯 단추를 모은다. 소복은 그 단추로 마을 눈사람에게 웃는 입을 붙인다.",
+  "minutes": 13
+ },
+ {
+  "id": "s3_32",
+  "title": "큰곰의 겨울 먹이",
+  "giver": "snowsmith",
+  "map": "s_town",
+  "level": 36,
+  "after": "m809",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "f_smelt",
+    "count": 15,
+    "npc": "snowsmith"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 5400,
+   "coins": 1950,
+   "items": []
+  },
+  "summary": "물러난 서리 큰곰이 겨울을 날 수 있게 빙어를 모아 호숫가에 둔다. 다음 날 털 한 뭉치가 놓여 있다.",
+  "minutes": 22
+ },
+ {
+  "id": "s3_33",
+  "title": "녹슨 톱니",
+  "giver": "smith",
+  "map": "v_market",
+  "level": 42,
+  "after": "m902",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "gear",
+    "count": 15,
+    "npc": "smith"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 5360,
+   "coins": 1940,
+   "items": []
+  },
+  "summary": "가시 대장이 유적의 톱니를 보고 손을 멈춘다. 옛 장인의 솜씨라며 하나하나 닦는다.",
+  "minutes": 19
+ },
+ {
+  "id": "s3_34",
+  "title": "유적 측량",
+  "giver": "somi",
+  "map": "f_clover",
+  "level": 42,
+  "after": "m903",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "u_gate",
+    "count": 4
+   },
+   {
+    "type": "explore",
+    "map": "u_garden",
+    "count": 4
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3530,
+   "coins": 1280,
+   "items": []
+  },
+  "summary": "솜뭉치의 지도 한가운데가 비어 있다. 유적 여덟 곳을 살피면 섬 지도가 거의 다 찬다.",
+  "minutes": 12
+ },
+ {
+  "id": "s3_35",
+  "title": "그림자 가시",
+  "giver": "herbalist",
+  "map": "w_hut",
+  "level": 42,
+  "after": "m903",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "shadow_thorn",
+    "count": 12,
+    "npc": "herbalist"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4940,
+   "coins": 1785,
+   "items": []
+  },
+  "summary": "솔잎 약초사가 그림자 가시를 살핀다. 고인 기운이 굳은 것이라 달이면 그냥 물이 된다고 한다.",
+  "minutes": 17
+ },
+ {
+  "id": "s3_36",
+  "title": "방울 조각",
+  "giver": "musician",
+  "map": "v_plaza",
+  "level": 42,
+  "after": "m906",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "bell_shard",
+    "count": 12,
+    "npc": "musician"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4530,
+   "coins": 1640,
+   "items": []
+  },
+  "summary": "종달 악사가 방울 조각을 이어 작은 종을 만든다. 축제 노래의 첫 소리가 될 것이다.",
+  "minutes": 16
+ },
+ {
+  "id": "s3_37",
+  "title": "빛가루 물감",
+  "giver": "kid_bam",
+  "map": "v_plaza",
+  "level": 42,
+  "after": "m906",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "light_dust",
+    "count": 10,
+    "npc": "kid_bam"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3980,
+   "coins": 1440,
+   "items": []
+  },
+  "summary": "밤이가 축제 깃발에 그림을 그린다. 빛가루를 섞은 물감은 밤에도 보인다.",
+  "minutes": 14
+ },
+ {
+  "id": "s3_38",
+  "title": "빛 송사리",
+  "giver": "frog",
+  "map": "r_pond",
+  "level": 42,
+  "after": "m905",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "f_lightmedaka",
+    "count": 3,
+    "npc": "frog"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1540,
+   "coins": 555,
+   "items": []
+  },
+  "summary": "개굴 영감이 유적 연못의 빛나는 송사리를 궁금해한다. 연못에 풀어 주면 밤 연못이 환해진다.",
+  "minutes": 5
+ },
+ {
+  "id": "s3_39",
+  "title": "돌이의 말동무",
+  "giver": "guardian",
+  "map": "u_gate",
+  "level": 42,
+  "after": "m905",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "crystal_candy",
+    "count": 2
+   },
+   {
+    "type": "deliver",
+    "item": "crystal_candy",
+    "count": 2,
+    "npc": "guardian"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1670,
+   "coins": 605,
+   "items": []
+  },
+  "summary": "돌이는 먹지 못하지만 수정 사탕에 비치는 빛을 좋아한다. 오래 혼자 지킨 이야기를 띄엄띄엄 한다.",
+  "minutes": 6
+ },
+ {
+  "id": "s3_40",
+  "title": "축제 떡 시식",
+  "giver": "cafeowner",
+  "map": "v_cafe",
+  "level": 42,
+  "after": "m908",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "festival_cake",
+    "count": 3
+   },
+   {
+    "type": "deliver",
+    "item": "festival_cake",
+    "count": 3,
+    "npc": "elder"
+   }
+  ],
+  "done_at": "spot",
+  "reward": {
+   "exp": 2270,
+   "coins": 820,
+   "items": []
+  },
+  "summary": "축제 떡 맛을 촌장에게 먼저 보인다. 촌장은 한 입 먹고 예전 맛 그대로라며 눈가를 훔친다.",
+  "minutes": 8
+ },
+ {
+  "id": "s3_41",
+  "title": "섬 한 바퀴 답례",
+  "giver": "postman",
+  "map": "v_plaza",
+  "level": 47,
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "talk",
+    "npc": "innkeeper"
+   },
+   {
+    "type": "talk",
+    "npc": "windkeeper"
+   },
+   {
+    "type": "talk",
+    "npc": "ferryman"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1560,
+   "coins": 565,
+   "items": []
+  },
+  "summary": "축제에 와 준 먼 마을 사람들에게 답례 편지를 전한다. 이제 섬을 한 바퀴 도는 길이 익숙하다.",
+  "minutes": 5
+ },
+ {
+  "id": "s3_42",
+  "title": "고리 물고기",
+  "giver": "frog",
+  "map": "r_pond",
+  "level": 47,
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "f_ringfish",
+    "count": 1,
+    "npc": "frog"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 2160,
+   "coins": 780,
+   "items": []
+  },
+  "summary": "개굴 영감이 전설의 고리 물고기 이야기를 꺼낸다. 낚아 오면 영감이 낚싯대를 내려놓고 박수를 친다.",
+  "minutes": 7
+ },
+ {
+  "id": "s3_43",
+  "title": "다음 축제 준비",
+  "giver": "elder",
+  "map": "v_hall",
+  "level": 47,
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "ring_feast",
+    "count": 1
+   },
+   {
+    "type": "deliver",
+    "item": "ring_feast",
+    "count": 1,
+    "npc": "elder"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4060,
+   "coins": 1470,
+   "items": []
+  },
+  "summary": "촌장이 내년 축제 상차림을 미리 맛보고 싶어 한다. 고리 만찬을 차리면 촌장이 내년에도 부탁한다고 한다.",
+  "minutes": 13
+ },
+ {
+  "id": "s3_44",
+  "title": "물고기 도감 완성",
+  "giver": "frog",
+  "map": "r_pond",
+  "level": 47,
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "fishkinds",
+    "count": 30
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 13760,
+   "coins": 4980,
+   "items": []
+  },
+  "summary": "서른 종류를 모두 낚아 도감을 채운다. 개굴 영감이 자기 밀짚모자를 벗어 씌워 준다.",
+  "minutes": 43
+ }
+]

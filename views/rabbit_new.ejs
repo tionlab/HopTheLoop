@@ -1,0 +1,11 @@
+<div class="auth make">
+  <div class="card wide">
+    <h1>내 토끼 만들기</h1>
+    <p class="sub">이름을 짓고 털 색을 골라 주세요</p>
+    <% if (error) { %><p class="error"><%= error %></p><% } %>
+    <form method="post" action="/rabbits">
+      <%- include('partials/rabbit_form') %>
+      <button>고리섬으로 출발!</button>
+    </form>
+  </div>
+</div>

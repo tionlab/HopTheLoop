@@ -1,0 +1,134 @@
+{
+ "r_pond": [
+  {
+   "fish": "f_minnow",
+   "weight": 22
+  },
+  {
+   "fish": "f_medaka",
+   "weight": 20
+  },
+  {
+   "fish": "f_crucian",
+   "weight": 18
+  },
+  {
+   "fish": "f_snail",
+   "weight": 10
+  },
+  {
+   "fish": "f_loach",
+   "weight": 10
+  },
+  {
+   "fish": "f_shrimp",
+   "weight": 9
+  },
+  {
+   "fish": "f_carp",
+   "weight": 6
+  },
+  {
+   "fish": "f_goldfish",
+   "weight": 4
+  },
+  {
+   "fish": "f_mooncarp",
+   "weight": 1
+  }
+ ],
+ "r_river": [
+  {
+   "fish": "f_sweetfish",
+   "weight": 22
+  },
+  {
+   "fish": "f_crayfish",
+   "weight": 18
+  },
+  {
+   "fish": "f_catfish",
+   "weight": 14
+  },
+  {
+   "fish": "f_mandarin",
+   "weight": 12
+  },
+  {
+   "fish": "f_trout",
+   "weight": 12
+  },
+  {
+   "fish": "f_salmon",
+   "weight": 10
+  },
+  {
+   "fish": "f_rainbow",
+   "weight": 5
+  },
+  {
+   "fish": "f_goldcarp",
+   "weight": 1
+  }
+ ],
+ "r_cave": [
+  {
+   "fish": "f_cavefish",
+   "weight": 60
+  },
+  {
+   "fish": "f_glowfish",
+   "weight": 30
+  },
+  {
+   "fish": "f_crystalfish",
+   "weight": 10
+  }
+ ],
+ "w_marsh": [
+  {
+   "fish": "f_mudskipper",
+   "weight": 75
+  },
+  {
+   "fish": "f_snakehead",
+   "weight": 25
+  }
+ ],
+ "s_lake": [
+  {
+   "fish": "f_smelt",
+   "weight": 34
+  },
+  {
+   "fish": "f_icecrucian",
+   "weight": 22
+  },
+  {
+   "fish": "f_cherry",
+   "weight": 20
+  },
+  {
+   "fish": "f_lenok",
+   "weight": 14
+  },
+  {
+   "fish": "f_snowtrout",
+   "weight": 7
+  },
+  {
+   "fish": "f_frostcat",
+   "weight": 3
+  }
+ ],
+ "u_garden": [
+  {
+   "fish": "f_lightmedaka",
+   "weight": 85
+  },
+  {
+   "fish": "f_ringfish",
+   "weight": 15
+  }
+ ]
+}

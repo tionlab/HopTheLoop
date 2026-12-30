@@ -1,0 +1,252 @@
+{
+ "honey_carrot": [
+  {
+   "item": "carrot",
+   "count": 2
+  },
+  {
+   "item": "honey",
+   "count": 1
+  }
+ ],
+ "carrot_cake": [
+  {
+   "item": "carrot",
+   "count": 4
+  },
+  {
+   "item": "honey",
+   "count": 1
+  },
+  {
+   "item": "clover",
+   "count": 2
+  }
+ ],
+ "mush_soup": [
+  {
+   "item": "mushroom",
+   "count": 3
+  },
+  {
+   "item": "herb",
+   "count": 1
+  }
+ ],
+ "herb_porridge": [
+  {
+   "item": "herb",
+   "count": 3
+  },
+  {
+   "item": "carrot",
+   "count": 2
+  }
+ ],
+ "berry_pie": [
+  {
+   "item": "berry",
+   "count": 4
+  },
+  {
+   "item": "honey",
+   "count": 1
+  }
+ ],
+ "glow_tea": [
+  {
+   "item": "glowshroom",
+   "count": 2
+  },
+  {
+   "item": "herb",
+   "count": 1
+  }
+ ],
+ "grilled_fish": [
+  {
+   "item": "@fish",
+   "count": 1
+  },
+  {
+   "item": "branch",
+   "count": 1
+  }
+ ],
+ "shrimp_fry": [
+  {
+   "item": "f_shrimp",
+   "count": 1
+  },
+  {
+   "item": "toad_oil",
+   "count": 1
+  }
+ ],
+ "fish_stew": [
+  {
+   "item": "@fish",
+   "count": 3
+  },
+  {
+   "item": "mushroom",
+   "count": 2
+  }
+ ],
+ "salmon_steak": [
+  {
+   "item": "f_salmon",
+   "count": 1
+  },
+  {
+   "item": "herb",
+   "count": 1
+  }
+ ],
+ "spicy_stew": [
+  {
+   "item": "f_catfish",
+   "count": 1
+  },
+  {
+   "item": "@fish",
+   "count": 2
+  },
+  {
+   "item": "thorn",
+   "count": 1
+  }
+ ],
+ "rice_cake": [
+  {
+   "item": "dry_grass",
+   "count": 3
+  },
+  {
+   "item": "honey",
+   "count": 2
+  }
+ ],
+ "crystal_candy": [
+  {
+   "item": "crystal",
+   "count": 1
+  },
+  {
+   "item": "honey",
+   "count": 2
+  }
+ ],
+ "pine_soup": [
+  {
+   "item": "pine_cone",
+   "count": 4
+  },
+  {
+   "item": "snow_herb",
+   "count": 1
+  }
+ ],
+ "snow_ice": [
+  {
+   "item": "ice_shard",
+   "count": 1
+  },
+  {
+   "item": "berry",
+   "count": 3
+  }
+ ],
+ "festival_cake": [
+  {
+   "item": "rice_cake",
+   "count": 1
+  },
+  {
+   "item": "berry",
+   "count": 3
+  },
+  {
+   "item": "honey",
+   "count": 2
+  }
+ ],
+ "ring_feast": [
+  {
+   "item": "festival_cake",
+   "count": 2
+  },
+  {
+   "item": "salmon_steak",
+   "count": 1
+  },
+  {
+   "item": "carrot_cake",
+   "count": 1
+  },
+  {
+   "item": "mush_soup",
+   "count": 1
+  }
+ ],
+ "antidote": [
+  {
+   "item": "herb",
+   "count": 3
+  },
+  {
+   "item": "spore",
+   "count": 1
+  }
+ ],
+ "lantern": [
+  {
+   "item": "reed",
+   "count": 3
+  },
+  {
+   "item": "wisp_ember",
+   "count": 1
+  }
+ ],
+ "supply_box": [
+  {
+   "item": "carrot",
+   "count": 30
+  },
+  {
+   "item": "grilled_fish",
+   "count": 10
+  },
+  {
+   "item": "honey",
+   "count": 10
+  }
+ ],
+ "mill_gear": [
+  {
+   "item": "iron",
+   "count": 12
+  },
+  {
+   "item": "copper",
+   "count": 10
+  }
+ ],
+ "drum": [
+  {
+   "item": "branch",
+   "count": 20
+  },
+  {
+   "item": "frost_fur",
+   "count": 5
+  }
+ ],
+ "flute": [
+  {
+   "item": "reed",
+   "count": 10
+  }
+ ]
+}

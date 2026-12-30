@@ -1,0 +1,341 @@
+{
+ "grocer": [
+  {
+   "item": "clover_tea",
+   "price": 22,
+   "chapter": 1
+  },
+  {
+   "item": "acorn_bar",
+   "price": 40,
+   "chapter": 1
+  },
+  {
+   "item": "honey_tea",
+   "price": 60,
+   "chapter": 2
+  },
+  {
+   "item": "lunch_box",
+   "price": 55,
+   "chapter": 1
+  }
+ ],
+ "cafeowner": [
+  {
+   "item": "juice",
+   "price": 30,
+   "chapter": 1
+  },
+  {
+   "item": "carrot_cake",
+   "price": 80,
+   "chapter": 2
+  }
+ ],
+ "miner": [
+  {
+   "item": "miner_lunch",
+   "price": 150,
+   "chapter": 6
+  }
+ ],
+ "innkeeper": [
+  {
+   "item": "cocoa",
+   "price": 120,
+   "chapter": 8
+  }
+ ],
+ "tailor": [
+  {
+   "item": "straw_hat",
+   "price": 300,
+   "chapter": 1
+  },
+  {
+   "item": "flower_crown",
+   "price": 450,
+   "chapter": 2
+  },
+  {
+   "item": "red_cap",
+   "price": 600,
+   "chapter": 2
+  },
+  {
+   "item": "head_ribbon",
+   "price": 900,
+   "chapter": 3
+  },
+  {
+   "item": "leaf_hat",
+   "price": 800,
+   "chapter": 3
+  },
+  {
+   "item": "beret",
+   "price": 1200,
+   "chapter": 4
+  },
+  {
+   "item": "carrot_hat",
+   "price": 1500,
+   "chapter": 5
+  },
+  {
+   "item": "miner_helmet",
+   "price": 2200,
+   "chapter": 6
+  },
+  {
+   "item": "red_scarf",
+   "price": 350,
+   "chapter": 1
+  },
+  {
+   "item": "blue_bandana",
+   "price": 500,
+   "chapter": 2
+  },
+  {
+   "item": "bow_tie",
+   "price": 700,
+   "chapter": 3
+  },
+  {
+   "item": "bell_collar",
+   "price": 1000,
+   "chapter": 3
+  },
+  {
+   "item": "flower_lei",
+   "price": 1400,
+   "chapter": 5
+  },
+  {
+   "item": "clover_charm",
+   "price": 1800,
+   "chapter": 5
+  },
+  {
+   "item": "crystal_pendant",
+   "price": 4000,
+   "chapter": 7
+  },
+  {
+   "item": "backpack",
+   "price": 800,
+   "chapter": 2
+  },
+  {
+   "item": "fish_basket",
+   "price": 2000,
+   "chapter": 5
+  },
+  {
+   "item": "cape",
+   "price": 2500,
+   "chapter": 4
+  },
+  {
+   "item": "bee_wings",
+   "price": 3500,
+   "chapter": 5
+  },
+  {
+   "item": "round_glasses",
+   "price": 900,
+   "chapter": 3
+  },
+  {
+   "item": "flower_sticker",
+   "price": 600,
+   "chapter": 2
+  },
+  {
+   "item": "sunglasses",
+   "price": 2800,
+   "chapter": 6
+  }
+ ],
+ "snowsmith": [
+  {
+   "item": "earmuffs",
+   "price": 2600,
+   "chapter": 8
+  },
+  {
+   "item": "knit_hat",
+   "price": 3000,
+   "chapter": 8
+  },
+  {
+   "item": "small_crown",
+   "price": 25000,
+   "chapter": 9
+  },
+  {
+   "item": "wool_muffler",
+   "price": 3200,
+   "chapter": 8
+  },
+  {
+   "item": "ring_necklace",
+   "price": 15000,
+   "chapter": 9
+  }
+ ],
+ "carpenter": [
+  {
+   "item": "bed",
+   "price": 400,
+   "chapter": 1
+  },
+  {
+   "item": "table",
+   "price": 300,
+   "chapter": 1
+  },
+  {
+   "item": "chair",
+   "price": 180,
+   "chapter": 1
+  },
+  {
+   "item": "bookshelf",
+   "price": 500,
+   "chapter": 1
+  },
+  {
+   "item": "plant",
+   "price": 120,
+   "chapter": 1
+  },
+  {
+   "item": "rug",
+   "price": 250,
+   "chapter": 1
+  },
+  {
+   "item": "shelf",
+   "price": 220,
+   "chapter": 2
+  },
+  {
+   "item": "hatshelf",
+   "price": 260,
+   "chapter": 2
+  },
+  {
+   "item": "sofa",
+   "price": 900,
+   "chapter": 2
+  },
+  {
+   "item": "floor_lamp",
+   "price": 350,
+   "chapter": 2
+  },
+  {
+   "item": "flower_vase",
+   "price": 200,
+   "chapter": 2
+  },
+  {
+   "item": "desk",
+   "price": 600,
+   "chapter": 3
+  },
+  {
+   "item": "wardrobe",
+   "price": 1200,
+   "chapter": 3
+  },
+  {
+   "item": "chest",
+   "price": 800,
+   "chapter": 3
+  },
+  {
+   "item": "clock",
+   "price": 450,
+   "chapter": 3
+  },
+  {
+   "item": "painting_carrot",
+   "price": 500,
+   "chapter": 3
+  },
+  {
+   "item": "carpet_red",
+   "price": 700,
+   "chapter": 4
+  },
+  {
+   "item": "carpet_blue",
+   "price": 700,
+   "chapter": 4
+  },
+  {
+   "item": "mush_stool",
+   "price": 650,
+   "chapter": 4
+  },
+  {
+   "item": "stove",
+   "price": 1500,
+   "chapter": 4
+  },
+  {
+   "item": "fireplace",
+   "price": 2500,
+   "chapter": 5
+  },
+  {
+   "item": "fish_tank",
+   "price": 1800,
+   "chapter": 5
+  },
+  {
+   "item": "carrot_cushion",
+   "price": 550,
+   "chapter": 5
+  },
+  {
+   "item": "gramophone",
+   "price": 3200,
+   "chapter": 6
+  },
+  {
+   "item": "trophy_case",
+   "price": 4000,
+   "chapter": 6
+  },
+  {
+   "item": "crystal_lamp",
+   "price": 3600,
+   "chapter": 7
+  },
+  {
+   "item": "snow_doll",
+   "price": 2400,
+   "chapter": 8
+  },
+  {
+   "item": "bunny_doll",
+   "price": 1600,
+   "chapter": 8
+  },
+  {
+   "item": "painting_ring",
+   "price": 10000,
+   "chapter": 9
+  },
+  {
+   "item": "ring_ornament",
+   "price": 20000,
+   "chapter": 10
+  }
+ ]
+}

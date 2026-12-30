@@ -1,0 +1,316 @@
+{
+ "mongsil": {
+  "name": "몽실이",
+  "kind": "friend",
+  "role": "길잡이 친구",
+  "voice": "밝고 느긋한 반말. '우와', '~하자!'가 입버릇이고 밭일에 빗대어 말한다",
+  "home": "f_carrot",
+  "sheet": "chars/mongsil.png",
+  "atlas": "chars/mongsil.json"
+ },
+ "choco": {
+  "name": "초코",
+  "kind": "friend",
+  "role": "토벌대 견습",
+  "voice": "열혈 반말. 짧게 끊어 말하고 '승부다!'를 자주 외친다. 지는 걸 싫어하지만 뒤끝은 없다",
+  "home": "v_plaza",
+  "sheet": "chars/choco.png",
+  "atlas": "chars/choco.json"
+ },
+ "somi": {
+  "name": "솜뭉치",
+  "kind": "friend",
+  "role": "지도 그리는 탐험가 지망생",
+  "voice": "조심스러운 반말. 말끝을 흐리고('~인 것 같아…') 방향과 거리 이야기를 좋아한다",
+  "home": "f_clover",
+  "sheet": "chars/somi.png",
+  "atlas": "chars/somi.json"
+ },
+ "mocha": {
+  "name": "모카",
+  "kind": "friend",
+  "role": "책벌레, 고리 연구",
+  "voice": "차분한 반말. '기록에 따르면', '~거든.'처럼 설명하길 좋아한다",
+  "home": "v_hall",
+  "sheet": "chars/mocha.png",
+  "atlas": "chars/mocha.json"
+ },
+ "berry": {
+  "name": "딸기",
+  "kind": "friend",
+  "role": "카페 일꾼, 요리 담당",
+  "voice": "다정하고 손님에게 하듯 부드러운 존댓말을 섞는다. 음식 이야기가 많다",
+  "home": "v_cafe",
+  "sheet": "chars/berry.png",
+  "atlas": "chars/berry.json"
+ },
+ "kkamang": {
+  "name": "까망",
+  "kind": "friend",
+  "role": "혼자 일하는 라이벌",
+  "voice": "무뚝뚝한 반말. '…됐어.', '방해하지 마.' 7장 이후 조금씩 부드러워진다",
+  "home": "w_marsh",
+  "sheet": "chars/kkamang.png",
+  "atlas": "chars/kkamang.json"
+ },
+ "elder": {
+  "name": "느릿 촌장",
+  "kind": "villager",
+  "role": "촌장, 거북이",
+  "voice": "느린 말투. '허허', '~하였지…' 말줄임표가 많고 옛일을 숨긴다",
+  "home": "v_hall",
+  "h": 70,
+  "sheet": "chars/elder.png",
+  "atlas": "chars/elder.json"
+ },
+ "clerk": {
+  "name": "방울 접수원",
+  "kind": "villager",
+  "role": "일꾼 접수원",
+  "voice": "사무적이지만 상냥한 존댓말. 도장을 '쾅!' 찍는 걸 좋아한다",
+  "home": "v_hall",
+  "h": 72,
+  "sheet": "chars/clerk.png",
+  "atlas": "chars/clerk.json"
+ },
+ "librarian": {
+  "name": "부엉 사서",
+  "kind": "villager",
+  "role": "사서, 부엉이",
+  "voice": "조용한 존댓말. '쉿.'으로 시작하고 책 구절을 인용한다",
+  "home": "v_hall",
+  "h": 68,
+  "sheet": "chars/librarian.png",
+  "atlas": "chars/librarian.json"
+ },
+ "grocer": {
+  "name": "도토리",
+  "kind": "villager",
+  "role": "잡화상, 다람쥐",
+  "voice": "빠른 장사꾼 말투. '싸다 싸!', '오늘만 이 값!'",
+  "home": "v_market",
+  "h": 66,
+  "sheet": "chars/grocer.png",
+  "atlas": "chars/grocer.json"
+ },
+ "smith": {
+  "name": "가시 대장",
+  "kind": "villager",
+  "role": "대장장이, 고슴도치",
+  "voice": "과묵한 장인. '흠.', '맡겨.'처럼 한두 마디로 말한다",
+  "home": "v_market",
+  "h": 66,
+  "sheet": "chars/smith.png",
+  "atlas": "chars/smith.json"
+ },
+ "tailor": {
+  "name": "푹신",
+  "kind": "villager",
+  "role": "재봉사, 양",
+  "voice": "느릿하고 포근한 말투. '어머~', '폭신하게 해 줄게요~'",
+  "home": "v_market",
+  "h": 74,
+  "sheet": "chars/tailor.png",
+  "atlas": "chars/tailor.json"
+ },
+ "carpenter": {
+  "name": "뚝딱",
+  "kind": "villager",
+  "role": "목수, 비버",
+  "voice": "호탕한 반말. '뚝딱 해 주지!'",
+  "home": "v_market",
+  "h": 68,
+  "sheet": "chars/carpenter.png",
+  "atlas": "chars/carpenter.json"
+ },
+ "cafeowner": {
+  "name": "라떼 사장",
+  "kind": "villager",
+  "role": "카페 사장",
+  "voice": "온화한 어른의 존댓말. '천천히 드세요.'",
+  "home": "v_cafe",
+  "h": 74,
+  "sheet": "chars/cafeowner.png",
+  "atlas": "chars/cafeowner.json"
+ },
+ "postman": {
+  "name": "꽥 배달부",
+  "kind": "villager",
+  "role": "배달부, 오리",
+  "voice": "수다스럽고 급한 말투. '꽥! 바쁘다 바빠!'",
+  "home": "v_plaza",
+  "h": 68,
+  "sheet": "chars/postman.png",
+  "atlas": "chars/postman.json"
+ },
+ "captain": {
+  "name": "든든 대장",
+  "kind": "villager",
+  "role": "토벌대장, 곰",
+  "voice": "듬직한 군인 말투. '~하도록.' 속은 다정하다",
+  "home": "v_plaza",
+  "h": 96,
+  "sheet": "chars/captain.png",
+  "atlas": "chars/captain.json"
+ },
+ "foreman": {
+  "name": "두두 반장",
+  "kind": "villager",
+  "role": "제초반장, 두더지",
+  "voice": "구수한 현장 말투. '~하는 거여', '허리 조심혀'",
+  "home": "f_vine",
+  "h": 62,
+  "sheet": "chars/foreman.png",
+  "atlas": "chars/foreman.json"
+ },
+ "beekeeper": {
+  "name": "붕붕 아주머니",
+  "kind": "villager",
+  "role": "양봉가, 너구리",
+  "voice": "푸근한 아주머니 말투. '아이고~', '꿀 한 숟갈 하고 가'",
+  "home": "f_bee",
+  "h": 72,
+  "sheet": "chars/beekeeper.png",
+  "atlas": "chars/beekeeper.json"
+ },
+ "herbalist": {
+  "name": "솔잎 약초사",
+  "kind": "villager",
+  "role": "약초사, 사슴",
+  "voice": "고요한 존댓말. '…그렇군요.' 숲과 약 이야기만 한다",
+  "home": "w_hut",
+  "h": 86,
+  "sheet": "chars/herbalist.png",
+  "atlas": "chars/herbalist.json"
+ },
+ "kid_kong": {
+  "name": "콩이",
+  "kind": "villager",
+  "role": "꼬마 삼총사 대장",
+  "voice": "씩씩한 아이 말투. '내가 대장이야!'",
+  "home": "v_plaza",
+  "h": 50,
+  "sheet": "chars/kid_kong.png",
+  "atlas": "chars/kid_kong.json"
+ },
+ "kid_pat": {
+  "name": "팥이",
+  "kind": "villager",
+  "role": "꼬마 삼총사",
+  "voice": "새침한 아이 말투. '흥, 그건 내가 먼저 봤거든.'",
+  "home": "v_plaza",
+  "h": 50,
+  "sheet": "chars/kid_pat.png",
+  "atlas": "chars/kid_pat.json"
+ },
+ "kid_bam": {
+  "name": "밤이",
+  "kind": "villager",
+  "role": "꼬마 삼총사 막내",
+  "voice": "울보 아이 말투. '으앙…', '무서워…'",
+  "home": "v_plaza",
+  "h": 50,
+  "sheet": "chars/kid_bam.png",
+  "atlas": "chars/kid_bam.json"
+ },
+ "frog": {
+  "name": "개굴 영감",
+  "kind": "villager",
+  "role": "낚시꾼 영감, 개구리",
+  "voice": "느긋한 말투. 문장 끝에 '개굴.'을 붙이고 낚시로 인생을 말한다",
+  "home": "r_pond",
+  "h": 62,
+  "sheet": "chars/frog.png",
+  "atlas": "chars/frog.json"
+ },
+ "ferryman": {
+  "name": "찰방 뱃사공",
+  "kind": "villager",
+  "role": "뱃사공, 수달",
+  "voice": "시원시원한 반말. 뱃노래를 흥얼거린다",
+  "home": "r_river",
+  "h": 72,
+  "sheet": "chars/ferryman.png",
+  "atlas": "chars/ferryman.json"
+ },
+ "miner": {
+  "name": "단단 광부",
+  "kind": "villager",
+  "role": "광부, 오소리",
+  "voice": "무뚝뚝한 반말. 돌과 광맥 이야기만 한다",
+  "home": "h_quarry",
+  "h": 70,
+  "sheet": "chars/miner.png",
+  "atlas": "chars/miner.json"
+ },
+ "windkeeper": {
+  "name": "메에 바람지기",
+  "kind": "villager",
+  "role": "풍차지기, 염소",
+  "voice": "말끝에 '~메에'를 붙이고 바람으로 날씨를 읽는다",
+  "home": "h_plateau",
+  "h": 78,
+  "sheet": "chars/windkeeper.png",
+  "atlas": "chars/windkeeper.json"
+ },
+ "innkeeper": {
+  "name": "뒤뚱 여관지기",
+  "kind": "villager",
+  "role": "여관지기, 펭귄",
+  "voice": "싹싹한 존댓말. '어서 오세요, 추우셨죠!'",
+  "home": "s_town",
+  "h": 68,
+  "sheet": "chars/innkeeper.png",
+  "atlas": "chars/innkeeper.json"
+ },
+ "snowsmith": {
+  "name": "소복",
+  "kind": "villager",
+  "role": "눈꽃 공예가, 여우",
+  "voice": "조용하고 시처럼 말한다. '눈은 소리를 덮어요.'",
+  "home": "s_town",
+  "h": 74,
+  "sheet": "chars/snowsmith.png",
+  "atlas": "chars/snowsmith.json"
+ },
+ "guardian": {
+  "name": "돌이",
+  "kind": "villager",
+  "role": "유적 수호자, 돌 인형",
+  "voice": "느리게 끊어 말한다. '고리. 는. 돈다.'",
+  "home": "u_gate",
+  "h": 64,
+  "sheet": "chars/guardian.png",
+  "atlas": "chars/guardian.json"
+ },
+ "merchant": {
+  "name": "나비 보부상",
+  "kind": "villager",
+  "role": "떠돌이 상인, 고양이",
+  "voice": "능청스러운 말투. '냐하하, 이건 귀한 거야.'",
+  "home": "v_plaza",
+  "h": 76,
+  "sheet": "chars/merchant.png",
+  "atlas": "chars/merchant.json"
+ },
+ "musician": {
+  "name": "종달 악사",
+  "kind": "villager",
+  "role": "악사, 종달새",
+  "voice": "노래하듯 말한다. '~라라', 박자를 센다",
+  "home": "v_plaza",
+  "h": 58,
+  "sheet": "chars/musician.png",
+  "atlas": "chars/musician.json"
+ },
+ "firefly": {
+  "name": "반디",
+  "kind": "villager",
+  "role": "반딧불 정령 아이",
+  "voice": "수줍게 반짝인다. '반짝…', 짧은 말",
+  "home": "w_marsh",
+  "h": 46,
+  "sheet": "chars/firefly.png",
+  "atlas": "chars/firefly.json"
+ }
+}

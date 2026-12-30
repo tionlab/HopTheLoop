@@ -1,0 +1,754 @@
+{
+ "straw_hat": {
+  "name": "밀짚모자",
+  "slot": "head",
+  "price": 300,
+  "chapter": 1,
+  "views": {
+   "front": {
+    "img": "wear/straw_hat_front.png",
+    "w": 1.55,
+    "x": 0,
+    "y": -0.557
+   },
+   "side": {
+    "img": "wear/straw_hat_side.png",
+    "w": 1.55,
+    "x": -0.04,
+    "y": -0.647
+   },
+   "back": {
+    "img": "wear/straw_hat_front.png",
+    "w": 1.55,
+    "x": 0,
+    "y": -0.557,
+    "mirror": true
+   }
+  }
+ },
+ "flower_crown": {
+  "name": "꽃 화관",
+  "slot": "head",
+  "price": 450,
+  "chapter": 2,
+  "views": {
+   "front": {
+    "img": "wear/flower_crown_front.png",
+    "w": 1.2,
+    "x": 0,
+    "y": -0.52
+   },
+   "side": {
+    "img": "wear/flower_crown_side.png",
+    "w": 1.2,
+    "x": -0.04,
+    "y": -0.445
+   },
+   "back": {
+    "img": "wear/flower_crown_front.png",
+    "w": 1.2,
+    "x": 0,
+    "y": -0.52,
+    "mirror": true
+   }
+  }
+ },
+ "red_cap": {
+  "name": "빨간 모자",
+  "slot": "head",
+  "price": 600,
+  "chapter": 2,
+  "views": {
+   "front": {
+    "img": "wear/red_cap_front.png",
+    "w": 1.3,
+    "x": 0,
+    "y": -0.565
+   },
+   "side": {
+    "img": "wear/red_cap_side.png",
+    "w": 1.3,
+    "x": -0.04,
+    "y": -0.555
+   },
+   "back": {
+    "img": "wear/red_cap_front.png",
+    "w": 1.3,
+    "x": 0,
+    "y": -0.565,
+    "mirror": true
+   }
+  }
+ },
+ "head_ribbon": {
+  "name": "머리 리본",
+  "slot": "head",
+  "price": 900,
+  "chapter": 3,
+  "views": {
+   "front": {
+    "img": "wear/head_ribbon_front.png",
+    "w": 0.95,
+    "x": 0,
+    "y": -0.735
+   },
+   "side": {
+    "img": "wear/head_ribbon_side.png",
+    "w": 0.95,
+    "x": -0.04,
+    "y": -0.842
+   },
+   "back": {
+    "img": "wear/head_ribbon_front.png",
+    "w": 0.95,
+    "x": 0,
+    "y": -0.735,
+    "mirror": true
+   }
+  }
+ },
+ "leaf_hat": {
+  "name": "나뭇잎 모자",
+  "slot": "head",
+  "price": 800,
+  "chapter": 3,
+  "views": {
+   "front": {
+    "img": "wear/leaf_hat_front.png",
+    "w": 1.4,
+    "x": 0,
+    "y": -0.655
+   },
+   "side": {
+    "img": "wear/leaf_hat_side.png",
+    "w": 1.4,
+    "x": -0.04,
+    "y": -0.728
+   },
+   "back": {
+    "img": "wear/leaf_hat_front.png",
+    "w": 1.4,
+    "x": 0,
+    "y": -0.655,
+    "mirror": true
+   }
+  }
+ },
+ "beret": {
+  "name": "베레모",
+  "slot": "head",
+  "price": 1200,
+  "chapter": 4,
+  "views": {
+   "front": {
+    "img": "wear/beret_front.png",
+    "w": 1.15,
+    "x": 0,
+    "y": -0.63
+   },
+   "side": {
+    "img": "wear/beret_side.png",
+    "w": 1.15,
+    "x": -0.04,
+    "y": -0.642
+   },
+   "back": {
+    "img": "wear/beret_front.png",
+    "w": 1.15,
+    "x": 0,
+    "y": -0.63,
+    "mirror": true
+   }
+  }
+ },
+ "carrot_hat": {
+  "name": "당근 모자",
+  "slot": "head",
+  "price": 1500,
+  "chapter": 5,
+  "views": {
+   "front": {
+    "img": "wear/carrot_hat_front.png",
+    "w": 1.05,
+    "x": 0,
+    "y": -0.603
+   },
+   "side": {
+    "img": "wear/carrot_hat_side.png",
+    "w": 1.05,
+    "x": -0.04,
+    "y": -0.652
+   },
+   "back": {
+    "img": "wear/carrot_hat_front.png",
+    "w": 1.05,
+    "x": 0,
+    "y": -0.603,
+    "mirror": true
+   }
+  }
+ },
+ "miner_helmet": {
+  "name": "광부 헬멧",
+  "slot": "head",
+  "price": 2200,
+  "chapter": 6,
+  "views": {
+   "front": {
+    "img": "wear/miner_helmet_front.png",
+    "w": 1.2,
+    "x": 0,
+    "y": -0.58
+   },
+   "side": {
+    "img": "wear/miner_helmet_side.png",
+    "w": 1.2,
+    "x": -0.04,
+    "y": -0.522
+   },
+   "back": {
+    "img": "wear/miner_helmet_front.png",
+    "w": 1.2,
+    "x": 0,
+    "y": -0.58,
+    "mirror": true
+   }
+  }
+ },
+ "earmuffs": {
+  "name": "귀마개",
+  "slot": "head",
+  "price": 2600,
+  "chapter": 8,
+  "views": {
+   "front": {
+    "img": "wear/earmuffs_front.png",
+    "w": 1.42,
+    "x": 0,
+    "y": -0.323
+   },
+   "side": {
+    "img": "wear/earmuffs_side.png",
+    "w": 0.8,
+    "x": -0.04,
+    "y": -0.197
+   },
+   "back": {
+    "img": "wear/earmuffs_front.png",
+    "w": 1.42,
+    "x": 0,
+    "y": -0.323,
+    "mirror": true
+   }
+  }
+ },
+ "knit_hat": {
+  "name": "방울 털모자",
+  "slot": "head",
+  "price": 3000,
+  "chapter": 8,
+  "views": {
+   "front": {
+    "img": "wear/knit_hat_front.png",
+    "w": 1.12,
+    "x": 0,
+    "y": -0.708
+   },
+   "side": {
+    "img": "wear/knit_hat_side.png",
+    "w": 1.12,
+    "x": -0.04,
+    "y": -0.708
+   },
+   "back": {
+    "img": "wear/knit_hat_front.png",
+    "w": 1.12,
+    "x": 0,
+    "y": -0.708,
+    "mirror": true
+   }
+  }
+ },
+ "small_crown": {
+  "name": "작은 왕관",
+  "slot": "head",
+  "price": 12000,
+  "chapter": 9,
+  "views": {
+   "front": {
+    "img": "wear/small_crown_front.png",
+    "w": 0.72,
+    "x": 0,
+    "y": -0.62
+   },
+   "side": {
+    "img": "wear/small_crown_side.png",
+    "w": 0.72,
+    "x": -0.04,
+    "y": -0.667
+   },
+   "back": {
+    "img": "wear/small_crown_front.png",
+    "w": 0.72,
+    "x": 0,
+    "y": -0.62,
+    "mirror": true
+   }
+  }
+ },
+ "ring_circlet": {
+  "name": "고리 머리띠",
+  "slot": "head",
+  "price": 0,
+  "chapter": 10,
+  "views": {
+   "front": {
+    "img": "wear/ring_circlet_front.png",
+    "w": 0.8,
+    "x": 0,
+    "y": -0.91
+   },
+   "side": {
+    "img": "wear/ring_circlet_side.png",
+    "w": 0.8,
+    "x": -0.04,
+    "y": -0.775
+   },
+   "back": {
+    "img": "wear/ring_circlet_front.png",
+    "w": 0.8,
+    "x": 0,
+    "y": -0.91,
+    "mirror": true
+   }
+  }
+ },
+ "red_scarf": {
+  "name": "빨간 목도리",
+  "slot": "neck",
+  "price": 350,
+  "chapter": 1,
+  "views": {
+   "front": {
+    "img": "wear/red_scarf_front.png",
+    "w": 0.74,
+    "x": 0,
+    "y": 0.62
+   },
+   "side": {
+    "img": "wear/red_scarf_front.png",
+    "w": 0.459,
+    "x": 0.1,
+    "y": 0.498
+   },
+   "back": {
+    "img": "wear/red_scarf_front.png",
+    "w": 0.74,
+    "x": 0,
+    "y": 0.62,
+    "mirror": true
+   }
+  }
+ },
+ "blue_bandana": {
+  "name": "파란 두건",
+  "slot": "neck",
+  "price": 500,
+  "chapter": 2,
+  "views": {
+   "front": {
+    "img": "wear/blue_bandana_front.png",
+    "w": 0.7,
+    "x": 0,
+    "y": 0.685
+   },
+   "side": {
+    "img": "wear/blue_bandana_front.png",
+    "w": 0.434,
+    "x": 0.1,
+    "y": 0.539
+   },
+   "back": {
+    "img": "wear/blue_bandana_front.png",
+    "w": 0.7,
+    "x": 0,
+    "y": 0.685,
+    "mirror": true
+   }
+  }
+ },
+ "bow_tie": {
+  "name": "나비넥타이",
+  "slot": "neck",
+  "price": 700,
+  "chapter": 3,
+  "views": {
+   "front": {
+    "img": "wear/bow_tie_front.png",
+    "w": 0.38,
+    "x": 0,
+    "y": 0.397
+   },
+   "side": {
+    "img": "wear/bow_tie_front.png",
+    "w": 0.236,
+    "x": 0.1,
+    "y": 0.36
+   }
+  }
+ },
+ "bell_collar": {
+  "name": "방울 목걸이",
+  "slot": "neck",
+  "price": 1000,
+  "chapter": 3,
+  "views": {
+   "front": {
+    "img": "wear/bell_collar_front.png",
+    "w": 0.62,
+    "x": 0,
+    "y": 0.512
+   },
+   "side": {
+    "img": "wear/bell_collar_front.png",
+    "w": 0.384,
+    "x": 0.1,
+    "y": 0.432
+   }
+  }
+ },
+ "flower_lei": {
+  "name": "꽃목걸이",
+  "slot": "neck",
+  "price": 1400,
+  "chapter": 5,
+  "views": {
+   "front": {
+    "img": "wear/flower_lei_front.png",
+    "w": 0.78,
+    "x": 0,
+    "y": 0.497
+   },
+   "side": {
+    "img": "wear/flower_lei_front.png",
+    "w": 0.484,
+    "x": 0.1,
+    "y": 0.422
+   },
+   "back": {
+    "img": "wear/flower_lei_front.png",
+    "w": 0.78,
+    "x": 0,
+    "y": 0.497,
+    "mirror": true
+   }
+  }
+ },
+ "clover_charm": {
+  "name": "클로버 목걸이",
+  "slot": "neck",
+  "price": 1800,
+  "chapter": 5,
+  "views": {
+   "front": {
+    "img": "wear/clover_charm_front.png",
+    "w": 0.55,
+    "x": 0,
+    "y": 0.478
+   },
+   "side": {
+    "img": "wear/clover_charm_front.png",
+    "w": 0.341,
+    "x": 0.1,
+    "y": 0.41
+   }
+  }
+ },
+ "crystal_pendant": {
+  "name": "수정 목걸이",
+  "slot": "neck",
+  "price": 4000,
+  "chapter": 7,
+  "views": {
+   "front": {
+    "img": "wear/crystal_pendant_front.png",
+    "w": 0.5,
+    "x": 0,
+    "y": 0.535
+   },
+   "side": {
+    "img": "wear/crystal_pendant_front.png",
+    "w": 0.31,
+    "x": 0.1,
+    "y": 0.446
+   }
+  }
+ },
+ "wool_muffler": {
+  "name": "털목도리",
+  "slot": "neck",
+  "price": 3200,
+  "chapter": 8,
+  "views": {
+   "front": {
+    "img": "wear/wool_muffler_front.png",
+    "w": 0.86,
+    "x": 0,
+    "y": 0.56
+   },
+   "side": {
+    "img": "wear/wool_muffler_front.png",
+    "w": 0.533,
+    "x": 0.1,
+    "y": 0.461
+   },
+   "back": {
+    "img": "wear/wool_muffler_front.png",
+    "w": 0.86,
+    "x": 0,
+    "y": 0.56,
+    "mirror": true
+   }
+  }
+ },
+ "medal": {
+  "name": "일꾼 훈장",
+  "slot": "neck",
+  "price": 0,
+  "chapter": 5,
+  "views": {
+   "front": {
+    "img": "wear/medal_front.png",
+    "w": 0.4,
+    "x": 0,
+    "y": 0.59
+   },
+   "side": {
+    "img": "wear/medal_front.png",
+    "w": 0.248,
+    "x": 0.1,
+    "y": 0.48
+   }
+  }
+ },
+ "ring_necklace": {
+  "name": "고리 목걸이",
+  "slot": "neck",
+  "price": 9000,
+  "chapter": 9,
+  "views": {
+   "front": {
+    "img": "wear/ring_necklace_front.png",
+    "w": 0.5,
+    "x": 0,
+    "y": 0.517
+   },
+   "side": {
+    "img": "wear/ring_necklace_front.png",
+    "w": 0.31,
+    "x": 0.1,
+    "y": 0.435
+   }
+  }
+ },
+ "backpack": {
+  "name": "가방",
+  "slot": "back",
+  "price": 800,
+  "chapter": 2,
+  "views": {
+   "back": {
+    "img": "wear/backpack_back.png",
+    "w": 0.72,
+    "x": 0,
+    "y": 0.74
+   },
+   "side": {
+    "img": "wear/backpack_side.png",
+    "w": 0.432,
+    "x": -0.42,
+    "y": 0.74,
+    "behind": false
+   },
+   "front": {
+    "img": "wear/backpack_back.png",
+    "w": 0.72,
+    "x": 0,
+    "y": 0.74,
+    "behind": true
+   }
+  }
+ },
+ "fish_basket": {
+  "name": "낚시 바구니",
+  "slot": "back",
+  "price": 2000,
+  "chapter": 5,
+  "views": {
+   "back": {
+    "img": "wear/fish_basket_back.png",
+    "w": 0.72,
+    "x": 0,
+    "y": 0.74
+   },
+   "side": {
+    "img": "wear/fish_basket_side.png",
+    "w": 0.432,
+    "x": -0.42,
+    "y": 0.74,
+    "behind": false
+   },
+   "front": {
+    "img": "wear/fish_basket_back.png",
+    "w": 0.72,
+    "x": 0,
+    "y": 0.74,
+    "behind": true
+   }
+  }
+ },
+ "cape": {
+  "name": "모험가 망토",
+  "slot": "back",
+  "price": 2500,
+  "chapter": 4,
+  "views": {
+   "back": {
+    "img": "wear/cape_back.png",
+    "w": 0.95,
+    "x": 0,
+    "y": 0.7
+   },
+   "side": {
+    "img": "wear/cape_side.png",
+    "w": 0.57,
+    "x": -0.42,
+    "y": 0.7,
+    "behind": false
+   },
+   "front": {
+    "img": "wear/cape_back.png",
+    "w": 0.95,
+    "x": 0,
+    "y": 0.7,
+    "behind": true
+   }
+  }
+ },
+ "bee_wings": {
+  "name": "꿀벌 날개",
+  "slot": "back",
+  "price": 3500,
+  "chapter": 5,
+  "views": {
+   "back": {
+    "img": "wear/bee_wings_back.png",
+    "w": 1.9,
+    "x": 0,
+    "y": 0.58
+   },
+   "side": {
+    "img": "wear/bee_wings_side.png",
+    "w": 1.14,
+    "x": -0.42,
+    "y": 0.58,
+    "behind": true
+   },
+   "front": {
+    "img": "wear/bee_wings_back.png",
+    "w": 1.9,
+    "x": 0,
+    "y": 0.58,
+    "behind": true
+   }
+  }
+ },
+ "ring_wings": {
+  "name": "빛나는 고리 날개",
+  "slot": "back",
+  "price": 0,
+  "chapter": 10,
+  "views": {
+   "back": {
+    "img": "wear/ring_wings_back.png",
+    "w": 1.9,
+    "x": 0,
+    "y": 0.58
+   },
+   "side": {
+    "img": "wear/ring_wings_side.png",
+    "w": 1.14,
+    "x": -0.42,
+    "y": 0.58,
+    "behind": true
+   },
+   "front": {
+    "img": "wear/ring_wings_back.png",
+    "w": 1.9,
+    "x": 0,
+    "y": 0.58,
+    "behind": true
+   }
+  }
+ },
+ "round_glasses": {
+  "name": "동그란 안경",
+  "slot": "face",
+  "price": 900,
+  "chapter": 3,
+  "views": {
+   "front": {
+    "img": "wear/round_glasses_front.png",
+    "w": 1.0,
+    "x": 0,
+    "y": 0.02
+   },
+   "side": {
+    "img": "wear/round_glasses_side.png",
+    "w": 0.7,
+    "x": 0.3,
+    "y": 0.02
+   }
+  }
+ },
+ "flower_sticker": {
+  "name": "꽃 스티커",
+  "slot": "face",
+  "price": 600,
+  "chapter": 2,
+  "views": {
+   "front": {
+    "img": "wear/flower_sticker_front.png",
+    "w": 0.3,
+    "x": 0.27,
+    "y": 0.2
+   },
+   "side": {
+    "img": "wear/flower_sticker_side.png",
+    "w": 0.21,
+    "x": 0.2,
+    "y": 0.2
+   }
+  }
+ },
+ "sunglasses": {
+  "name": "선글라스",
+  "slot": "face",
+  "price": 2800,
+  "chapter": 6,
+  "views": {
+   "front": {
+    "img": "wear/sunglasses_front.png",
+    "w": 1.02,
+    "x": 0,
+    "y": 0.02
+   },
+   "side": {
+    "img": "wear/sunglasses_side.png",
+    "w": 0.714,
+    "x": 0.3,
+    "y": 0.02
+   }
+  }
+ }
+}

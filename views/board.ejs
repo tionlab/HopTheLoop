@@ -1,0 +1,17 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <section class="box">
+    <% if (!rows.length) { %><p class="dim">새싹 일꾼 등급부터 의뢰를 받을 수 있어요.</p><% } %>
+    <% rows.forEach((r) => { %>
+      <div class="row">
+        <span><b><%= r.b.title %></b><small>경험치 <%= r.b.reward.exp %> · 코인 <%= r.b.reward.coins %>
+          <% if (r.rec && !r.done) { %> · 진행 <%= r.rec.count %> / <%= r.b.objectives[0].count %><% } %></small></span>
+        <% if (!r.rec) { %>
+          <form method="post" action="/board/accept/<%= r.b.id %>"><button>받기</button></form>
+        <% } else if (r.done) { %>
+          <form method="post" action="/board/report/<%= r.b.id %>"><button>보고하기</button></form>
+        <% } else { %><span class="tag">진행 중</span><% } %>
+      </div>
+    <% }) %>
+  </section>
+</main>

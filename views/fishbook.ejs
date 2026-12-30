@@ -1,0 +1,10 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <section class="box grid">
+    <% fish.forEach((code) => { const got = p.fishbook.includes(code); %>
+      <div class="cell <%= got ? '' : 'unknown' %>">
+        <img src="<%= assets %><%= items[code].icon %>" alt=""><span><%= got ? items[code].name : '???' %></span>
+      </div>
+    <% }) %>
+  </section>
+</main>

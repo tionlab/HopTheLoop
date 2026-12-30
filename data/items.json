@@ -1,0 +1,1529 @@
+{
+ "carrot": {
+  "name": "당근",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "밭에서 뽑은 싱싱한 당근",
+  "icon": "items/carrot.png",
+  "sell": 4
+ },
+ "clover": {
+  "name": "클로버",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "언덕에서 자라는 네잎클로버",
+  "icon": "items/clover.png",
+  "sell": 3
+ },
+ "weed_fiber": {
+  "name": "덩굴 섬유",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "뽑은 덩굴풀에서 나온 질긴 섬유",
+  "icon": "items/weed_fiber.png",
+  "sell": 2
+ },
+ "jelly_g": {
+  "name": "초록 젤리",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "초록 슬라임이 남긴 말랑한 젤리",
+  "icon": "items/jelly_g.png",
+  "sell": 5
+ },
+ "grass_seed": {
+  "name": "풀씨",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "풀뭉치가 흘린 작은 씨앗",
+  "icon": "items/grass_seed.png",
+  "sell": 3
+ },
+ "acorn": {
+  "name": "도토리",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "밭쥐 도둑이 떨어뜨린 도토리",
+  "icon": "items/acorn.png",
+  "sell": 6
+ },
+ "bee_fluff": {
+  "name": "벌 솜털",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "화난 벌의 보송한 솜털",
+  "icon": "items/bee_fluff.png",
+  "sell": 8
+ },
+ "honey": {
+  "name": "꿀",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "꽃밭 벌통에서 얻은 달콤한 꿀",
+  "icon": "items/honey.png",
+  "sell": 12
+ },
+ "king_jelly": {
+  "name": "왕 젤리",
+  "kind": "mat",
+  "tier": 1,
+  "desc": "왕 슬라임이 남긴 큼직한 젤리",
+  "icon": "items/king_jelly.png",
+  "sell": 80
+ },
+ "jelly_p": {
+  "name": "보라 젤리",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "보라 슬라임이 남긴 젤리",
+  "icon": "items/jelly_p.png",
+  "sell": 14
+ },
+ "mushroom": {
+  "name": "버섯",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "숲에서 딴 갈색 버섯",
+  "icon": "items/mushroom.png",
+  "sell": 10
+ },
+ "spore": {
+  "name": "독버섯 포자",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "독버섯 꼬마가 뿌리는 포자",
+  "icon": "items/spore.png",
+  "sell": 16
+ },
+ "herb": {
+  "name": "약초",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "약으로 쓰는 푸른 잎",
+  "icon": "items/herb.png",
+  "sell": 12
+ },
+ "thorn": {
+  "name": "가시",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "가시 덩굴에서 떨어진 가시",
+  "icon": "items/thorn.png",
+  "sell": 15
+ },
+ "branch": {
+  "name": "나뭇가지",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "땔감과 재료로 쓰는 잔가지",
+  "icon": "items/branch.png",
+  "sell": 6
+ },
+ "berry": {
+  "name": "숲딸기",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "새콤달콤한 빨간 열매",
+  "icon": "items/berry.png",
+  "sell": 9
+ },
+ "glowshroom": {
+  "name": "빛버섯",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "어둠 속에서 빛나는 버섯",
+  "icon": "items/glowshroom.png",
+  "sell": 28
+ },
+ "wisp_ember": {
+  "name": "도깨비 불씨",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "도깨비불이 남긴 파란 불씨",
+  "icon": "items/wisp_ember.png",
+  "sell": 30
+ },
+ "toad_oil": {
+  "name": "두꺼비 기름",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "늪 두꺼비에게서 얻은 기름",
+  "icon": "items/toad_oil.png",
+  "sell": 26
+ },
+ "chief_petal": {
+  "name": "대장의 꽃잎",
+  "kind": "mat",
+  "tier": 2,
+  "desc": "덩굴 대장의 붉은 꽃잎",
+  "icon": "items/chief_petal.png",
+  "sell": 200
+ },
+ "jelly_b": {
+  "name": "물방울 젤리",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "물방울 슬라임이 남긴 젤리",
+  "icon": "items/jelly_b.png",
+  "sell": 30
+ },
+ "reed": {
+  "name": "갈대",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "강가에서 벤 갈대",
+  "icon": "items/reed.png",
+  "sell": 14
+ },
+ "shell": {
+  "name": "조개껍데기",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "강가에서 주운 분홍 조개",
+  "icon": "items/shell.png",
+  "sell": 22
+ },
+ "river_stone": {
+  "name": "강돌",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "물살에 닳은 둥근 돌",
+  "icon": "items/river_stone.png",
+  "sell": 18
+ },
+ "claw": {
+  "name": "가재 집게",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "집게 가재의 단단한 집게",
+  "icon": "items/claw.png",
+  "sell": 36
+ },
+ "reed_tuft": {
+  "name": "갈대 솜",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "갈대 정령의 보드라운 솜",
+  "icon": "items/reed_tuft.png",
+  "sell": 34
+ },
+ "bat_fur": {
+  "name": "박쥐 털",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "동굴 박쥐의 보라색 털",
+  "icon": "items/bat_fur.png",
+  "sell": 40
+ },
+ "catfish_whisker": {
+  "name": "메기 수염",
+  "kind": "mat",
+  "tier": 3,
+  "desc": "늪의 왕 메기의 긴 수염",
+  "icon": "items/catfish_whisker.png",
+  "sell": 400
+ },
+ "dry_grass": {
+  "name": "마른 풀",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "고원에서 벤 마른 풀",
+  "icon": "items/dry_grass.png",
+  "sell": 20
+ },
+ "copper": {
+  "name": "구리 광석",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "채석장에서 캔 구리 광석",
+  "icon": "items/copper.png",
+  "sell": 45
+ },
+ "iron": {
+  "name": "철 광석",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "단단한 철 광석",
+  "icon": "items/iron.png",
+  "sell": 70
+ },
+ "pebble_core": {
+  "name": "돌멩이 심",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "돌멩이 꼬마의 따뜻한 심",
+  "icon": "items/pebble_core.png",
+  "sell": 55
+ },
+ "wind_fluff": {
+  "name": "바람 솜",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "바람 솜털이 남긴 솜",
+  "icon": "items/wind_fluff.png",
+  "sell": 60
+ },
+ "dust": {
+  "name": "바람 가루",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "돌개바람이 남긴 반짝 가루",
+  "icon": "items/dust.png",
+  "sell": 58
+ },
+ "crystal": {
+  "name": "수정",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "수정 동굴에서 캔 맑은 수정",
+  "icon": "items/crystal.png",
+  "sell": 110
+ },
+ "scale": {
+  "name": "수정 비늘",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "수정 도마뱀의 반짝이는 비늘",
+  "icon": "items/scale.png",
+  "sell": 95
+ },
+ "giant_heart": {
+  "name": "거인의 돌심장",
+  "kind": "mat",
+  "tier": 4,
+  "desc": "바위 거인의 이끼 낀 돌심장",
+  "icon": "items/giant_heart.png",
+  "sell": 700
+ },
+ "pine_cone": {
+  "name": "솔방울",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "눈 덮인 소나무의 솔방울",
+  "icon": "items/pine_cone.png",
+  "sell": 40
+ },
+ "snow_herb": {
+  "name": "눈꽃풀",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "눈 속에서 피는 하얀 풀꽃",
+  "icon": "items/snow_herb.png",
+  "sell": 80
+ },
+ "ice_shard": {
+  "name": "얼음 결정",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "호수에서 캔 맑은 얼음",
+  "icon": "items/ice_shard.png",
+  "sell": 100
+ },
+ "jelly_s": {
+  "name": "눈 젤리",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "눈뭉치 슬라임이 남긴 젤리",
+  "icon": "items/jelly_s.png",
+  "sell": 90
+ },
+ "ice_wing": {
+  "name": "얼음 날개 조각",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "고드름 박쥐의 날개 조각",
+  "icon": "items/ice_wing.png",
+  "sell": 120
+ },
+ "frost_fur": {
+  "name": "서리 털",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "서리 늑대의 하얀 털",
+  "icon": "items/frost_fur.png",
+  "sell": 130
+ },
+ "coal": {
+  "name": "숯 단추",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "장난꾸러기 눈사람의 단추",
+  "icon": "items/coal.png",
+  "sell": 110
+ },
+ "bear_tuft": {
+  "name": "큰곰의 털뭉치",
+  "kind": "mat",
+  "tier": 5,
+  "desc": "서리 큰곰이 건넨 털뭉치",
+  "icon": "items/bear_tuft.png",
+  "sell": 1000
+ },
+ "gear": {
+  "name": "녹슨 톱니",
+  "kind": "mat",
+  "tier": 6,
+  "desc": "고리 인형에서 떨어진 톱니",
+  "icon": "items/gear.png",
+  "sell": 160
+ },
+ "shadow_thorn": {
+  "name": "그림자 가시",
+  "kind": "mat",
+  "tier": 6,
+  "desc": "그림자 덩굴의 검은 가시",
+  "icon": "items/shadow_thorn.png",
+  "sell": 180
+ },
+ "bell_shard": {
+  "name": "방울 조각",
+  "kind": "mat",
+  "tier": 6,
+  "desc": "녹슨 방울의 깨진 조각",
+  "icon": "items/bell_shard.png",
+  "sell": 200
+ },
+ "light_dust": {
+  "name": "빛가루",
+  "kind": "mat",
+  "tier": 6,
+  "desc": "빛 잃은 정령이 남긴 가루",
+  "icon": "items/light_dust.png",
+  "sell": 220
+ },
+ "ring_piece": {
+  "name": "고리 조각",
+  "kind": "mat",
+  "tier": 6,
+  "desc": "옛 고리석에서 떨어진 조각",
+  "icon": "items/ring_piece.png",
+  "sell": 300
+ },
+ "king_seed": {
+  "name": "넝쿨왕의 씨앗",
+  "kind": "mat",
+  "tier": 6,
+  "desc": "넝쿨왕이 남긴 마지막 씨앗",
+  "icon": "items/king_seed.png",
+  "sell": 3000
+ },
+ "f_minnow": {
+  "name": "피라미",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "연못에서 가장 흔한 물고기",
+  "icon": "items/f_minnow.png",
+  "sell": 6
+ },
+ "f_medaka": {
+  "name": "송사리",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "떼 지어 다니는 작은 물고기",
+  "icon": "items/f_medaka.png",
+  "sell": 5
+ },
+ "f_crucian": {
+  "name": "붕어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "통통한 연못 붕어",
+  "icon": "items/f_crucian.png",
+  "sell": 8
+ },
+ "f_snail": {
+  "name": "다슬기",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "돌에 붙어 사는 다슬기",
+  "icon": "items/f_snail.png",
+  "sell": 9
+ },
+ "f_loach": {
+  "name": "미꾸라지",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "진흙 속에 숨는 미꾸라지",
+  "icon": "items/f_loach.png",
+  "sell": 10
+ },
+ "f_shrimp": {
+  "name": "민물새우",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "투명한 민물새우",
+  "icon": "items/f_shrimp.png",
+  "sell": 12
+ },
+ "f_carp": {
+  "name": "잉어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "묵직한 연못 잉어",
+  "icon": "items/f_carp.png",
+  "sell": 30
+ },
+ "f_goldfish": {
+  "name": "금붕어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "누가 풀어 준 듯한 금붕어",
+  "icon": "items/f_goldfish.png",
+  "sell": 45
+ },
+ "f_mooncarp": {
+  "name": "달빛 잉어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "달 밝은 밤에만 낚이는 잉어",
+  "icon": "items/f_mooncarp.png",
+  "sell": 300
+ },
+ "f_sweetfish": {
+  "name": "은어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "맑은 강에 사는 은어",
+  "icon": "items/f_sweetfish.png",
+  "sell": 25
+ },
+ "f_crayfish": {
+  "name": "가재",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "돌 틈에 사는 가재",
+  "icon": "items/f_crayfish.png",
+  "sell": 28
+ },
+ "f_catfish": {
+  "name": "메기",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "수염 긴 강 메기",
+  "icon": "items/f_catfish.png",
+  "sell": 55
+ },
+ "f_mandarin": {
+  "name": "쏘가리",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "얼룩무늬 쏘가리",
+  "icon": "items/f_mandarin.png",
+  "sell": 60
+ },
+ "f_trout": {
+  "name": "송어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "힘이 센 강 송어",
+  "icon": "items/f_trout.png",
+  "sell": 70
+ },
+ "f_salmon": {
+  "name": "연어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "강을 거슬러 오르는 연어",
+  "icon": "items/f_salmon.png",
+  "sell": 90
+ },
+ "f_rainbow": {
+  "name": "무지개 송어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "옆줄이 무지갯빛인 송어",
+  "icon": "items/f_rainbow.png",
+  "sell": 180
+ },
+ "f_goldcarp": {
+  "name": "황금 잉어",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "강의 주인이라 불리는 잉어",
+  "icon": "items/f_goldcarp.png",
+  "sell": 500
+ },
+ "f_cavefish": {
+  "name": "동굴 장님고기",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "눈이 없는 하얀 동굴 물고기",
+  "icon": "items/f_cavefish.png",
+  "sell": 80
+ },
+ "f_glowfish": {
+  "name": "반딧불 고기",
+  "kind": "fish",
+  "tier": 3,
+  "desc": "꼬리가 빛나는 물고기",
+  "icon": "items/f_glowfish.png",
+  "sell": 150
+ },
+ "f_crystalfish": {
+  "name": "수정 물고기",
+  "kind": "fish",
+  "tier": 4,
+  "desc": "비늘이 수정 같은 물고기",
+  "icon": "items/f_crystalfish.png",
+  "sell": 250
+ },
+ "f_mudskipper": {
+  "name": "늪 망둥어",
+  "kind": "fish",
+  "tier": 2,
+  "desc": "진흙 위를 뛰는 망둥어",
+  "icon": "items/f_mudskipper.png",
+  "sell": 40
+ },
+ "f_snakehead": {
+  "name": "늪 가물치",
+  "kind": "fish",
+  "tier": 2,
+  "desc": "늪의 사나운 가물치",
+  "icon": "items/f_snakehead.png",
+  "sell": 120
+ },
+ "f_smelt": {
+  "name": "빙어",
+  "kind": "fish",
+  "tier": 5,
+  "desc": "얼음 구멍으로 낚는 빙어",
+  "icon": "items/f_smelt.png",
+  "sell": 60
+ },
+ "f_icecrucian": {
+  "name": "얼음 붕어",
+  "kind": "fish",
+  "tier": 5,
+  "desc": "얼음 밑에서 자는 붕어",
+  "icon": "items/f_icecrucian.png",
+  "sell": 100
+ },
+ "f_cherry": {
+  "name": "산천어",
+  "kind": "fish",
+  "tier": 5,
+  "desc": "찬물에 사는 산천어",
+  "icon": "items/f_cherry.png",
+  "sell": 110
+ },
+ "f_lenok": {
+  "name": "열목어",
+  "kind": "fish",
+  "tier": 5,
+  "desc": "눈이 붉은 찬물 고기",
+  "icon": "items/f_lenok.png",
+  "sell": 140
+ },
+ "f_snowtrout": {
+  "name": "눈꽃 송어",
+  "kind": "fish",
+  "tier": 5,
+  "desc": "눈꽃 무늬가 있는 송어",
+  "icon": "items/f_snowtrout.png",
+  "sell": 260
+ },
+ "f_frostcat": {
+  "name": "서리 메기",
+  "kind": "fish",
+  "tier": 5,
+  "desc": "수염에 서리가 낀 메기",
+  "icon": "items/f_frostcat.png",
+  "sell": 320
+ },
+ "f_lightmedaka": {
+  "name": "빛 송사리",
+  "kind": "fish",
+  "tier": 6,
+  "desc": "유적 연못의 빛나는 송사리",
+  "icon": "items/f_lightmedaka.png",
+  "sell": 400
+ },
+ "f_ringfish": {
+  "name": "고리 물고기",
+  "kind": "fish",
+  "tier": 6,
+  "desc": "몸을 고리처럼 마는 전설의 물고기",
+  "icon": "items/f_ringfish.png",
+  "sell": 1500
+ },
+ "juice": {
+  "name": "당근 주스",
+  "kind": "food",
+  "tier": 1,
+  "desc": "카페의 대표 음료",
+  "icon": "items/juice.png",
+  "energy": 40,
+  "sell": 7,
+  "buy": 30
+ },
+ "clover_tea": {
+  "name": "클로버 차",
+  "kind": "food",
+  "tier": 1,
+  "desc": "향긋한 클로버 차",
+  "icon": "items/clover_tea.png",
+  "energy": 30,
+  "sell": 5,
+  "buy": 22
+ },
+ "acorn_bar": {
+  "name": "도토리 바",
+  "kind": "food",
+  "tier": 1,
+  "desc": "든든한 도토리 간식",
+  "icon": "items/acorn_bar.png",
+  "energy": 50,
+  "sell": 10,
+  "buy": 40
+ },
+ "honey_carrot": {
+  "name": "꿀 당근",
+  "kind": "food",
+  "tier": 1,
+  "desc": "꿀을 바른 구운 당근",
+  "icon": "items/honey_carrot.png",
+  "energy": 60,
+  "sell": 10
+ },
+ "carrot_cake": {
+  "name": "당근 케이크",
+  "kind": "food",
+  "tier": 1,
+  "desc": "폭신한 당근 케이크",
+  "icon": "items/carrot_cake.png",
+  "energy": 90,
+  "sell": 20,
+  "buy": 80
+ },
+ "honey_tea": {
+  "name": "꿀차",
+  "kind": "food",
+  "tier": 1,
+  "desc": "몸이 풀리는 따뜻한 꿀차",
+  "icon": "items/honey_tea.png",
+  "energy": 70,
+  "sell": 15,
+  "buy": 60
+ },
+ "mush_soup": {
+  "name": "버섯 수프",
+  "kind": "food",
+  "tier": 2,
+  "desc": "숲 버섯으로 끓인 수프",
+  "icon": "items/mush_soup.png",
+  "energy": 80,
+  "sell": 13
+ },
+ "herb_porridge": {
+  "name": "약초 죽",
+  "kind": "food",
+  "tier": 2,
+  "desc": "기운을 돋우는 약초 죽",
+  "icon": "items/herb_porridge.png",
+  "energy": 100,
+  "sell": 16
+ },
+ "berry_pie": {
+  "name": "숲딸기 파이",
+  "kind": "food",
+  "tier": 2,
+  "desc": "새콤달콤한 파이",
+  "icon": "items/berry_pie.png",
+  "energy": 110,
+  "sell": 18
+ },
+ "glow_tea": {
+  "name": "빛버섯 차",
+  "kind": "food",
+  "tier": 2,
+  "desc": "은은하게 빛나는 차",
+  "icon": "items/glow_tea.png",
+  "energy": 150,
+  "sell": 25
+ },
+ "grilled_fish": {
+  "name": "구운 생선",
+  "kind": "food",
+  "tier": 3,
+  "desc": "노릇하게 구운 생선",
+  "icon": "items/grilled_fish.png",
+  "energy": 70,
+  "sell": 11
+ },
+ "shrimp_fry": {
+  "name": "새우 튀김",
+  "kind": "food",
+  "tier": 3,
+  "desc": "바삭한 새우 튀김",
+  "icon": "items/shrimp_fry.png",
+  "energy": 90,
+  "sell": 15
+ },
+ "fish_stew": {
+  "name": "생선 스튜",
+  "kind": "food",
+  "tier": 3,
+  "desc": "생선을 듬뿍 넣은 스튜",
+  "icon": "items/fish_stew.png",
+  "energy": 130,
+  "sell": 21
+ },
+ "salmon_steak": {
+  "name": "연어 구이",
+  "kind": "food",
+  "tier": 3,
+  "desc": "두툼한 연어 구이",
+  "icon": "items/salmon_steak.png",
+  "energy": 160,
+  "sell": 26
+ },
+ "spicy_stew": {
+  "name": "얼큰 매운탕",
+  "kind": "food",
+  "tier": 3,
+  "desc": "속이 풀리는 매운탕",
+  "icon": "items/spicy_stew.png",
+  "energy": 200,
+  "sell": 33
+ },
+ "rice_cake": {
+  "name": "꿀떡",
+  "kind": "food",
+  "tier": 4,
+  "desc": "꿀을 넣은 말랑한 떡",
+  "icon": "items/rice_cake.png",
+  "energy": 120,
+  "sell": 20
+ },
+ "miner_lunch": {
+  "name": "광부 도시락",
+  "kind": "food",
+  "tier": 4,
+  "desc": "채석장 인기 도시락",
+  "icon": "items/miner_lunch.png",
+  "energy": 170,
+  "sell": 37,
+  "buy": 150
+ },
+ "crystal_candy": {
+  "name": "수정 사탕",
+  "kind": "food",
+  "tier": 4,
+  "desc": "수정처럼 맑은 사탕",
+  "icon": "items/crystal_candy.png",
+  "energy": 180,
+  "sell": 30
+ },
+ "pine_soup": {
+  "name": "솔방울 수프",
+  "kind": "food",
+  "tier": 5,
+  "desc": "눈꽃 마을의 별미",
+  "icon": "items/pine_soup.png",
+  "energy": 130,
+  "sell": 21
+ },
+ "cocoa": {
+  "name": "따뜻한 코코아",
+  "kind": "food",
+  "tier": 5,
+  "desc": "눈꽃 여관의 코코아",
+  "icon": "items/cocoa.png",
+  "energy": 140,
+  "sell": 30,
+  "buy": 120
+ },
+ "snow_ice": {
+  "name": "눈꽃 빙수",
+  "kind": "food",
+  "tier": 5,
+  "desc": "눈으로 만든 빙수",
+  "icon": "items/snow_ice.png",
+  "energy": 120,
+  "sell": 20
+ },
+ "festival_cake": {
+  "name": "축제 떡",
+  "kind": "food",
+  "tier": 6,
+  "desc": "축제 날 나눠 먹는 떡",
+  "icon": "items/festival_cake.png",
+  "energy": 300,
+  "sell": 50
+ },
+ "ring_feast": {
+  "name": "고리 만찬",
+  "kind": "food",
+  "tier": 6,
+  "desc": "온 마을이 함께 차린 만찬",
+  "icon": "items/ring_feast.png",
+  "energy": 400,
+  "sell": 66
+ },
+ "lunch_box": {
+  "name": "일꾼 도시락",
+  "kind": "food",
+  "tier": 1,
+  "desc": "접수처에서 파는 도시락",
+  "icon": "items/lunch_box.png",
+  "energy": 60,
+  "sell": 13,
+  "buy": 55
+ },
+ "sword": {
+  "name": "나무 칼",
+  "kind": "tool",
+  "tier": 1,
+  "desc": "토벌에 쓰는 나무 칼. 강화할수록 세진다",
+  "icon": "items/sword.png"
+ },
+ "sickle": {
+  "name": "호미",
+  "kind": "tool",
+  "tier": 1,
+  "desc": "덩굴풀을 뽑는 호미",
+  "icon": "items/sickle.png"
+ },
+ "rod": {
+  "name": "낚싯대",
+  "kind": "tool",
+  "tier": 3,
+  "desc": "물고기를 낚는 낚싯대",
+  "icon": "items/rod.png"
+ },
+ "pickaxe": {
+  "name": "곡괭이",
+  "kind": "tool",
+  "tier": 4,
+  "desc": "광석과 수정을 캐는 곡괭이",
+  "icon": "items/pickaxe.png"
+ },
+ "worker_book": {
+  "name": "일꾼 수첩",
+  "kind": "key",
+  "tier": 1,
+  "desc": "일한 기록과 등급이 적히는 수첩",
+  "icon": "items/worker_book.png"
+ },
+ "island_map": {
+  "name": "섬 지도",
+  "kind": "key",
+  "tier": 1,
+  "desc": "솜뭉치가 그린 고리섬 지도",
+  "icon": "items/island_map.png"
+ },
+ "flyer": {
+  "name": "옛 축제 전단",
+  "kind": "key",
+  "tier": 1,
+  "desc": "빛바랜 고리 넘기 축제 전단",
+  "icon": "items/flyer.png"
+ },
+ "letter": {
+  "name": "편지",
+  "kind": "key",
+  "tier": 1,
+  "desc": "누군가에게 전할 편지",
+  "icon": "items/letter.png"
+ },
+ "old_bell": {
+  "name": "낡은 방울",
+  "kind": "key",
+  "tier": 1,
+  "desc": "예전 축제에서 쓰던 방울",
+  "icon": "items/old_bell.png"
+ },
+ "herb_note": {
+  "name": "약초 수첩",
+  "kind": "key",
+  "tier": 2,
+  "desc": "솔잎 약초사의 조제법",
+  "icon": "items/herb_note.png"
+ },
+ "antidote": {
+  "name": "해독약",
+  "kind": "key",
+  "tier": 2,
+  "desc": "독버섯 포자를 풀어 주는 약",
+  "icon": "items/antidote.png"
+ },
+ "kid_drawing": {
+  "name": "꼬마의 그림",
+  "kind": "key",
+  "tier": 2,
+  "desc": "꼬마 삼총사가 그린 그림",
+  "icon": "items/kid_drawing.png"
+ },
+ "boat_ticket": {
+  "name": "나룻배표",
+  "kind": "key",
+  "tier": 3,
+  "desc": "강 건너 고원으로 가는 표",
+  "icon": "items/boat_ticket.png"
+ },
+ "lantern": {
+  "name": "축제 등불",
+  "kind": "key",
+  "tier": 3,
+  "desc": "잔치 때 거는 종이 등불",
+  "icon": "items/lantern.png"
+ },
+ "mill_gear": {
+  "name": "풍차 톱니",
+  "kind": "key",
+  "tier": 4,
+  "desc": "큰 풍차를 다시 돌릴 톱니",
+  "icon": "items/mill_gear.png"
+ },
+ "rubbing": {
+  "name": "벽화 탁본",
+  "kind": "key",
+  "tier": 4,
+  "desc": "수정 동굴 벽화를 뜬 종이",
+  "icon": "items/rubbing.png"
+ },
+ "supply_box": {
+  "name": "보급 상자",
+  "kind": "key",
+  "tier": 5,
+  "desc": "눈꽃 마을로 보낼 식량",
+  "icon": "items/supply_box.png"
+ },
+ "drum": {
+  "name": "북",
+  "kind": "key",
+  "tier": 5,
+  "desc": "축제 장단을 맞추는 북",
+  "icon": "items/drum.png"
+ },
+ "flute": {
+  "name": "피리",
+  "kind": "key",
+  "tier": 5,
+  "desc": "종달 악사의 피리",
+  "icon": "items/flute.png"
+ },
+ "music_sheet": {
+  "name": "악보",
+  "kind": "key",
+  "tier": 5,
+  "desc": "고리 넘기 노래의 악보",
+  "icon": "items/music_sheet.png"
+ },
+ "ring_key": {
+  "name": "고리 열쇠",
+  "kind": "key",
+  "tier": 6,
+  "desc": "유적의 문을 여는 열쇠",
+  "icon": "items/ring_key.png"
+ },
+ "guardian_core": {
+  "name": "수호자의 심",
+  "kind": "key",
+  "tier": 6,
+  "desc": "돌이가 맡긴 빛나는 심",
+  "icon": "items/guardian_core.png"
+ },
+ "banner": {
+  "name": "축제 깃발",
+  "kind": "key",
+  "tier": 6,
+  "desc": "축제 날 광장에 거는 깃발",
+  "icon": "items/banner.png"
+ },
+ "ring_ribbon": {
+  "name": "고리 리본",
+  "kind": "key",
+  "tier": 6,
+  "desc": "큰 고리를 넘은 이에게 주는 리본",
+  "icon": "items/ring_ribbon.png"
+ },
+ "gem": {
+  "name": "고리 보석",
+  "kind": "token",
+  "tier": 1,
+  "desc": "특별 상점에서 쓰는 보석",
+  "icon": "items/gem.png"
+ },
+ "straw_hat": {
+  "name": "밀짚모자",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 300,
+  "chapter": 1,
+  "icon": "wear/straw_hat_front.png"
+ },
+ "flower_crown": {
+  "name": "꽃 화관",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 450,
+  "chapter": 2,
+  "icon": "wear/flower_crown_front.png"
+ },
+ "red_cap": {
+  "name": "빨간 모자",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 600,
+  "chapter": 2,
+  "icon": "wear/red_cap_front.png"
+ },
+ "head_ribbon": {
+  "name": "머리 리본",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 900,
+  "chapter": 3,
+  "icon": "wear/head_ribbon_front.png"
+ },
+ "leaf_hat": {
+  "name": "나뭇잎 모자",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 800,
+  "chapter": 3,
+  "icon": "wear/leaf_hat_front.png"
+ },
+ "beret": {
+  "name": "베레모",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 1200,
+  "chapter": 4,
+  "icon": "wear/beret_front.png"
+ },
+ "carrot_hat": {
+  "name": "당근 모자",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 1500,
+  "chapter": 5,
+  "icon": "wear/carrot_hat_front.png"
+ },
+ "miner_helmet": {
+  "name": "광부 헬멧",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 2200,
+  "chapter": 6,
+  "icon": "wear/miner_helmet_front.png"
+ },
+ "earmuffs": {
+  "name": "귀마개",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 2600,
+  "chapter": 8,
+  "icon": "wear/earmuffs_front.png"
+ },
+ "knit_hat": {
+  "name": "방울 털모자",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 3000,
+  "chapter": 8,
+  "icon": "wear/knit_hat_front.png"
+ },
+ "small_crown": {
+  "name": "작은 왕관",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 25000,
+  "chapter": 9,
+  "icon": "wear/small_crown_front.png"
+ },
+ "ring_circlet": {
+  "name": "고리 머리띠",
+  "kind": "wear",
+  "slot": "head",
+  "buy": 0,
+  "chapter": 10,
+  "icon": "wear/ring_circlet_front.png"
+ },
+ "red_scarf": {
+  "name": "빨간 목도리",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 350,
+  "chapter": 1,
+  "icon": "wear/red_scarf_front.png"
+ },
+ "blue_bandana": {
+  "name": "파란 두건",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 500,
+  "chapter": 2,
+  "icon": "wear/blue_bandana_front.png"
+ },
+ "bow_tie": {
+  "name": "나비넥타이",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 700,
+  "chapter": 3,
+  "icon": "wear/bow_tie_front.png"
+ },
+ "bell_collar": {
+  "name": "방울 목걸이",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 1000,
+  "chapter": 3,
+  "icon": "wear/bell_collar_front.png"
+ },
+ "flower_lei": {
+  "name": "꽃목걸이",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 1400,
+  "chapter": 5,
+  "icon": "wear/flower_lei_front.png"
+ },
+ "clover_charm": {
+  "name": "클로버 목걸이",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 1800,
+  "chapter": 5,
+  "icon": "wear/clover_charm_front.png"
+ },
+ "crystal_pendant": {
+  "name": "수정 목걸이",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 4000,
+  "chapter": 7,
+  "icon": "wear/crystal_pendant_front.png"
+ },
+ "wool_muffler": {
+  "name": "털목도리",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 3200,
+  "chapter": 8,
+  "icon": "wear/wool_muffler_front.png"
+ },
+ "medal": {
+  "name": "일꾼 훈장",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 0,
+  "chapter": 5,
+  "icon": "wear/medal_front.png"
+ },
+ "ring_necklace": {
+  "name": "고리 목걸이",
+  "kind": "wear",
+  "slot": "neck",
+  "buy": 15000,
+  "chapter": 9,
+  "icon": "wear/ring_necklace_front.png"
+ },
+ "backpack": {
+  "name": "가방",
+  "kind": "wear",
+  "slot": "back",
+  "buy": 800,
+  "chapter": 2,
+  "icon": "wear/backpack_back.png"
+ },
+ "fish_basket": {
+  "name": "낚시 바구니",
+  "kind": "wear",
+  "slot": "back",
+  "buy": 2000,
+  "chapter": 5,
+  "icon": "wear/fish_basket_back.png"
+ },
+ "cape": {
+  "name": "모험가 망토",
+  "kind": "wear",
+  "slot": "back",
+  "buy": 2500,
+  "chapter": 4,
+  "icon": "wear/cape_back.png"
+ },
+ "bee_wings": {
+  "name": "꿀벌 날개",
+  "kind": "wear",
+  "slot": "back",
+  "buy": 3500,
+  "chapter": 5,
+  "icon": "wear/bee_wings_back.png"
+ },
+ "ring_wings": {
+  "name": "빛나는 고리 날개",
+  "kind": "wear",
+  "slot": "back",
+  "buy": 0,
+  "chapter": 10,
+  "icon": "wear/ring_wings_back.png"
+ },
+ "round_glasses": {
+  "name": "동그란 안경",
+  "kind": "wear",
+  "slot": "face",
+  "buy": 900,
+  "chapter": 3,
+  "icon": "wear/round_glasses_front.png"
+ },
+ "flower_sticker": {
+  "name": "꽃 스티커",
+  "kind": "wear",
+  "slot": "face",
+  "buy": 600,
+  "chapter": 2,
+  "icon": "wear/flower_sticker_front.png"
+ },
+ "sunglasses": {
+  "name": "선글라스",
+  "kind": "wear",
+  "slot": "face",
+  "buy": 2800,
+  "chapter": 6,
+  "icon": "wear/sunglasses_front.png"
+ },
+ "bed": {
+  "name": "침대",
+  "kind": "furniture",
+  "buy": 400,
+  "chapter": 1,
+  "sprite": "furniture/bed.png",
+  "h": 96
+ },
+ "table": {
+  "name": "식탁",
+  "kind": "furniture",
+  "buy": 300,
+  "chapter": 1,
+  "sprite": "furniture/table.png",
+  "h": 84
+ },
+ "chair": {
+  "name": "나무 의자",
+  "kind": "furniture",
+  "buy": 180,
+  "chapter": 1,
+  "sprite": "furniture/chair.png",
+  "h": 48
+ },
+ "bookshelf": {
+  "name": "책장",
+  "kind": "furniture",
+  "buy": 500,
+  "chapter": 1,
+  "sprite": "furniture/bookshelf.png",
+  "h": 110
+ },
+ "plant": {
+  "name": "화분",
+  "kind": "furniture",
+  "buy": 120,
+  "chapter": 1,
+  "sprite": "furniture/plant.png",
+  "h": 56
+ },
+ "rug": {
+  "name": "동그란 깔개",
+  "kind": "furniture",
+  "buy": 250,
+  "chapter": 1,
+  "sprite": "furniture/rug.png",
+  "h": 70
+ },
+ "shelf": {
+  "name": "컵 선반",
+  "kind": "furniture",
+  "buy": 220,
+  "chapter": 2,
+  "sprite": "furniture/shelf.png",
+  "h": 52
+ },
+ "hatshelf": {
+  "name": "모자 선반",
+  "kind": "furniture",
+  "buy": 260,
+  "chapter": 2,
+  "sprite": "furniture/hatshelf.png",
+  "h": 52
+ },
+ "sofa": {
+  "name": "소파",
+  "kind": "furniture",
+  "buy": 900,
+  "chapter": 2,
+  "sprite": "furniture/sofa.png",
+  "h": 70
+ },
+ "floor_lamp": {
+  "name": "스탠드",
+  "kind": "furniture",
+  "buy": 350,
+  "chapter": 2,
+  "sprite": "furniture/floor_lamp.png",
+  "h": 90
+ },
+ "flower_vase": {
+  "name": "꽃병",
+  "kind": "furniture",
+  "buy": 200,
+  "chapter": 2,
+  "sprite": "furniture/flower_vase.png",
+  "h": 44
+ },
+ "desk": {
+  "name": "책상",
+  "kind": "furniture",
+  "buy": 600,
+  "chapter": 3,
+  "sprite": "furniture/desk.png",
+  "h": 70
+ },
+ "wardrobe": {
+  "name": "옷장",
+  "kind": "furniture",
+  "buy": 1200,
+  "chapter": 3,
+  "sprite": "furniture/wardrobe.png",
+  "h": 112
+ },
+ "chest": {
+  "name": "보관 상자",
+  "kind": "furniture",
+  "buy": 800,
+  "chapter": 3,
+  "sprite": "furniture/chest.png",
+  "h": 54
+ },
+ "clock": {
+  "name": "벽시계",
+  "kind": "furniture",
+  "buy": 450,
+  "chapter": 3,
+  "sprite": "furniture/clock.png",
+  "h": 46
+ },
+ "painting_carrot": {
+  "name": "당근 그림",
+  "kind": "furniture",
+  "buy": 500,
+  "chapter": 3,
+  "sprite": "furniture/painting_carrot.png",
+  "h": 50
+ },
+ "carpet_red": {
+  "name": "빨간 카펫",
+  "kind": "furniture",
+  "buy": 700,
+  "chapter": 4,
+  "sprite": "furniture/carpet_red.png",
+  "h": 64
+ },
+ "carpet_blue": {
+  "name": "파란 카펫",
+  "kind": "furniture",
+  "buy": 700,
+  "chapter": 4,
+  "sprite": "furniture/carpet_blue.png",
+  "h": 64
+ },
+ "mush_stool": {
+  "name": "버섯 의자",
+  "kind": "furniture",
+  "buy": 650,
+  "chapter": 4,
+  "sprite": "furniture/mush_stool.png",
+  "h": 46
+ },
+ "stove": {
+  "name": "화덕",
+  "kind": "furniture",
+  "buy": 1500,
+  "chapter": 4,
+  "sprite": "furniture/stove.png",
+  "h": 84
+ },
+ "fireplace": {
+  "name": "벽난로",
+  "kind": "furniture",
+  "buy": 2500,
+  "chapter": 5,
+  "sprite": "furniture/fireplace.png",
+  "h": 100
+ },
+ "fish_tank": {
+  "name": "어항",
+  "kind": "furniture",
+  "buy": 1800,
+  "chapter": 5,
+  "sprite": "furniture/fish_tank.png",
+  "h": 60
+ },
+ "carrot_cushion": {
+  "name": "당근 쿠션",
+  "kind": "furniture",
+  "buy": 550,
+  "chapter": 5,
+  "sprite": "furniture/carrot_cushion.png",
+  "h": 40
+ },
+ "gramophone": {
+  "name": "축음기",
+  "kind": "furniture",
+  "buy": 3200,
+  "chapter": 6,
+  "sprite": "furniture/gramophone.png",
+  "h": 70
+ },
+ "trophy_case": {
+  "name": "트로피 장식장",
+  "kind": "furniture",
+  "buy": 4000,
+  "chapter": 6,
+  "sprite": "furniture/trophy_case.png",
+  "h": 104
+ },
+ "crystal_lamp": {
+  "name": "수정 등",
+  "kind": "furniture",
+  "buy": 3600,
+  "chapter": 7,
+  "sprite": "furniture/crystal_lamp.png",
+  "h": 64
+ },
+ "snow_doll": {
+  "name": "눈사람 인형",
+  "kind": "furniture",
+  "buy": 2400,
+  "chapter": 8,
+  "sprite": "furniture/snow_doll.png",
+  "h": 54
+ },
+ "bunny_doll": {
+  "name": "토끼 인형",
+  "kind": "furniture",
+  "buy": 1600,
+  "chapter": 8,
+  "sprite": "furniture/bunny_doll.png",
+  "h": 54
+ },
+ "painting_ring": {
+  "name": "고리 그림",
+  "kind": "furniture",
+  "buy": 10000,
+  "chapter": 9,
+  "sprite": "furniture/painting_ring.png",
+  "h": 54
+ },
+ "ring_ornament": {
+  "name": "고리 장식",
+  "kind": "furniture",
+  "buy": 20000,
+  "chapter": 10,
+  "sprite": "furniture/ring_ornament.png",
+  "h": 70
+ }
+}

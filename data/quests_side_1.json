@@ -1,0 +1,815 @@
+[
+ {
+  "id": "s1_01",
+  "title": "꽥 배달부의 부탁",
+  "giver": "postman",
+  "map": "v_plaza",
+  "level": 3,
+  "after": "m102",
+  "objectives": [
+   {
+    "type": "talk",
+    "npc": "grocer"
+   },
+   {
+    "type": "talk",
+    "npc": "smith"
+   },
+   {
+    "type": "talk",
+    "npc": "cafeowner"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 90,
+   "coins": 30,
+   "items": []
+  },
+  "summary": "날개를 삐끗한 꽥 배달부 대신 시장과 카페에 편지 세 통을 전한다. 주민들과 처음 인사를 튼다.",
+  "minutes": 3
+ },
+ {
+  "id": "s1_02",
+  "title": "꼬마들의 숨바꼭질",
+  "giver": "kid_kong",
+  "map": "v_plaza",
+  "level": 3,
+  "after": "m102",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "v_plaza",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 130,
+   "coins": 40,
+   "items": []
+  },
+  "summary": "콩이가 술래를 떠넘긴다. 광장 곳곳에 숨은 팥이와 밤이를 찾는다. 밤이는 숨다가 잠들어 있다.",
+  "minutes": 4
+ },
+ {
+  "id": "s1_03",
+  "title": "허수아비 속 채우기",
+  "giver": "mongsil",
+  "map": "f_carrot",
+  "level": 3,
+  "after": "m104",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "weed_fiber",
+    "count": 20,
+    "npc": "mongsil"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 90,
+   "coins": 30,
+   "items": []
+  },
+  "summary": "몽실이가 들판 허수아비의 속이 다 빠졌다며 덩굴 섬유로 채워 넣자고 한다. 뽑은 풀도 쓸모가 있다는 걸 배운다.",
+  "minutes": 3
+ },
+ {
+  "id": "s1_04",
+  "title": "도토리의 재고 조사",
+  "giver": "grocer",
+  "map": "v_market",
+  "level": 3,
+  "after": "m105",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "carrot",
+    "count": 20,
+    "npc": "grocer"
+   },
+   {
+    "type": "deliver",
+    "item": "weed_fiber",
+    "count": 15,
+    "npc": "grocer"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 210,
+   "coins": 70,
+   "items": []
+  },
+  "summary": "도토리가 가게 재고가 바닥이라며 당근과 덩굴 섬유를 사들인다. 값을 깎으려다 제 꾀에 넘어간다.",
+  "minutes": 7
+ },
+ {
+  "id": "s1_05",
+  "title": "라떼 사장의 당근 주문",
+  "giver": "cafeowner",
+  "map": "v_cafe",
+  "level": 3,
+  "after": "m106",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "carrot",
+    "count": 25,
+    "npc": "cafeowner"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 180,
+   "coins": 60,
+   "items": []
+  },
+  "summary": "카페 주스에 쓸 당근이 떨어졌다. 라떼 사장은 급할 것 없다며 천천히 가져오라 하고, 딸기가 옆에서 발을 동동 구른다.",
+  "minutes": 6
+ },
+ {
+  "id": "s1_06",
+  "title": "시든 화단",
+  "giver": "tailor",
+  "map": "v_market",
+  "level": 3,
+  "after": "m103",
+  "objectives": [
+   {
+    "type": "weed",
+    "count": 15
+   },
+   {
+    "type": "deliver",
+    "item": "weed_fiber",
+    "count": 10,
+    "npc": "tailor"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 170,
+   "coins": 55,
+   "items": []
+  },
+  "summary": "푹신의 가게 앞 화단까지 덩굴풀이 번졌다. 뽑아 낸 섬유로 푹신이 화단 끈을 엮는다.",
+  "minutes": 5
+ },
+ {
+  "id": "s1_07",
+  "title": "새 집 꾸미기",
+  "giver": "carpenter",
+  "map": "v_market",
+  "level": 3,
+  "after": "m107",
+  "objectives": [
+   {
+    "type": "place",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 100,
+   "coins": 35,
+   "items": []
+  },
+  "summary": "뚝딱 목수가 빈 굴은 굴이 아니라며 가구를 세 개는 놓아야 집이라고 우긴다. 놓고 나면 방명록 받침대를 자랑한다.",
+  "minutes": 3
+ },
+ {
+  "id": "s1_08",
+  "title": "초코의 준비 운동",
+  "giver": "choco",
+  "map": "v_plaza",
+  "level": 3,
+  "after": "m108",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "slime_g",
+    "count": 20
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 340,
+   "coins": 115,
+   "items": []
+  },
+  "summary": "초코가 토벌대 견습의 준비 운동이라며 초록 슬라임 토벌 시합을 건다. 초코는 숫자를 자꾸 틀리게 센다.",
+  "minutes": 11
+ },
+ {
+  "id": "s1_09",
+  "title": "젤리 수집가",
+  "giver": "merchant",
+  "map": "v_plaza",
+  "level": 3,
+  "after": "m108",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "jelly_g",
+    "count": 15,
+    "npc": "merchant"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 450,
+   "coins": 150,
+   "items": []
+  },
+  "summary": "나비 보부상이 초록 젤리를 모은다. 어디에 쓰느냐고 물으면 냐하하 웃기만 한다.",
+  "minutes": 14
+ },
+ {
+  "id": "s1_10",
+  "title": "고리 무늬 베끼기",
+  "giver": "librarian",
+  "map": "v_hall",
+  "level": 3,
+  "after": "m109",
+  "objectives": [
+   {
+    "type": "talk",
+    "npc": "mocha"
+   },
+   {
+    "type": "explore",
+    "map": "f_carrot",
+    "count": 2
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 140,
+   "coins": 45,
+   "items": []
+  },
+  "summary": "부엉 사서가 들판 돌의 무늬를 기록해 두고 싶어 한다. 모카에게 종이를 받아 무늬를 베껴 온다.",
+  "minutes": 4
+ },
+ {
+  "id": "s1_11",
+  "title": "촌장의 산책길",
+  "giver": "elder",
+  "map": "v_hall",
+  "level": 7,
+  "after": "m110",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "f_carrot",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 280,
+   "coins": 100,
+   "items": []
+  },
+  "summary": "무릎이 시큰한 촌장 대신 들판을 한 바퀴 돌아보고 온다. 촌장은 옛 들판 이야기를 하다 말끝을 흐린다.",
+  "minutes": 5
+ },
+ {
+  "id": "s1_12",
+  "title": "접수원의 밀린 서류",
+  "giver": "clerk",
+  "map": "v_hall",
+  "level": 7,
+  "after": "m110",
+  "objectives": [
+   {
+    "type": "weed",
+    "count": 30
+   },
+   {
+    "type": "kill",
+    "monster": "slime_g",
+    "count": 15
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 770,
+   "coins": 265,
+   "items": []
+  },
+  "summary": "방울 접수원이 밀린 의뢰서를 한 묶음 내민다. 다 하고 오면 도장을 쾅쾅 찍으며 신이 난다.",
+  "minutes": 13
+ },
+ {
+  "id": "s1_13",
+  "title": "네잎클로버 찾기",
+  "giver": "kid_pat",
+  "map": "v_plaza",
+  "level": 7,
+  "after": "m201",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "clover",
+    "count": 25,
+    "npc": "kid_pat"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 290,
+   "coins": 100,
+   "items": []
+  },
+  "summary": "팥이가 네잎클로버를 찾아 달라고 한다. 고리섬 클로버는 전부 네 잎이라는 걸 알고 팥이가 토라진다.",
+  "minutes": 5
+ },
+ {
+  "id": "s1_14",
+  "title": "솜뭉치의 측량",
+  "giver": "somi",
+  "map": "f_clover",
+  "level": 7,
+  "after": "m201",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "f_clover",
+    "count": 4
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 290,
+   "coins": 100,
+   "items": []
+  },
+  "summary": "솜뭉치가 언덕 지도를 그리는데 혼자서는 멀리 못 간다. 대신 네 곳을 살피고 걸음 수를 알려 준다.",
+  "minutes": 5
+ },
+ {
+  "id": "s1_15",
+  "title": "대장간 땔감",
+  "giver": "smith",
+  "map": "v_market",
+  "level": 7,
+  "after": "m201",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "branch",
+    "count": 25,
+    "npc": "smith"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 290,
+   "coins": 100,
+   "items": []
+  },
+  "summary": "가시 대장의 화로에 넣을 나뭇가지가 떨어졌다. 말은 '흠.' 한마디지만 불 앞에 자리를 내준다.",
+  "minutes": 5
+ },
+ {
+  "id": "s1_16",
+  "title": "제초반 신입 교육",
+  "giver": "foreman",
+  "map": "f_vine",
+  "level": 7,
+  "after": "m202",
+  "objectives": [
+   {
+    "type": "weed",
+    "count": 50
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 460,
+   "coins": 160,
+   "items": []
+  },
+  "summary": "두두 반장이 허리 펴는 법부터 가르친다. 덩굴은 뿌리째 뽑아야 한다는 요령을 배운다.",
+  "minutes": 8
+ },
+ {
+  "id": "s1_17",
+  "title": "악사의 새 줄",
+  "giver": "musician",
+  "map": "v_plaza",
+  "level": 7,
+  "after": "m202",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "weed_fiber",
+    "count": 30,
+    "npc": "musician"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 220,
+   "coins": 75,
+   "items": []
+  },
+  "summary": "종달 악사의 악기 줄이 끊어졌다. 덩굴 섬유를 꼬아 새 줄을 만든다. 악사는 요즘 광장에 노래 들을 이가 없다고 한다.",
+  "minutes": 4
+ },
+ {
+  "id": "s1_18",
+  "title": "굴러다니는 것들",
+  "giver": "foreman",
+  "map": "f_vine",
+  "level": 7,
+  "after": "m203",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "tumble",
+    "count": 25
+   },
+   {
+    "type": "gather",
+    "item": "grass_seed",
+    "count": 12
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 750,
+   "coins": 260,
+   "items": []
+  },
+  "summary": "풀뭉치가 흘린 풀씨에서 또 덩굴이 난다. 풀뭉치를 토벌하고 풀씨를 주워 온다.",
+  "minutes": 13
+ },
+ {
+  "id": "s1_19",
+  "title": "도둑의 도토리",
+  "giver": "grocer",
+  "map": "v_market",
+  "level": 7,
+  "after": "m204",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "mouse",
+    "count": 20
+   },
+   {
+    "type": "deliver",
+    "item": "acorn",
+    "count": 12,
+    "npc": "grocer"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 740,
+   "coins": 260,
+   "items": []
+  },
+  "summary": "밭쥐 도둑이 숨겨 둔 도토리를 되찾는다. 도토리는 제 이름이 도토리라 남 일 같지 않다고 한다.",
+  "minutes": 13
+ },
+ {
+  "id": "s1_20",
+  "title": "낚시 초보 탈출",
+  "giver": "frog",
+  "map": "r_pond",
+  "level": 7,
+  "after": "m205",
+  "objectives": [
+   {
+    "type": "fish",
+    "count": 20
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 560,
+   "coins": 195,
+   "items": []
+  },
+  "summary": "개굴 영감이 스무 마리는 낚아야 손맛을 안다고 한다. 기다리는 것도 낚시라는 말을 듣는다.",
+  "minutes": 10
+ },
+ {
+  "id": "s1_21",
+  "title": "연못 식구들",
+  "giver": "frog",
+  "map": "r_pond",
+  "level": 7,
+  "after": "m205",
+  "objectives": [
+   {
+    "type": "fishkinds",
+    "count": 5
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 460,
+   "coins": 160,
+   "items": []
+  },
+  "summary": "연못에 사는 물고기 다섯 종류를 낚아 개굴 영감에게 보여 준다. 영감은 한 마리씩 이름을 불러 준다.",
+  "minutes": 8
+ },
+ {
+  "id": "s1_22",
+  "title": "조개 줍기",
+  "giver": "merchant",
+  "map": "v_plaza",
+  "level": 7,
+  "after": "m205",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "shell",
+    "count": 8,
+    "npc": "merchant"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 220,
+   "coins": 75,
+   "items": []
+  },
+  "summary": "나비 보부상이 연못가 조개껍데기를 찾는다. 다른 섬에서는 이게 돈이라고 허풍을 떤다.",
+  "minutes": 4
+ },
+ {
+  "id": "s1_23",
+  "title": "갈대 발",
+  "giver": "carpenter",
+  "map": "v_market",
+  "level": 7,
+  "after": "m205",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "reed",
+    "count": 15,
+    "npc": "carpenter"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 240,
+   "coins": 85,
+   "items": []
+  },
+  "summary": "뚝딱 목수가 카페 창에 달 갈대 발을 엮는다. 갈대는 연못가에서 뜯는다.",
+  "minutes": 4
+ },
+ {
+  "id": "s1_24",
+  "title": "잉어를 보고 싶어",
+  "giver": "kid_bam",
+  "map": "v_plaza",
+  "level": 7,
+  "after": "m205",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "f_carp",
+    "count": 1,
+    "npc": "kid_bam"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 560,
+   "coins": 195,
+   "items": []
+  },
+  "summary": "밤이가 그림책에서 본 잉어를 진짜로 보고 싶어 한다. 낚아다 보여 주면 무섭다며 울다가 웃는다.",
+  "minutes": 10
+ },
+ {
+  "id": "s1_25",
+  "title": "꽃밭에 뿌릴 씨",
+  "giver": "beekeeper",
+  "map": "f_bee",
+  "level": 7,
+  "after": "m206",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "grass_seed",
+    "count": 15,
+    "npc": "beekeeper"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 850,
+   "coins": 295,
+   "items": []
+  },
+  "summary": "붕붕 아주머니가 꽃밭 빈자리에 뿌릴 풀씨를 구한다. 꿀 한 숟갈을 얻어먹는다.",
+  "minutes": 15
+ },
+ {
+  "id": "s1_26",
+  "title": "벌 솜털 베개",
+  "giver": "tailor",
+  "map": "v_market",
+  "level": 7,
+  "after": "m206",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "bee_fluff",
+    "count": 12,
+    "npc": "tailor"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 740,
+   "coins": 260,
+   "items": []
+  },
+  "summary": "푹신이 벌 솜털로 베개를 만든다. 완성된 베개는 잠을 못 이루는 촌장에게 간다.",
+  "minutes": 13
+ },
+ {
+  "id": "s1_27",
+  "title": "촌장의 꿀차",
+  "giver": "elder",
+  "map": "v_hall",
+  "level": 7,
+  "after": "m206",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "honey",
+    "count": 6,
+    "npc": "elder"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 230,
+   "coins": 80,
+   "items": []
+  },
+  "summary": "목이 칼칼한 촌장에게 꿀을 가져다준다. 촌장은 예전엔 꿀을 온 마을이 나눠 먹는 날이 있었다고 하다가 입을 다문다.",
+  "minutes": 4
+ },
+ {
+  "id": "s1_28",
+  "title": "꽃밭의 불청객",
+  "giver": "beekeeper",
+  "map": "f_bee",
+  "level": 7,
+  "after": "m206",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "bee",
+    "count": 25
+   },
+   {
+    "type": "kill",
+    "monster": "mouse",
+    "count": 10
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1020,
+   "coins": 355,
+   "items": []
+  },
+  "summary": "화난 벌과 밭쥐가 벌통을 괴롭힌다. 쫓아내고 나면 벌들이 다시 꿀을 모은다.",
+  "minutes": 18
+ },
+ {
+  "id": "s1_29",
+  "title": "딸기의 당근 케이크",
+  "giver": "berry",
+  "map": "v_cafe",
+  "level": 7,
+  "after": "m206",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "carrot_cake",
+    "count": 2
+   },
+   {
+    "type": "deliver",
+    "item": "carrot_cake",
+    "count": 2,
+    "npc": "berry"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 290,
+   "coins": 100,
+   "items": []
+  },
+  "summary": "딸기가 새 메뉴를 같이 만들어 보자고 한다. 화덕 쓰는 법을 배운다. 첫 케이크는 조금 탄다.",
+  "minutes": 5
+ },
+ {
+  "id": "s1_30",
+  "title": "꼬마들의 간식",
+  "giver": "kid_kong",
+  "map": "v_plaza",
+  "level": 7,
+  "after": "m206",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "honey_carrot",
+    "count": 3
+   },
+   {
+    "type": "deliver",
+    "item": "honey_carrot",
+    "count": 3,
+    "npc": "kid_kong"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 250,
+   "coins": 85,
+   "items": []
+  },
+  "summary": "콩이가 대장의 명령이라며 꿀 당근 세 개를 요구한다. 하나씩 나눠 먹고 밤이 것은 콩이가 반을 떼어 준다.",
+  "minutes": 4
+ },
+ {
+  "id": "s1_31",
+  "title": "토벌대 순찰",
+  "giver": "captain",
+  "map": "v_plaza",
+  "level": 7,
+  "after": "m207",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "slime_g",
+    "count": 20
+   },
+   {
+    "type": "kill",
+    "monster": "tumble",
+    "count": 20
+   },
+   {
+    "type": "kill",
+    "monster": "mouse",
+    "count": 15
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1620,
+   "coins": 565,
+   "items": []
+  },
+  "summary": "든든 대장이 들판 세 곳 순찰을 맡긴다. 보고를 마치면 대장이 말없이 어깨를 두드린다.",
+  "minutes": 28
+ },
+ {
+  "id": "s1_32",
+  "title": "덩굴 벌판 대청소",
+  "giver": "foreman",
+  "map": "f_vine",
+  "level": 7,
+  "after": "m210",
+  "objectives": [
+   {
+    "type": "weed",
+    "count": 60
+   },
+   {
+    "type": "kill",
+    "monster": "tumble",
+    "count": 20
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1090,
+   "coins": 380,
+   "items": []
+  },
+  "summary": "왕 슬라임이 사라진 벌판을 제초반과 함께 치운다. 두두 반장이 올해 처음으로 일찍 퇴근한다.",
+  "minutes": 19
+ }
+]

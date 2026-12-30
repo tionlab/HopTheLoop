@@ -1,0 +1,13 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <section class="box">
+    <% top.forEach((r, i) => { %>
+      <div class="row">
+        <span class="rank-no"><%= i + 1 %></span><img src="<%= assets %>faces/p_<%= r.fur %>_happy.png" alt="">
+        <span><b><%= r.name %></b><small>Lv.<%= r.level %> · <%= r.coins %>코인</small></span>
+        <a class="button ghost" href="/houses/<%= r.userId %>/guestbook">방명록</a>
+        <a class="button" href="/houses/<%= r.userId %>/visit">놀러 가기</a>
+      </div>
+    <% }) %>
+  </section>
+</main>

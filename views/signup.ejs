@@ -1,0 +1,21 @@
+<div class="auth signup">
+  <div class="welcome">
+    <h2>고리섬 일꾼 모집!</h2>
+    <div class="bunnies">
+      <% ['white', 'brown', 'cream', 'gray', 'pink'].forEach((f) => { %><img src="<%= assets %>faces/p_<%= f %>_happy.png" alt=""><% }) %>
+    </div>
+    <p>당근 밭 일 · 슬라임 토벌 · 낚시<br>카페에서 쉬고, 내 토끼굴 꾸미기</p>
+  </div>
+  <div class="card">
+    <nav class="tabs"><a href="/login">로그인</a><a class="on" href="/signup">가입하기</a></nav>
+    <h1>새 일꾼 등록</h1>
+    <p class="sub">아이디는 띄어쓰기 없이 3~16자, 비밀번호는 4자 이상</p>
+    <% if (notice) { %><p class="notice"><%= notice %></p><% } %>
+    <% if (error) { %><p class="error"><%= error %></p><% } %>
+    <form method="post" action="/auth/signup">
+      <label>아이디<input name="username"></label>
+      <label>비밀번호<input name="password" type="password"></label>
+      <button>가입하기</button>
+    </form>
+  </div>
+</div>

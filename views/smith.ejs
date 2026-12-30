@@ -1,0 +1,13 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <section class="box">
+    <% rows.forEach((r) => { %>
+      <form class="row" method="post" action="/smith/upgrade/<%= r.tool %>">
+        <span><b><%= r.name %> <%= r.now %>단계</b>
+          <% if (r.next) { %><small><%= r.next.effect || r.next.name || '' %></small>
+          <small>필요: <%= r.next.coins %>코인<% (r.next.materials || []).forEach((m) => { %> · <%= items[m.item].name %> <%= m.count %>개<% }) %></small><% } %></span>
+        <% if (r.next) { %><button>강화</button><% } else { %><span class="tag">최고 단계</span><% } %>
+      </form>
+    <% }) %>
+  </section>
+</main>

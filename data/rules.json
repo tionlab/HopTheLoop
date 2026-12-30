@@ -1,0 +1,114 @@
+{
+ "screen": {
+  "w": 800,
+  "h": 450
+ },
+ "move_speed": 220,
+ "talk_range": 70,
+ "work_range": 45,
+ "spot_range": 40,
+ "poll_ms": 400,
+ "autosave_s": 30,
+ "attack": {
+  "range": 80,
+  "interval_ms": 600,
+  "energy": 0
+ },
+ "monster": {
+  "wander_s": 2,
+  "speed": 90,
+  "chase_range": 180,
+  "hit_range": 44,
+  "hit_interval_ms": 1200,
+  "respawn_s": 10,
+  "share_window_s": 3
+ },
+ "boss": {
+  "hit_interval_ms": 2400,
+  "special_every": 3,
+  "special_warn_ms": 1000,
+  "special_mult": 2,
+  "special_range": 150,
+  "rematch_per_day": 1,
+  "rematch_reward": 0.5
+ },
+ "energy": {
+  "safe_regen_every_s": 5,
+  "safe_regen": 1,
+  "faint_wake_map": "v_cafe",
+  "faint_refill": 0.5,
+  "faint_coin_loss": 0.1,
+  "faint_coin_loss_max": 300
+ },
+ "rest": {
+  "cafe_cost": 20,
+  "cafe_seconds": 10,
+  "bed_seconds": 20,
+  "campfire_seconds": 20
+ },
+ "work": {
+  "gather_ms": 700
+ },
+ "fishing": {
+  "cast_ms": 700,
+  "wait_s_by_rod": [
+   [
+    6,
+    20
+   ],
+   [
+    5,
+    16
+   ],
+   [
+    5,
+    16
+   ],
+   [
+    3,
+    10
+   ]
+  ],
+  "bite_window_ms": 2200,
+  "lag_grace_ms": 700,
+  "reel_sweep_ms": 900,
+  "green_pct": 28,
+  "reel_slack_pct": 3,
+  "rare_bite_window_ms": 800,
+  "reel_ms": 1500,
+  "energy": 2,
+  "rare_weight_below": 8
+ },
+ "board": {
+  "count_by_rank": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   6
+  ],
+  "refill_minutes": 10,
+  "exp_bonus": 1.5
+ },
+ "house": {
+  "grid": 25
+ },
+ "chat": {
+  "keep": 50,
+  "max_len": 60
+ },
+ "guestbook": {
+  "max_len": 60,
+  "keep": 30
+ },
+ "offline_after_s": 10,
+ "vine_king_first": {
+  "hp_floor": 0.5,
+  "ends_when_energy_below": 0.3
+ },
+ "vine_king_second": {
+  "hp_mult": 0.5,
+  "atk_mult": 0.5
+ }
+}

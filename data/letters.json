@@ -1,0 +1,122 @@
+[
+ {
+  "id": "letter_01",
+  "title": "새싹 일꾼 합격 통지서",
+  "from": "clerk",
+  "after": "m110"
+ },
+ {
+  "id": "letter_02",
+  "title": "당근 값을 후하게 쳤어",
+  "from": "grocer",
+  "after": "m204"
+ },
+ {
+  "id": "letter_03",
+  "title": "왕 슬라임 소식",
+  "from": "foreman",
+  "after": "m210"
+ },
+ {
+  "id": "letter_04",
+  "title": "해독약 덕분에",
+  "from": "herbalist",
+  "after": "m305"
+ },
+ {
+  "id": "letter_05",
+  "title": "{name}에게, 밤이가",
+  "from": "kid_bam",
+  "after": "m404"
+ },
+ {
+  "id": "letter_06",
+  "title": "강 위의 안부",
+  "from": "ferryman",
+  "after": "m507"
+ },
+ {
+  "id": "letter_07",
+  "title": "잔치에 와 주셔서",
+  "from": "berry",
+  "after": "m509"
+ },
+ {
+  "id": "letter_08",
+  "title": "풍차 바람 소식",
+  "from": "windkeeper",
+  "after": "m607"
+ },
+ {
+  "id": "letter_09",
+  "title": "바위 거인의 뒷이야기",
+  "from": "miner",
+  "after": "m609"
+ },
+ {
+  "id": "letter_10",
+  "title": "글자를 읽으며",
+  "from": "elder",
+  "after": "m705"
+ },
+ {
+  "id": "letter_11",
+  "title": "까망",
+  "from": "kkamang",
+  "after": "m709"
+ },
+ {
+  "id": "letter_12",
+  "title": "눈꽃 마을에서",
+  "from": "innkeeper",
+  "after": "m803"
+ },
+ {
+  "id": "letter_13",
+  "title": "눈 위의 시",
+  "from": "snowsmith",
+  "after": "m809"
+ },
+ {
+  "id": "letter_14",
+  "title": "고리 넘기 축제 초대장",
+  "from": "cafeowner",
+  "after": "m908"
+ },
+ {
+  "id": "letter_15",
+  "title": "음악 초대 편지",
+  "from": "musician",
+  "after": "m909"
+ },
+ {
+  "id": "letter_16",
+  "title": "초코의 도전장",
+  "from": "choco",
+  "after": "m1009"
+ },
+ {
+  "id": "letter_17",
+  "title": "지도 끝에서",
+  "from": "somi",
+  "after": "m1009"
+ },
+ {
+  "id": "letter_18",
+  "title": "모카의 서신",
+  "from": "mocha",
+  "after": "m1009"
+ },
+ {
+  "id": "letter_19",
+  "title": "멀리서 온 나비 편지",
+  "from": "merchant",
+  "after": "m1009"
+ },
+ {
+  "id": "letter_20",
+  "title": "돌이",
+  "from": "guardian",
+  "after": "m1009"
+ }
+]

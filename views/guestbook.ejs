@@ -1,0 +1,21 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <form class="box row" method="post" action="/houses/<%= ownerId %>/guestbook">
+    <input class="grow" name="text" placeholder="한마디 남기기 (60자까지)"><button>남기기</button>
+  </form>
+  <section class="box">
+    <% if (!notes.length) { %><p class="dim">아직 남긴 글이 없어요.</p><% } %>
+    <% notes.forEach((n) => { %>
+      <div class="row">
+        <span><b><%= n.authorName %></b><small><%= n.createdAt.toLocaleString('ko-KR') %></small><%= n.text %></span>
+        <% if (n.authorId === p.id) { %>
+          <form method="post" action="/guestbook/<%= n._id %>?_method=PUT"><input name="text" value="<%= n.text %>"><button>고치기</button></form>
+        <% } %>
+        <% if (n.authorId === p.id || ownerId === p.id) { %>
+          <form method="post" action="/guestbook/<%= n._id %>?_method=DELETE"><button class="ghost">지우기</button></form>
+        <% } %>
+      </div>
+    <% }) %>
+  </section>
+  <% if (ownerId !== p.id) { %><a class="button" href="/houses/<%= ownerId %>/visit">이 토끼굴에 놀러 가기</a><% } %>
+</main>

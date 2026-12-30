@@ -1,0 +1,27 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <p class="dim">좌표는 토끼굴 바닥 기준이에요 (가로 60~740, 세로 150~420). <a href="/houses/<%= p.id %>/guestbook">내 방명록 보기</a></p>
+  <section class="box">
+    <h3>놓은 가구</h3>
+    <% if (!house.furniture.length) { %><p class="dim">아직 놓은 가구가 없어요.</p><% } %>
+    <% house.furniture.forEach((f) => { %>
+      <div class="row">
+        <img src="<%= assets %><%= items[f.code].icon %>" alt=""><span><b><%= items[f.code].name %></b></span>
+        <form method="post" action="/house/furniture/<%= f._id %>?_method=PUT">
+          x<input class="num" name="x" value="<%= f.x %>"> y<input class="num" name="y" value="<%= f.y %>"><button>옮기기</button>
+        </form>
+        <form method="post" action="/house/furniture/<%= f._id %>?_method=DELETE"><button class="ghost">치우기</button></form>
+      </div>
+    <% }) %>
+  </section>
+  <section class="box">
+    <h3>가방의 가구</h3>
+    <% if (!owned.length) { %><p class="dim">가방에 가구가 없어요. 목공소에서 살 수 있어요.</p><% } %>
+    <% owned.forEach((b) => { %>
+      <form class="row" method="post" action="/house/place/<%= b.code %>">
+        <img src="<%= assets %><%= items[b.code].icon %>" alt=""><span><b><%= items[b.code].name %></b><small>가진 개수 <%= b.qty %></small></span>
+        x<input class="num" name="x" value="400"> y<input class="num" name="y" value="300"><button>놓기</button>
+      </form>
+    <% }) %>
+  </section>
+</main>

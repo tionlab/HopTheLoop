@@ -1,0 +1,22 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <section class="box">
+    <h3>사기</h3>
+    <% goods.forEach((g) => { %>
+      <form class="row" method="post" action="/shop/<%= npc %>/buy/<%= g.item %>">
+        <img src="<%= assets %><%= items[g.item].icon %>" alt=""><span><b><%= items[g.item].name %></b><small><%= items[g.item].desc %></small></span>
+        <span class="price"><img src="<%= assets %>ui/coin.png" alt=""><%= g.price %></span><button>사기</button>
+      </form>
+    <% }) %>
+  </section>
+  <section class="box">
+    <h3>팔기</h3>
+    <% if (!p.bag.some((b) => items[b.code].sell)) { %><p class="dim">팔 물건이 없어요. 밭일이나 토벌로 모아 와요.</p><% } %>
+    <% p.bag.forEach((b) => { if (items[b.code].sell) { %>
+      <form class="row" method="post" action="/shop/<%= npc %>/sell/<%= b.code %>">
+        <img src="<%= assets %><%= items[b.code].icon %>" alt=""><span><b><%= items[b.code].name %></b><small>가진 개수 <%= b.qty %> · 개당 <%= items[b.code].sell %>코인</small></span>
+        <input class="num" name="qty" value="<%= b.qty %>"><button>팔기</button>
+      </form>
+    <% } }) %>
+  </section>
+</main>

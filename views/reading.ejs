@@ -1,0 +1,11 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <% if (!list.length) { %><section class="box"><p class="dim">아직 읽을 것이 없어요.</p></section><% } %>
+  <% list.forEach((x) => { %>
+    <section class="box letter">
+      <h3><%= x.title %></h3>
+      <% if (x.from) { %><p class="dim">보낸 이: <%= x.from %></p><% } %>
+      <% x.lines.forEach((l) => { %><p><%= l[2] %></p><% }) %>
+    </section>
+  <% }) %>
+</main>

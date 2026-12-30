@@ -1,0 +1,3282 @@
+{
+ "chapters": [
+  {
+   "no": 1,
+   "title": "새내기 일꾼",
+   "levels": [
+    1,
+    5
+   ],
+   "maps": [
+    "v_plaza",
+    "v_market",
+    "v_cafe",
+    "v_hall",
+    "v_burrow",
+    "f_carrot"
+   ],
+   "synopsis": "일꾼 모집 공고를 보고 고리섬에 도착한다. 몽실이에게 제초 · 채집 · 판매 · 쉬기를 배우고 내 토끼굴을 얻는다. 들판 끝에서 꺼진 고리석을 발견하고 새싹 일꾼 시험에 붙는다."
+  },
+  {
+   "no": 2,
+   "title": "들판의 일꾼들",
+   "levels": [
+    5,
+    10
+   ],
+   "maps": [
+    "f_clover",
+    "f_vine",
+    "f_bee",
+    "r_pond"
+   ],
+   "synopsis": "제초반과 토벌대 일을 배우고 초코와 겨룬다. 낚시를 배운다. 덩굴이 밭을 덮치는 소동 끝에 왕 슬라임을 물리치고, 기운을 나눠 첫째 고리석을 켠다. 촌장은 옛 축제 이야기를 피한다."
+  },
+  {
+   "no": 3,
+   "title": "버섯 숲의 약초사",
+   "levels": [
+    10,
+    15
+   ],
+   "maps": [
+    "w_mush",
+    "w_hut"
+   ],
+   "synopsis": "독버섯 포자로 마을 주민들이 기침을 한다. 숲의 솔잎 약초사를 도와 해독약을 만들고, 솜뭉치와 숲 지도를 그린다. 사서에게서 고리석이 여섯 개라는 기록을 듣는다."
+  },
+  {
+   "no": 4,
+   "title": "깊은 숲과 반딧불",
+   "levels": [
+    15,
+    20
+   ],
+   "maps": [
+    "w_deep",
+    "w_marsh"
+   ],
+   "synopsis": "숲에서 길을 잃은 꼬마 밤이를 반딧불 정령 반디와 함께 찾는다. 혼자 쉬지 않고 일하는 토끼 까망을 처음 만난다. 덩굴 대장을 물리치고 둘째 고리석을 켠다."
+  },
+  {
+   "no": 5,
+   "title": "달빛 연못과 강",
+   "levels": [
+    18,
+    25
+   ],
+   "maps": [
+    "r_river",
+    "r_cave"
+   ],
+   "synopsis": "연못 물이 탁해져 강을 거슬러 올라간다. 늪의 왕 메기를 물리치고 폭포 뒤 셋째 고리석을 켜지만 빛이 약하다. 딸기의 제안으로 마을에서 작은 잔치를 열자 고리석이 밝아진다."
+  },
+  {
+   "no": 6,
+   "title": "바람 고원",
+   "levels": [
+    24,
+    30
+   ],
+   "maps": [
+    "h_plateau",
+    "h_quarry"
+   ],
+   "synopsis": "꽃 일꾼이 되어 나룻배로 고원에 간다. 멈춘 풍차를 고치고 곡괭이로 캐는 법을 배운다. 바위 거인을 물리치고 넷째 고리석을 켠다. 까망은 지쳐 가면서도 멈추지 않는다."
+  },
+  {
+   "no": 7,
+   "title": "수정 동굴의 비밀",
+   "levels": [
+    28,
+    34
+   ],
+   "maps": [
+    "h_crystal"
+   ],
+   "synopsis": "수정 동굴의 벽화에서 고리 넘기 축제의 뜻을 알게 된다. 촌장이 가뭄 때 축제를 멈춘 사람이 자신이라고 털어놓는다. 기운이 바닥나 쓰러진 까망을 구하고 그의 사연을 듣는다."
+  },
+  {
+   "no": 8,
+   "title": "눈꽃 산",
+   "levels": [
+    32,
+    40
+   ],
+   "maps": [
+    "s_pass",
+    "s_town",
+    "s_lake"
+   ],
+   "synopsis": "눈에 갇힌 눈꽃 마을에 식량을 나른다. 얼음 낚시를 하고, 굶주려 사나워진 호수의 수호자 서리 큰곰과 싸운 뒤 먹이를 나눠 화해한다. 다섯째 고리석을 켜자 섬을 한 바퀴 도는 길이 이어진다."
+  },
+  {
+   "no": 9,
+   "title": "고리 유적",
+   "levels": [
+    38,
+    46
+   ],
+   "maps": [
+    "u_gate",
+    "u_garden"
+   ],
+   "synopsis": "구름다리를 건너 유적에서 수호자 돌이의 시험을 치른다. 여섯째 고리석을 켜도 큰 고리는 어둡다. 고리는 일이 아니라 축제로 넘는 것임을 깨닫고, 촌장과 온 마을이 축제를 준비한다."
+  },
+  {
+   "no": 10,
+   "title": "고리를 넘어",
+   "levels": [
+    44,
+    50
+   ],
+   "maps": [
+    "u_altar"
+   ],
+   "synopsis": "축제 전날 넝쿨왕이 깨어난다. 싸움만으로는 이길 수 없다. 온 섬이 일손을 놓고 쉬며 노래하자 고리석이 빛나고 넝쿨왕이 약해진다. 주인공이 큰 고리를 폴짝 넘으며 축제가 되살아난다."
+  }
+ ],
+ "quests": [
+  {
+   "id": "m101",
+   "chapter": 1,
+   "title": "고리섬에 오신 걸 환영해",
+   "giver": "mongsil",
+   "prev": null,
+   "where": {
+    "mongsil": "v_plaza"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "mongsil"
+    }
+   ],
+   "reward": {
+    "exp": 50,
+    "coins": 15,
+    "items": []
+   },
+   "beat": "나루터에 내린 주인공을 몽실이가 맞는다. 섬과 폴짝 마을을 소개하고 회관으로 데려간다.",
+   "minutes": 2
+  },
+  {
+   "id": "m102",
+   "chapter": 1,
+   "title": "일꾼 수첩",
+   "giver": "clerk",
+   "prev": "m101",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "clerk"
+    }
+   ],
+   "reward": {
+    "exp": 50,
+    "coins": 15,
+    "items": [
+     {
+      "item": "worker_book",
+      "count": 1
+     },
+     {
+      "item": "sickle",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "방울 접수원이 일꾼 수첩과 호미를 내주며 제초 · 토벌 · 채집으로 먹고사는 섬의 방식을 설명한다.",
+   "minutes": 2
+  },
+  {
+   "id": "m103",
+   "chapter": 1,
+   "title": "첫 일거리, 풀 뽑기",
+   "giver": "mongsil",
+   "prev": "m102",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "weed",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 80,
+    "coins": 25,
+    "items": []
+   },
+   "beat": "당근 들판에서 덩굴풀을 뽑는다. 일할수록 기운이 줄어든다는 것을 처음 겪는다.",
+   "minutes": 2
+  },
+  {
+   "id": "m104",
+   "chapter": 1,
+   "title": "당근도 뽑아 볼까",
+   "giver": "mongsil",
+   "prev": "m103",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "gather",
+     "item": "carrot",
+     "count": 15
+    }
+   ],
+   "reward": {
+    "exp": 90,
+    "coins": 30,
+    "items": []
+   },
+   "beat": "몽실이와 당근을 뽑는다. 뽑은 자리는 시간이 지나면 다시 자란다.",
+   "minutes": 3
+  },
+  {
+   "id": "m105",
+   "chapter": 1,
+   "title": "번 만큼 판다",
+   "giver": "grocer",
+   "prev": "m104",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "sell",
+     "coins": 30
+    }
+   ],
+   "reward": {
+    "exp": 70,
+    "coins": 25,
+    "items": []
+   },
+   "beat": "시장 골목의 도토리에게 당근과 덩굴 섬유를 팔아 첫 당근 코인을 번다.",
+   "minutes": 2
+  },
+  {
+   "id": "m106",
+   "chapter": 1,
+   "title": "쉬는 것도 일",
+   "giver": "berry",
+   "prev": "m105",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "rest",
+     "count": 1
+    }
+   ],
+   "reward": {
+    "exp": 50,
+    "coins": 15,
+    "items": [
+     {
+      "item": "juice",
+      "count": 2
+     }
+    ]
+   },
+   "beat": "기운이 바닥난 주인공을 딸기가 카페로 데려간다. 코인을 내고 쉬자 기운이 찬다. 일하고 쉬는 고리를 배운다.",
+   "minutes": 2
+  },
+  {
+   "id": "m107",
+   "chapter": 1,
+   "title": "내 토끼굴",
+   "giver": "carpenter",
+   "prev": "m106",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [
+    {
+     "item": "bed",
+     "count": 1
+    }
+   ],
+   "objectives": [
+    {
+     "type": "reach",
+     "map": "v_burrow"
+    },
+    {
+     "type": "place",
+     "count": 1
+    }
+   ],
+   "reward": {
+    "exp": 140,
+    "coins": 45,
+    "items": []
+   },
+   "beat": "뚝딱 목수가 빈 토끼굴을 내준다. 침대를 놓고 첫 밤을 잔다.",
+   "minutes": 4
+  },
+  {
+   "id": "m108",
+   "chapter": 1,
+   "title": "말랑한 불청객",
+   "giver": "captain",
+   "prev": "m107",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [
+    {
+     "item": "sword",
+     "count": 1
+    }
+   ],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "slime_g",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 200,
+    "coins": 65,
+    "items": []
+   },
+   "beat": "든든 대장이 나무 칼을 빌려준다. 초코가 시범을 보이고 초록 슬라임을 처음 토벌한다.",
+   "minutes": 6
+  },
+  {
+   "id": "m109",
+   "chapter": 1,
+   "title": "들판 끝의 돌",
+   "giver": "mocha",
+   "prev": "m108",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "explore",
+     "map": "f_carrot",
+     "count": 1
+    }
+   ],
+   "reward": {
+    "exp": 90,
+    "coins": 30,
+    "items": []
+   },
+   "beat": "들판 서쪽 끝에서 덩굴에 덮인 꺼진 돌을 발견한다. 모카가 고리 무늬를 알아보고 흥미를 보인다.",
+   "minutes": 3
+  },
+  {
+   "id": "m110",
+   "chapter": 1,
+   "title": "새싹 일꾼 시험",
+   "giver": "clerk",
+   "prev": "m109",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "weed",
+     "count": 20
+    },
+    {
+     "type": "kill",
+     "monster": "slime_g",
+     "count": 10
+    },
+    {
+     "type": "rank",
+     "rank": 1
+    }
+   ],
+   "reward": {
+    "exp": 410,
+    "coins": 135,
+    "items": [
+     {
+      "item": "lunch_box",
+      "count": 3
+     }
+    ]
+   },
+   "beat": "첫 등급 시험. 통과하면 수첩에 새싹 도장이 찍히고 클로버 언덕 길이 열린다.",
+   "minutes": 13
+  },
+  {
+   "id": "m201",
+   "chapter": 2,
+   "title": "클로버 언덕으로",
+   "giver": "somi",
+   "prev": "m110",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "reach",
+     "map": "f_clover"
+    },
+    {
+     "type": "talk",
+     "npc": "somi"
+    }
+   ],
+   "reward": {
+    "exp": 160,
+    "coins": 55,
+    "items": []
+   },
+   "beat": "언덕에서 지도를 그리던 솜뭉치를 만난다. 겁이 많지만 섬 전체 지도를 완성하는 게 꿈이다.",
+   "minutes": 3
+  },
+  {
+   "id": "m202",
+   "chapter": 2,
+   "title": "두두 반장의 제초반",
+   "giver": "foreman",
+   "prev": "m201",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "foreman"
+    },
+    {
+     "type": "weed",
+     "count": 40
+    }
+   ],
+   "reward": {
+    "exp": 410,
+    "coins": 140,
+    "items": []
+   },
+   "beat": "덩굴 벌판의 제초반에 들어간다. 두두 반장이 뽑아도 뽑아도 번지는 덩굴 이야기를 한다.",
+   "minutes": 7
+  },
+  {
+   "id": "m203",
+   "chapter": 2,
+   "title": "풀뭉치 소동",
+   "giver": "foreman",
+   "prev": "m202",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "tumble",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 610,
+    "coins": 210,
+    "items": []
+   },
+   "beat": "뽑아 둔 덩굴이 뭉쳐 풀뭉치가 되어 굴러다닌다. 제초반을 위해 토벌한다.",
+   "minutes": 11
+  },
+  {
+   "id": "m204",
+   "chapter": 2,
+   "title": "도둑맞은 당근",
+   "giver": "grocer",
+   "prev": "m203",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "mouse",
+     "count": 15
+    },
+    {
+     "type": "deliver",
+     "item": "carrot",
+     "count": 15,
+     "npc": "grocer"
+    }
+   ],
+   "reward": {
+    "exp": 670,
+    "coins": 230,
+    "items": []
+   },
+   "beat": "밭쥐 도둑들이 잡화점 당근을 훔쳐 갔다. 되찾아 도토리에게 돌려준다.",
+   "minutes": 12
+  },
+  {
+   "id": "m205",
+   "chapter": 2,
+   "title": "개굴 영감의 낚시 교실",
+   "giver": "frog",
+   "prev": "m204",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [
+    {
+     "item": "rod",
+     "count": 1
+    }
+   ],
+   "objectives": [
+    {
+     "type": "reach",
+     "map": "r_pond"
+    },
+    {
+     "type": "fish",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 380,
+    "coins": 130,
+    "items": []
+   },
+   "beat": "마을 동쪽 연못에서 개굴 영감에게 낚싯대를 받고 기다리는 법을 배운다.",
+   "minutes": 7
+  },
+  {
+   "id": "m206",
+   "chapter": 2,
+   "title": "꿀벌 꽃밭의 부탁",
+   "giver": "beekeeper",
+   "prev": "m205",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "bee",
+     "count": 15
+    },
+    {
+     "type": "gather",
+     "item": "honey",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 520,
+    "coins": 185,
+    "items": [
+     {
+      "item": "honey_tea",
+      "count": 2
+     }
+    ]
+   },
+   "beat": "화난 벌 때문에 꿀을 못 따는 붕붕 아주머니를 돕는다.",
+   "minutes": 9
+  },
+  {
+   "id": "m207",
+   "chapter": 2,
+   "title": "초코의 내기",
+   "giver": "choco",
+   "prev": "m206",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "slime_g",
+     "count": 15
+    },
+    {
+     "type": "kill",
+     "monster": "tumble",
+     "count": 15
+    }
+   ],
+   "reward": {
+    "exp": 940,
+    "coins": 325,
+    "items": []
+   },
+   "beat": "초코가 누가 더 많이 토벌하나 내기를 건다. 끝나고 둘 다 녹초가 되어 카페에 간다.",
+   "minutes": 16
+  },
+  {
+   "id": "m208",
+   "chapter": 2,
+   "title": "칼을 벼리자",
+   "giver": "smith",
+   "prev": "m207",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "upgrade",
+     "tool": "sword",
+     "level": 1
+    }
+   ],
+   "reward": {
+    "exp": 570,
+    "coins": 200,
+    "items": []
+   },
+   "beat": "가시 대장에게 초록 젤리와 코인을 주고 칼을 처음 강화한다.",
+   "minutes": 10
+  },
+  {
+   "id": "m209",
+   "chapter": 2,
+   "title": "밭을 덮친 덩굴",
+   "giver": "foreman",
+   "prev": "m208",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "weed",
+     "count": 60
+    }
+   ],
+   "reward": {
+    "exp": 540,
+    "coins": 190,
+    "items": []
+   },
+   "beat": "밤사이 덩굴이 당근밭까지 번졌다. 온 마을 일꾼이 나서서 뽑는다. 덩굴 속에서 커다란 그림자가 움직인다.",
+   "minutes": 9
+  },
+  {
+   "id": "m210",
+   "chapter": 2,
+   "title": "왕 슬라임",
+   "giver": "captain",
+   "prev": "m209",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "boss",
+     "monster": "king_slime"
+    }
+   ],
+   "reward": {
+    "exp": 690,
+    "coins": 240,
+    "items": [
+     {
+      "item": "king_jelly",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "덩굴 벌판 한가운데 고인 기운이 뭉친 왕 슬라임이 나타난다. 초코와 함께 물리친다.",
+   "minutes": 12
+  },
+  {
+   "id": "m211",
+   "chapter": 2,
+   "title": "첫 번째 불빛",
+   "giver": "mocha",
+   "prev": "m210",
+   "where": {
+    "mocha": "f_carrot"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "light",
+     "stone": 1
+    },
+    {
+     "type": "talk",
+     "npc": "elder"
+    }
+   ],
+   "reward": {
+    "exp": 210,
+    "coins": 75,
+    "items": [
+     {
+      "item": "flyer",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "모카의 추측대로 고리석에 기운을 나눠 주자 불이 켜지고 들판의 덩굴이 줄어든다. 촌장은 옛 축제 이야기를 꺼내자 말을 돌린다.",
+   "minutes": 4
+  },
+  {
+   "id": "m301",
+   "chapter": 3,
+   "title": "기침하는 마을",
+   "giver": "clerk",
+   "prev": "m211",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "elder"
+    },
+    {
+     "type": "reach",
+     "map": "w_mush"
+    }
+   ],
+   "reward": {
+    "exp": 420,
+    "coins": 145,
+    "items": []
+   },
+   "beat": "숲에서 날아온 포자로 주민들이 기침을 한다. 촌장이 숲의 약초사를 찾아가 달라고 부탁한다.",
+   "minutes": 5
+  },
+  {
+   "id": "m302",
+   "chapter": 3,
+   "title": "솔잎 약초사",
+   "giver": "herbalist",
+   "prev": "m301",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "herbalist"
+    }
+   ],
+   "reward": {
+    "exp": 140,
+    "coins": 50,
+    "items": [
+     {
+      "item": "herb_note",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "오두막의 약초사는 숲이 병들어 약초가 줄었다고 한다. 재료를 모아 오면 해독약을 만들 수 있다.",
+   "minutes": 2
+  },
+  {
+   "id": "m303",
+   "chapter": 3,
+   "title": "약초 모으기",
+   "giver": "herbalist",
+   "prev": "m302",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "gather",
+     "item": "herb",
+     "count": 20
+    },
+    {
+     "type": "gather",
+     "item": "mushroom",
+     "count": 15
+    }
+   ],
+   "reward": {
+    "exp": 510,
+    "coins": 180,
+    "items": []
+   },
+   "beat": "버섯 숲에서 약초와 버섯을 모은다.",
+   "minutes": 6
+  },
+  {
+   "id": "m304",
+   "chapter": 3,
+   "title": "포자의 근원",
+   "giver": "herbalist",
+   "prev": "m303",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "shroom",
+     "count": 20
+    },
+    {
+     "type": "gather",
+     "item": "spore",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 1000,
+    "coins": 355,
+    "items": []
+   },
+   "beat": "포자를 뿌리는 독버섯 꼬마들을 토벌하고 포자를 모은다.",
+   "minutes": 11
+  },
+  {
+   "id": "m305",
+   "chapter": 3,
+   "title": "해독약 만들기",
+   "giver": "herbalist",
+   "prev": "m304",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "cook",
+     "item": "antidote",
+     "count": 5
+    },
+    {
+     "type": "deliver",
+     "item": "antidote",
+     "count": 5,
+     "npc": "clerk"
+    }
+   ],
+   "reward": {
+    "exp": 1030,
+    "coins": 365,
+    "items": []
+   },
+   "beat": "약초사의 솥에서 해독약을 달여 마을에 전한다. 주민들의 기침이 멎는다.",
+   "minutes": 11
+  },
+  {
+   "id": "m306",
+   "chapter": 3,
+   "title": "보라색 불청객",
+   "giver": "captain",
+   "prev": "m305",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "slime_p",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 1080,
+    "coins": 385,
+    "items": []
+   },
+   "beat": "숲 입구까지 내려온 보라 슬라임을 토벌한다. 대장은 슬라임이 해마다 늘어난다고 걱정한다.",
+   "minutes": 12
+  },
+  {
+   "id": "m307",
+   "chapter": 3,
+   "title": "솜뭉치의 지도",
+   "giver": "somi",
+   "prev": "m306",
+   "where": {
+    "somi": "w_mush"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "explore",
+     "map": "w_mush",
+     "count": 3
+    }
+   ],
+   "reward": {
+    "exp": 360,
+    "coins": 130,
+    "items": [
+     {
+      "item": "island_map",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "솜뭉치와 숲의 세 곳을 돌며 지도를 그린다. 완성된 숲 지도를 선물로 받는다.",
+   "minutes": 4
+  },
+  {
+   "id": "m308",
+   "chapter": 3,
+   "title": "가시 덩굴 길 트기",
+   "giver": "foreman",
+   "prev": "m307",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "vine",
+     "count": 20
+    },
+    {
+     "type": "weed",
+     "count": 45
+    }
+   ],
+   "reward": {
+    "exp": 1650,
+    "coins": 585,
+    "items": []
+   },
+   "beat": "숲 안쪽 길을 막은 가시 덩굴을 걷어 낸다.",
+   "minutes": 18
+  },
+  {
+   "id": "m309",
+   "chapter": 3,
+   "title": "잎사귀 일꾼 시험",
+   "giver": "clerk",
+   "prev": "m308",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "rank",
+     "rank": 2
+    }
+   ],
+   "reward": {
+    "exp": 420,
+    "coins": 150,
+    "items": [
+     {
+      "item": "lunch_box",
+      "count": 5
+     }
+    ]
+   },
+   "beat": "누적 제초와 토벌 기록으로 두 번째 등급 시험을 치른다.",
+   "minutes": 5
+  },
+  {
+   "id": "m310",
+   "chapter": 3,
+   "title": "숲 깊은 곳의 소문",
+   "giver": "librarian",
+   "prev": "m309",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "librarian"
+    },
+    {
+     "type": "talk",
+     "npc": "mocha"
+    }
+   ],
+   "reward": {
+    "exp": 180,
+    "coins": 65,
+    "items": []
+   },
+   "beat": "부엉 사서가 낡은 책에서 고리석이 여섯 개라는 기록을 찾아 준다. 둘째는 숲 깊은 늪에 있다.",
+   "minutes": 2
+  },
+  {
+   "id": "m401",
+   "chapter": 4,
+   "title": "사라진 꼬마",
+   "giver": "kid_kong",
+   "prev": "m310",
+   "where": {
+    "kid_bam": "w_marsh"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "kid_kong"
+    },
+    {
+     "type": "reach",
+     "map": "w_deep"
+    }
+   ],
+   "reward": {
+    "exp": 570,
+    "coins": 200,
+    "items": []
+   },
+   "beat": "꼬마 삼총사의 막내 밤이가 도깨비불을 쫓아 숲으로 들어갔다. 찾으러 간다.",
+   "minutes": 5
+  },
+  {
+   "id": "m402",
+   "chapter": 4,
+   "title": "도깨비불을 따라",
+   "giver": "somi",
+   "prev": "m401",
+   "where": {
+    "somi": "w_deep",
+    "kid_bam": "w_marsh"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "wisp",
+     "count": 20
+    },
+    {
+     "type": "gather",
+     "item": "wisp_ember",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 1440,
+    "coins": 515,
+    "items": []
+   },
+   "beat": "길을 홀리는 도깨비불을 물리치고 불씨를 모은다. 솜뭉치가 겁을 누르고 길을 찾는다.",
+   "minutes": 12
+  },
+  {
+   "id": "m403",
+   "chapter": 4,
+   "title": "늪의 등불",
+   "giver": "somi",
+   "prev": "m402",
+   "where": {
+    "somi": "w_deep",
+    "kid_bam": "w_marsh"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "deliver",
+     "item": "wisp_ember",
+     "count": 5,
+     "npc": "somi"
+    },
+    {
+     "type": "reach",
+     "map": "w_marsh"
+    }
+   ],
+   "reward": {
+    "exp": 1100,
+    "coins": 390,
+    "items": []
+   },
+   "beat": "불씨로 길가 등불을 밝혀 늪으로 가는 길을 연다.",
+   "minutes": 9
+  },
+  {
+   "id": "m404",
+   "chapter": 4,
+   "title": "반디와 밤이",
+   "giver": "firefly",
+   "prev": "m403",
+   "where": {
+    "kid_bam": "w_marsh"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "firefly"
+    },
+    {
+     "type": "talk",
+     "npc": "kid_bam"
+    }
+   ],
+   "reward": {
+    "exp": 250,
+    "coins": 90,
+    "items": [
+     {
+      "item": "kid_drawing",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "늪에서 반딧불 정령 반디가 밤이를 돌보고 있었다. 밤이를 마을로 데려다준다.",
+   "minutes": 2
+  },
+  {
+   "id": "m405",
+   "chapter": 4,
+   "title": "혼자 일하는 토끼",
+   "giver": "kkamang",
+   "prev": "m404",
+   "where": {
+    "kid_bam": "w_hut"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "kkamang"
+    },
+    {
+     "type": "kill",
+     "monster": "toad",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 1370,
+    "coins": 490,
+    "items": []
+   },
+   "beat": "늪에서 혼자 덩굴을 뽑는 까망을 만난다. 도움을 거절한다. 그는 쉬는 걸 본 적이 없다고들 한다.",
+   "minutes": 11
+  },
+  {
+   "id": "m406",
+   "chapter": 4,
+   "title": "빛버섯 채집",
+   "giver": "herbalist",
+   "prev": "m405",
+   "where": {
+    "kid_bam": "w_hut"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "gather",
+     "item": "glowshroom",
+     "count": 20
+    },
+    {
+     "type": "deliver",
+     "item": "glowshroom",
+     "count": 12,
+     "npc": "herbalist"
+    }
+   ],
+   "reward": {
+    "exp": 710,
+    "coins": 250,
+    "items": [
+     {
+      "item": "glow_tea",
+      "count": 2
+     }
+    ]
+   },
+   "beat": "감기에 걸린 밤이의 약을 위해 늪의 빛버섯을 모은다.",
+   "minutes": 6
+  },
+  {
+   "id": "m407",
+   "chapter": 4,
+   "title": "칼을 더 날카롭게",
+   "giver": "smith",
+   "prev": "m406",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "upgrade",
+     "tool": "sword",
+     "level": 3
+    }
+   ],
+   "reward": {
+    "exp": 2200,
+    "coins": 785,
+    "items": []
+   },
+   "beat": "덩굴 대장에 맞서려면 칼이 무뎌서는 안 된다.",
+   "minutes": 18
+  },
+  {
+   "id": "m408",
+   "chapter": 4,
+   "title": "덩굴의 심장부",
+   "giver": "foreman",
+   "prev": "m407",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "weed",
+     "count": 75
+    },
+    {
+     "type": "kill",
+     "monster": "vine",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 2770,
+    "coins": 990,
+    "items": []
+   },
+   "beat": "제초반과 함께 늪의 덩굴 심장부로 길을 낸다.",
+   "minutes": 23
+  },
+  {
+   "id": "m409",
+   "chapter": 4,
+   "title": "덩굴 대장",
+   "giver": "captain",
+   "prev": "m408",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "boss",
+     "monster": "vine_chief"
+    }
+   ],
+   "reward": {
+    "exp": 1590,
+    "coins": 570,
+    "items": [
+     {
+      "item": "chief_petal",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "둘째 고리석을 휘감은 덩굴 대장과 싸운다. 까망이 말없이 거든 뒤 사라진다.",
+   "minutes": 13
+  },
+  {
+   "id": "m410",
+   "chapter": 4,
+   "title": "두 번째 불빛",
+   "giver": "mocha",
+   "prev": "m409",
+   "where": {
+    "mocha": "w_marsh"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "light",
+     "stone": 2
+    },
+    {
+     "type": "talk",
+     "npc": "mocha"
+    }
+   ],
+   "reward": {
+    "exp": 340,
+    "coins": 120,
+    "items": []
+   },
+   "beat": "둘째 고리석이 켜진다. 모카는 여럿이 함께 기운을 나눌수록 더 밝다는 걸 눈치챈다.",
+   "minutes": 3
+  },
+  {
+   "id": "m501",
+   "chapter": 5,
+   "title": "탁해진 연못",
+   "giver": "frog",
+   "prev": "m410",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "frog"
+    },
+    {
+     "type": "fish",
+     "count": 15
+    },
+    {
+     "type": "reach",
+     "map": "r_river"
+    }
+   ],
+   "reward": {
+    "exp": 1460,
+    "coins": 525,
+    "items": []
+   },
+   "beat": "연못 물이 흐려져 물고기가 줄었다. 개굴 영감은 강 위쪽을 살펴보라 한다.",
+   "minutes": 10
+  },
+  {
+   "id": "m502",
+   "chapter": 5,
+   "title": "찰방 뱃사공",
+   "giver": "ferryman",
+   "prev": "m501",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "ferryman"
+    },
+    {
+     "type": "kill",
+     "monster": "slime_b",
+     "count": 25
+    }
+   ],
+   "reward": {
+    "exp": 2020,
+    "coins": 725,
+    "items": []
+   },
+   "beat": "나루터의 뱃사공은 물방울 슬라임 때문에 배를 못 띄운다.",
+   "minutes": 14
+  },
+  {
+   "id": "m503",
+   "chapter": 5,
+   "title": "가재 집게 조심",
+   "giver": "ferryman",
+   "prev": "m502",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "crab",
+     "count": 20
+    },
+    {
+     "type": "gather",
+     "item": "claw",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 1590,
+    "coins": 570,
+    "items": []
+   },
+   "beat": "그물을 끊는 집게 가재를 토벌한다.",
+   "minutes": 11
+  },
+  {
+   "id": "m504",
+   "chapter": 5,
+   "title": "갈대밭 정리",
+   "giver": "ferryman",
+   "prev": "m503",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "gather",
+     "item": "reed",
+     "count": 30
+    },
+    {
+     "type": "kill",
+     "monster": "reedling",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 1990,
+    "coins": 715,
+    "items": []
+   },
+   "beat": "뱃길을 막은 갈대를 베고 갈대 정령을 달랜다.",
+   "minutes": 13
+  },
+  {
+   "id": "m505",
+   "chapter": 5,
+   "title": "강의 맛",
+   "giver": "ferryman",
+   "prev": "m504",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "fishkinds",
+     "count": 5
+    },
+    {
+     "type": "cook",
+     "item": "grilled_fish",
+     "count": 3
+    },
+    {
+     "type": "deliver",
+     "item": "grilled_fish",
+     "count": 3,
+     "npc": "ferryman"
+    }
+   ],
+   "reward": {
+    "exp": 1830,
+    "coins": 655,
+    "items": []
+   },
+   "beat": "강에서 다섯 가지 물고기를 낚아 구워 뱃사공과 나눠 먹는다.",
+   "minutes": 12
+  },
+  {
+   "id": "m506",
+   "chapter": 5,
+   "title": "폭포 뒤의 동굴",
+   "giver": "mocha",
+   "prev": "m505",
+   "where": {
+    "mocha": "r_river"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "reach",
+     "map": "r_cave"
+    },
+    {
+     "type": "kill",
+     "monster": "bat",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 1840,
+    "coins": 660,
+    "items": []
+   },
+   "beat": "모카가 폭포 뒤에 동굴이 있다는 기록을 찾았다. 박쥐를 쫓아내고 들어간다.",
+   "minutes": 12
+  },
+  {
+   "id": "m507",
+   "chapter": 5,
+   "title": "늪의 왕 메기",
+   "giver": "ferryman",
+   "prev": "m506",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "boss",
+     "monster": "catfish"
+    }
+   ],
+   "reward": {
+    "exp": 1590,
+    "coins": 570,
+    "items": [
+     {
+      "item": "catfish_whisker",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "강바닥을 뒤집어 물을 흐리던 왕 메기를 물리친다.",
+   "minutes": 11
+  },
+  {
+   "id": "m508",
+   "chapter": 5,
+   "title": "세 번째 불빛",
+   "giver": "mocha",
+   "prev": "m507",
+   "where": {
+    "mocha": "r_cave"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "light",
+     "stone": 3
+    }
+   ],
+   "reward": {
+    "exp": 340,
+    "coins": 120,
+    "items": []
+   },
+   "beat": "셋째 고리석이 켜지지만 빛이 유난히 약하다. 둘이서 나눈 기운으로는 모자란다.",
+   "minutes": 2
+  },
+  {
+   "id": "m509",
+   "chapter": 5,
+   "title": "작은 잔치",
+   "giver": "berry",
+   "prev": "m508",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "deliver",
+     "item": "carrot_cake",
+     "count": 3,
+     "npc": "cafeowner"
+    },
+    {
+     "type": "deliver",
+     "item": "grilled_fish",
+     "count": 5,
+     "npc": "cafeowner"
+    },
+    {
+     "type": "deliver",
+     "item": "honey_tea",
+     "count": 3,
+     "npc": "cafeowner"
+    }
+   ],
+   "reward": {
+    "exp": 1710,
+    "coins": 615,
+    "items": [
+     {
+      "item": "lantern",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "딸기가 고생한 일꾼들을 위해 광장에서 작은 잔치를 열자고 한다. 음식을 모은다. 잔치 날 밤 세 고리석이 환해진다.",
+   "minutes": 11
+  },
+  {
+   "id": "m510",
+   "chapter": 5,
+   "title": "잔치 다음 날",
+   "giver": "musician",
+   "prev": "m509",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "musician"
+    },
+    {
+     "type": "talk",
+     "npc": "elder"
+    }
+   ],
+   "reward": {
+    "exp": 380,
+    "coins": 135,
+    "items": [
+     {
+      "item": "old_bell",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "종달 악사가 어릴 적 축제 노래를 떠올린다. 촌장은 잔치를 못마땅해하면서도 낡은 방울을 건넨다.",
+   "minutes": 3
+  },
+  {
+   "id": "m601",
+   "chapter": 6,
+   "title": "강 건너 고원",
+   "giver": "clerk",
+   "prev": "m510",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "rank",
+     "rank": 3
+    },
+    {
+     "type": "reach",
+     "map": "h_plateau"
+    }
+   ],
+   "reward": {
+    "exp": 1450,
+    "coins": 525,
+    "items": [
+     {
+      "item": "boat_ticket",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "꽃 일꾼이 되어 나룻배표를 받는다. 강을 건너 바람 고원에 오른다.",
+   "minutes": 8
+  },
+  {
+   "id": "m602",
+   "chapter": 6,
+   "title": "멈춘 풍차",
+   "giver": "windkeeper",
+   "prev": "m601",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "windkeeper"
+    },
+    {
+     "type": "kill",
+     "monster": "puff",
+     "count": 20
+    },
+    {
+     "type": "gather",
+     "item": "wind_fluff",
+     "count": 15
+    }
+   ],
+   "reward": {
+    "exp": 2760,
+    "coins": 995,
+    "items": []
+   },
+   "beat": "큰 풍차가 멈춰 고원 바람이 고여 있다. 날개를 기울 바람 솜을 모은다.",
+   "minutes": 15
+  },
+  {
+   "id": "m603",
+   "chapter": 6,
+   "title": "돌멩이 꼬마들",
+   "giver": "windkeeper",
+   "prev": "m602",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "pebble",
+     "count": 30
+    },
+    {
+     "type": "reach",
+     "map": "h_quarry"
+    }
+   ],
+   "reward": {
+    "exp": 3230,
+    "coins": 1160,
+    "items": []
+   },
+   "beat": "채석장 가는 길을 막은 돌멩이 꼬마들을 치운다.",
+   "minutes": 17
+  },
+  {
+   "id": "m604",
+   "chapter": 6,
+   "title": "단단 광부의 곡괭이",
+   "giver": "miner",
+   "prev": "m603",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [
+    {
+     "item": "pickaxe",
+     "count": 1
+    }
+   ],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "miner"
+    },
+    {
+     "type": "mine",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 1270,
+    "coins": 460,
+    "items": []
+   },
+   "beat": "무뚝뚝한 단단 광부에게 곡괭이를 받고 광맥 캐는 법을 배운다.",
+   "minutes": 7
+  },
+  {
+   "id": "m605",
+   "chapter": 6,
+   "title": "풍차 톱니",
+   "giver": "smith",
+   "prev": "m604",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "gather",
+     "item": "iron",
+     "count": 20
+    },
+    {
+     "type": "gather",
+     "item": "copper",
+     "count": 15
+    },
+    {
+     "type": "cook",
+     "item": "mill_gear",
+     "count": 1
+    },
+    {
+     "type": "deliver",
+     "item": "mill_gear",
+     "count": 1,
+     "npc": "windkeeper"
+    }
+   ],
+   "reward": {
+    "exp": 1970,
+    "coins": 710,
+    "items": []
+   },
+   "beat": "철과 구리를 캐서 가시 대장에게 풍차 톱니를 만들어 달라고 한다.",
+   "minutes": 10
+  },
+  {
+   "id": "m606",
+   "chapter": 6,
+   "title": "돌개바람",
+   "giver": "windkeeper",
+   "prev": "m605",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "whirl",
+     "count": 25
+    },
+    {
+     "type": "gather",
+     "item": "dust",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 2550,
+    "coins": 915,
+    "items": []
+   },
+   "beat": "고인 바람이 뭉친 돌개바람을 흩어 놓는다.",
+   "minutes": 14
+  },
+  {
+   "id": "m607",
+   "chapter": 6,
+   "title": "풍차가 돈다",
+   "giver": "windkeeper",
+   "prev": "m606",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "windkeeper"
+    },
+    {
+     "type": "deliver",
+     "item": "rice_cake",
+     "count": 3,
+     "npc": "windkeeper"
+    }
+   ],
+   "reward": {
+    "exp": 1260,
+    "coins": 455,
+    "items": [
+     {
+      "item": "miner_lunch",
+      "count": 3
+     }
+    ]
+   },
+   "beat": "풍차가 다시 돌고 고원에 바람이 분다. 풍차 아래에서 꿀떡을 나눠 먹으며 쉰다.",
+   "minutes": 7
+  },
+  {
+   "id": "m608",
+   "chapter": 6,
+   "title": "칼과 곡괭이 손질",
+   "giver": "smith",
+   "prev": "m607",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "upgrade",
+     "tool": "sword",
+     "level": 5
+    },
+    {
+     "type": "upgrade",
+     "tool": "pickaxe",
+     "level": 1
+    }
+   ],
+   "reward": {
+    "exp": 4810,
+    "coins": 1730,
+    "items": []
+   },
+   "beat": "바위 거인에 맞서려면 장비를 손봐야 한다.",
+   "minutes": 26
+  },
+  {
+   "id": "m609",
+   "chapter": 6,
+   "title": "바위 거인",
+   "giver": "miner",
+   "prev": "m608",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "boss",
+     "monster": "rock_giant"
+    }
+   ],
+   "reward": {
+    "exp": 2010,
+    "coins": 720,
+    "items": [
+     {
+      "item": "giant_heart",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "채석장 깊은 곳에서 깨어난 바위 거인을 물리친다.",
+   "minutes": 11
+  },
+  {
+   "id": "m610",
+   "chapter": 6,
+   "title": "네 번째 불빛",
+   "giver": "mocha",
+   "prev": "m609",
+   "where": {
+    "mocha": "h_plateau",
+    "kkamang": "h_plateau"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "light",
+     "stone": 4
+    },
+    {
+     "type": "talk",
+     "npc": "kkamang"
+    }
+   ],
+   "reward": {
+    "exp": 520,
+    "coins": 185,
+    "items": []
+   },
+   "beat": "넷째 고리석이 켜진다. 절벽 끝에서 만난 까망은 비틀거리면서도 쉬라는 말을 듣지 않는다.",
+   "minutes": 3
+  },
+  {
+   "id": "m701",
+   "chapter": 7,
+   "title": "갱도 아래로",
+   "giver": "miner",
+   "prev": "m610",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "reach",
+     "map": "h_crystal"
+    },
+    {
+     "type": "talk",
+     "npc": "miner"
+    }
+   ],
+   "reward": {
+    "exp": 690,
+    "coins": 250,
+    "items": []
+   },
+   "beat": "채석장 갱도 아래 수정 동굴이 열린다. 광부는 안쪽에 옛 그림이 있다고 귀띔한다.",
+   "minutes": 3
+  },
+  {
+   "id": "m702",
+   "chapter": 7,
+   "title": "수정 도마뱀",
+   "giver": "miner",
+   "prev": "m701",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "lizard",
+     "count": 30
+    },
+    {
+     "type": "gather",
+     "item": "scale",
+     "count": 10
+    }
+   ],
+   "reward": {
+    "exp": 3420,
+    "coins": 1230,
+    "items": []
+   },
+   "beat": "수정을 갉아 먹는 도마뱀을 토벌한다.",
+   "minutes": 16
+  },
+  {
+   "id": "m703",
+   "chapter": 7,
+   "title": "수정 캐기",
+   "giver": "miner",
+   "prev": "m702",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "gather",
+     "item": "crystal",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 1070,
+    "coins": 385,
+    "items": []
+   },
+   "beat": "동굴을 밝힐 등을 만들 수정을 캔다.",
+   "minutes": 5
+  },
+  {
+   "id": "m704",
+   "chapter": 7,
+   "title": "벽화",
+   "giver": "mocha",
+   "prev": "m703",
+   "where": {
+    "mocha": "h_crystal"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "explore",
+     "map": "h_crystal",
+     "count": 3
+    }
+   ],
+   "reward": {
+    "exp": 870,
+    "coins": 315,
+    "items": [
+     {
+      "item": "rubbing",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "모카와 벽화 세 점을 찾는다. 토끼들이 손을 잡고 큰 고리를 뛰어넘는 그림이다. 탁본을 뜬다.",
+   "minutes": 4
+  },
+  {
+   "id": "m705",
+   "chapter": 7,
+   "title": "사서에게 묻다",
+   "giver": "librarian",
+   "prev": "m704",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "deliver",
+     "item": "rubbing",
+     "count": 1,
+     "npc": "librarian"
+    },
+    {
+     "type": "talk",
+     "npc": "elder"
+    }
+   ],
+   "reward": {
+    "exp": 610,
+    "coins": 220,
+    "items": []
+   },
+   "beat": "사서가 벽화를 읽는다. 축제는 한 해의 기운을 함께 쉬며 돌려보내는 날이었다. 촌장이 가뭄 때 쉴 때가 아니라며 축제를 멈춘 사람이 자신이라고 털어놓는다.",
+   "minutes": 3
+  },
+  {
+   "id": "m706",
+   "chapter": 7,
+   "title": "쓰러진 까망",
+   "giver": "somi",
+   "prev": "m705",
+   "where": {
+    "somi": "h_crystal",
+    "kkamang": "h_crystal"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "explore",
+     "map": "h_crystal",
+     "count": 1
+    },
+    {
+     "type": "cook",
+     "item": "herb_porridge",
+     "count": 2
+    },
+    {
+     "type": "deliver",
+     "item": "herb_porridge",
+     "count": 2,
+     "npc": "kkamang"
+    }
+   ],
+   "reward": {
+    "exp": 1640,
+    "coins": 595,
+    "items": []
+   },
+   "beat": "동굴 깊은 곳에서 기운이 바닥나 쓰러진 까망을 발견한다. 약초 죽을 끓여 먹인다.",
+   "minutes": 8
+  },
+  {
+   "id": "m707",
+   "chapter": 7,
+   "title": "까망의 사연",
+   "giver": "kkamang",
+   "prev": "m706",
+   "where": {
+    "kkamang": "v_cafe"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "kkamang"
+    },
+    {
+     "type": "rest",
+     "count": 1
+    }
+   ],
+   "reward": {
+    "exp": 460,
+    "coins": 165,
+    "items": []
+   },
+   "beat": "까망은 가뭄 때 밭을 잃은 집에서 자랐고, 쉬면 모든 걸 잃는다고 믿어 왔다. 처음으로 카페에 같이 앉는다.",
+   "minutes": 2
+  },
+  {
+   "id": "m708",
+   "chapter": 7,
+   "title": "수정 등불",
+   "giver": "smith",
+   "prev": "m707",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "deliver",
+     "item": "crystal",
+     "count": 10,
+     "npc": "smith"
+    },
+    {
+     "type": "deliver",
+     "item": "glowshroom",
+     "count": 5,
+     "npc": "smith"
+    },
+    {
+     "type": "kill",
+     "monster": "lizard",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 3770,
+    "coins": 1360,
+    "items": []
+   },
+   "beat": "가시 대장이 만든 수정 등으로 동굴 가장 깊은 곳까지 살핀다.",
+   "minutes": 18
+  },
+  {
+   "id": "m709",
+   "chapter": 7,
+   "title": "열매 일꾼 시험",
+   "giver": "clerk",
+   "prev": "m708",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "rank",
+     "rank": 4
+    }
+   ],
+   "reward": {
+    "exp": 1000,
+    "coins": 360,
+    "items": [
+     {
+      "item": "lunch_box",
+      "count": 8
+     }
+    ]
+   },
+   "beat": "네 번째 등급 시험. 낚시와 캐기 기록까지 본다.",
+   "minutes": 5
+  },
+  {
+   "id": "m710",
+   "chapter": 7,
+   "title": "북쪽에서 온 편지",
+   "giver": "postman",
+   "prev": "m709",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "postman"
+    },
+    {
+     "type": "talk",
+     "npc": "clerk"
+    }
+   ],
+   "reward": {
+    "exp": 540,
+    "coins": 195,
+    "items": [
+     {
+      "item": "letter",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "눈꽃 마을에서 편지가 왔다. 눈보라로 길이 끊겨 식량이 떨어져 간다.",
+   "minutes": 3
+  },
+  {
+   "id": "m801",
+   "chapter": 8,
+   "title": "눈보라 고개",
+   "giver": "captain",
+   "prev": "m710",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "reach",
+     "map": "s_pass"
+    },
+    {
+     "type": "kill",
+     "monster": "slime_s",
+     "count": 30
+    }
+   ],
+   "reward": {
+    "exp": 4580,
+    "coins": 1655,
+    "items": []
+   },
+   "beat": "고원 북쪽 고개의 눈뭉치 슬라임을 치우며 길을 낸다.",
+   "minutes": 19
+  },
+  {
+   "id": "m802",
+   "chapter": 8,
+   "title": "보급 상자",
+   "giver": "clerk",
+   "prev": "m801",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "cook",
+     "item": "supply_box",
+     "count": 1
+    },
+    {
+     "type": "deliver",
+     "item": "supply_box",
+     "count": 1,
+     "npc": "innkeeper"
+    }
+   ],
+   "reward": {
+    "exp": 3960,
+    "coins": 1430,
+    "items": []
+   },
+   "beat": "당근 · 구운 생선 · 꿀을 모아 보급 상자를 꾸려 눈꽃 마을에 전한다.",
+   "minutes": 16
+  },
+  {
+   "id": "m803",
+   "chapter": 8,
+   "title": "눈꽃 마을",
+   "giver": "innkeeper",
+   "prev": "m802",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "innkeeper"
+    },
+    {
+     "type": "talk",
+     "npc": "snowsmith"
+    },
+    {
+     "type": "rest",
+     "count": 1
+    }
+   ],
+   "reward": {
+    "exp": 660,
+    "coins": 235,
+    "items": [
+     {
+      "item": "cocoa",
+      "count": 2
+     }
+    ]
+   },
+   "beat": "여관지기가 반갑게 맞는다. 코코아를 마시며 몸을 녹인다. 소복이 호수의 수호자 이야기를 꺼낸다.",
+   "minutes": 3
+  },
+  {
+   "id": "m804",
+   "chapter": 8,
+   "title": "고드름 박쥐",
+   "giver": "innkeeper",
+   "prev": "m803",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "icebat",
+     "count": 30
+    },
+    {
+     "type": "gather",
+     "item": "ice_wing",
+     "count": 10
+    },
+    {
+     "type": "reach",
+     "map": "s_lake"
+    }
+   ],
+   "reward": {
+    "exp": 4240,
+    "coins": 1530,
+    "items": []
+   },
+   "beat": "호수 가는 길의 고드름 박쥐를 쫓는다.",
+   "minutes": 17
+  },
+  {
+   "id": "m805",
+   "chapter": 8,
+   "title": "얼음 낚시",
+   "giver": "frog",
+   "prev": "m804",
+   "where": {},
+   "by_letter": true,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "fish",
+     "count": 20
+    }
+   ],
+   "reward": {
+    "exp": 2440,
+    "coins": 880,
+    "items": []
+   },
+   "beat": "개굴 영감이 편지로 얼음 구멍 낚시 요령을 알려 준다. 마을 식량을 낚는다.",
+   "minutes": 10
+  },
+  {
+   "id": "m806",
+   "chapter": 8,
+   "title": "서리 늑대 무리",
+   "giver": "captain",
+   "prev": "m805",
+   "where": {
+    "captain": "s_town"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "frostpup",
+     "count": 30
+    }
+   ],
+   "reward": {
+    "exp": 3940,
+    "coins": 1425,
+    "items": []
+   },
+   "beat": "굶주려 마을까지 내려오는 서리 늑대를 물리친다.",
+   "minutes": 16
+  },
+  {
+   "id": "m807",
+   "chapter": 8,
+   "title": "장난꾸러기 눈사람",
+   "giver": "innkeeper",
+   "prev": "m806",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "snowimp",
+     "count": 25
+    },
+    {
+     "type": "deliver",
+     "item": "coal",
+     "count": 10,
+     "npc": "innkeeper"
+    }
+   ],
+   "reward": {
+    "exp": 3570,
+    "coins": 1290,
+    "items": []
+   },
+   "beat": "여관의 숯을 훔쳐 간 눈사람들에게서 숯을 되찾는다.",
+   "minutes": 14
+  },
+  {
+   "id": "m808",
+   "chapter": 8,
+   "title": "굶주린 수호자",
+   "giver": "snowsmith",
+   "prev": "m807",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "deliver",
+     "item": "f_smelt",
+     "count": 10,
+     "npc": "snowsmith"
+    },
+    {
+     "type": "deliver",
+     "item": "f_cherry",
+     "count": 5,
+     "npc": "snowsmith"
+    }
+   ],
+   "reward": {
+    "exp": 6750,
+    "coins": 2435,
+    "items": []
+   },
+   "beat": "서리 큰곰은 원래 호수를 지키던 수호자다. 호수가 얼어붙어 굶주렸다. 먹이를 준비한다.",
+   "minutes": 27
+  },
+  {
+   "id": "m809",
+   "chapter": 8,
+   "title": "서리 큰곰",
+   "giver": "snowsmith",
+   "prev": "m808",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "boss",
+     "monster": "frost_bear"
+    }
+   ],
+   "reward": {
+    "exp": 2750,
+    "coins": 995,
+    "items": [
+     {
+      "item": "bear_tuft",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "사나워진 큰곰과 싸워 진정시킨 뒤 물고기를 나눠 준다. 큰곰이 털뭉치를 건네고 물러난다.",
+   "minutes": 11
+  },
+  {
+   "id": "m810",
+   "chapter": 8,
+   "title": "다섯 번째 불빛",
+   "giver": "somi",
+   "prev": "m809",
+   "where": {
+    "somi": "s_lake"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "light",
+     "stone": 5
+    },
+    {
+     "type": "talk",
+     "npc": "somi"
+    }
+   ],
+   "reward": {
+    "exp": 680,
+    "coins": 245,
+    "items": []
+   },
+   "beat": "다섯째 고리석이 켜지고 늪과 호수 사이 얼음길이 열린다. 솜뭉치의 지도가 이어지자 섬이 고리 모양임이 드러난다.",
+   "minutes": 3
+  },
+  {
+   "id": "m901",
+   "chapter": 9,
+   "title": "구름다리 너머",
+   "giver": "mocha",
+   "prev": "m810",
+   "where": {
+    "mocha": "h_plateau"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "reach",
+     "map": "u_gate"
+    },
+    {
+     "type": "talk",
+     "npc": "guardian"
+    }
+   ],
+   "reward": {
+    "exp": 920,
+    "coins": 335,
+    "items": []
+   },
+   "beat": "다섯 불빛이 켜지자 고원에서 섬 한가운데로 구름다리가 드러난다. 유적 입구에서 돌 인형 수호자 돌이를 만난다.",
+   "minutes": 3
+  },
+  {
+   "id": "m902",
+   "chapter": 9,
+   "title": "수호자의 시험",
+   "giver": "guardian",
+   "prev": "m901",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "doll",
+     "count": 40
+    },
+    {
+     "type": "gather",
+     "item": "gear",
+     "count": 15
+    }
+   ],
+   "reward": {
+    "exp": 5810,
+    "coins": 2100,
+    "items": []
+   },
+   "beat": "돌이의 시험. 고장 나 떠도는 고리 인형들을 멈춘다.",
+   "minutes": 20
+  },
+  {
+   "id": "m903",
+   "chapter": 9,
+   "title": "그림자 덩굴",
+   "giver": "guardian",
+   "prev": "m902",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "shadowvine",
+     "count": 40
+    },
+    {
+     "type": "weed",
+     "count": 90
+    },
+    {
+     "type": "reach",
+     "map": "u_garden"
+    }
+   ],
+   "reward": {
+    "exp": 9900,
+    "coins": 3580,
+    "items": []
+   },
+   "beat": "유적을 덮은 그림자 덩굴을 걷어 내고 고리의 뜰로 들어간다.",
+   "minutes": 35
+  },
+  {
+   "id": "m904",
+   "chapter": 9,
+   "title": "고리 열쇠",
+   "giver": "guardian",
+   "prev": "m903",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "bell",
+     "count": 30
+    },
+    {
+     "type": "kill",
+     "monster": "lostlight",
+     "count": 30
+    },
+    {
+     "type": "deliver",
+     "item": "ring_piece",
+     "count": 6,
+     "npc": "guardian"
+    }
+   ],
+   "reward": {
+    "exp": 8960,
+    "coins": 3240,
+    "items": [
+     {
+      "item": "ring_key",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "흩어진 고리 조각 여섯 개를 모아 돌이에게 가져가 열쇠를 만든다.",
+   "minutes": 31
+  },
+  {
+   "id": "m905",
+   "chapter": 9,
+   "title": "여섯 번째 불빛",
+   "giver": "mocha",
+   "prev": "m904",
+   "where": {
+    "mocha": "u_garden"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "light",
+     "stone": 6
+    },
+    {
+     "type": "talk",
+     "npc": "guardian"
+    }
+   ],
+   "reward": {
+    "exp": 920,
+    "coins": 335,
+    "items": [
+     {
+      "item": "guardian_core",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "여섯째 고리석을 켜도 큰 고리는 어둡다. 돌이가 말한다. 고리는 일로 켜는 것이 아니라 넘는 것이다.",
+   "minutes": 3
+  },
+  {
+   "id": "m906",
+   "chapter": 9,
+   "title": "촌장의 결심",
+   "giver": "elder",
+   "prev": "m905",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "elder"
+    },
+    {
+     "type": "talk",
+     "npc": "clerk"
+    }
+   ],
+   "reward": {
+    "exp": 590,
+    "coins": 215,
+    "items": [
+     {
+      "item": "banner",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "촌장이 마을 앞에서 잘못을 털어놓고 축제를 되살리겠다고 한다. 주인공이 축제 준비를 맡는다.",
+   "minutes": 2
+  },
+  {
+   "id": "m907",
+   "chapter": 9,
+   "title": "축제 준비: 등불",
+   "giver": "tailor",
+   "prev": "m906",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "cook",
+     "item": "lantern",
+     "count": 12
+    },
+    {
+     "type": "deliver",
+     "item": "lantern",
+     "count": 12,
+     "npc": "tailor"
+    }
+   ],
+   "reward": {
+    "exp": 6240,
+    "coins": 2260,
+    "items": []
+   },
+   "beat": "갈대와 도깨비 불씨로 등불 열두 개를 만든다.",
+   "minutes": 22
+  },
+  {
+   "id": "m908",
+   "chapter": 9,
+   "title": "축제 준비: 음식",
+   "giver": "cafeowner",
+   "prev": "m907",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "cook",
+     "item": "festival_cake",
+     "count": 10
+    },
+    {
+     "type": "cook",
+     "item": "ring_feast",
+     "count": 1
+    },
+    {
+     "type": "deliver",
+     "item": "festival_cake",
+     "count": 10,
+     "npc": "cafeowner"
+    }
+   ],
+   "reward": {
+    "exp": 7100,
+    "coins": 2570,
+    "items": []
+   },
+   "beat": "온 마을이 먹을 축제 떡과 고리 만찬을 차린다.",
+   "minutes": 25
+  },
+  {
+   "id": "m909",
+   "chapter": 9,
+   "title": "축제 준비: 음악",
+   "giver": "musician",
+   "prev": "m908",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "cook",
+     "item": "drum",
+     "count": 1
+    },
+    {
+     "type": "cook",
+     "item": "flute",
+     "count": 1
+    },
+    {
+     "type": "deliver",
+     "item": "drum",
+     "count": 1,
+     "npc": "musician"
+    },
+    {
+     "type": "deliver",
+     "item": "flute",
+     "count": 1,
+     "npc": "musician"
+    }
+   ],
+   "reward": {
+    "exp": 3740,
+    "coins": 1350,
+    "items": [
+     {
+      "item": "music_sheet",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "북과 피리를 만들고 사서가 찾아 준 악보로 고리 넘기 노래를 되살린다.",
+   "minutes": 13
+  },
+  {
+   "id": "m910",
+   "chapter": 9,
+   "title": "모두를 부르자",
+   "giver": "mongsil",
+   "prev": "m909",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "choco"
+    },
+    {
+     "type": "talk",
+     "npc": "somi"
+    },
+    {
+     "type": "talk",
+     "npc": "mocha"
+    },
+    {
+     "type": "talk",
+     "npc": "berry"
+    },
+    {
+     "type": "talk",
+     "npc": "kkamang"
+    }
+   ],
+   "reward": {
+    "exp": 1550,
+    "coins": 560,
+    "items": []
+   },
+   "beat": "친구들을 한 명씩 찾아가 축제에 부른다. 까망은 대답 대신 고개만 끄덕인다.",
+   "minutes": 5
+  },
+  {
+   "id": "m911",
+   "chapter": 9,
+   "title": "고리 일꾼",
+   "giver": "clerk",
+   "prev": "m910",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "rank",
+     "rank": 5
+    }
+   ],
+   "reward": {
+    "exp": 1330,
+    "coins": 480,
+    "items": [
+     {
+      "item": "medal",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "마지막 등급 시험. 수첩 마지막 장에 고리 도장이 찍히고 일꾼 훈장을 받는다.",
+   "minutes": 5
+  },
+  {
+   "id": "m1001",
+   "chapter": 10,
+   "title": "축제 전야",
+   "giver": "mongsil",
+   "prev": "m911",
+   "where": {
+    "mongsil": "v_plaza"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "mongsil"
+    },
+    {
+     "type": "rest",
+     "count": 1
+    }
+   ],
+   "reward": {
+    "exp": 840,
+    "coins": 305,
+    "items": []
+   },
+   "beat": "축제 전날 밤 광장에 등불이 걸린다. 친구들과 전야 잔치를 한다.",
+   "minutes": 3
+  },
+  {
+   "id": "m1002",
+   "chapter": 10,
+   "title": "흔들리는 섬",
+   "giver": "captain",
+   "prev": "m1001",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "weed",
+     "count": 150
+    }
+   ],
+   "reward": {
+    "exp": 7200,
+    "coins": 2605,
+    "items": []
+   },
+   "beat": "밤사이 넝쿨왕이 깨어나 섬 곳곳에 덩굴이 솟는다. 온 일꾼이 나서서 뽑는다.",
+   "minutes": 23
+  },
+  {
+   "id": "m1003",
+   "chapter": 10,
+   "title": "여섯 불빛 지키기",
+   "giver": "captain",
+   "prev": "m1002",
+   "where": {
+    "guardian": "u_altar"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "kill",
+     "monster": "shadowvine",
+     "count": 30
+    },
+    {
+     "type": "kill",
+     "monster": "doll",
+     "count": 30
+    },
+    {
+     "type": "kill",
+     "monster": "lostlight",
+     "count": 30
+    },
+    {
+     "type": "reach",
+     "map": "u_altar"
+    }
+   ],
+   "reward": {
+    "exp": 15420,
+    "coins": 5585,
+    "items": []
+   },
+   "beat": "고리석으로 몰려드는 것들을 막고 제단으로 향한다.",
+   "minutes": 48
+  },
+  {
+   "id": "m1004",
+   "chapter": 10,
+   "title": "넝쿨왕",
+   "giver": "kkamang",
+   "prev": "m1003",
+   "where": {
+    "kkamang": "u_altar",
+    "guardian": "u_altar"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "boss",
+     "monster": "vine_king"
+    }
+   ],
+   "reward": {
+    "exp": 3400,
+    "coins": 1235,
+    "items": []
+   },
+   "beat": "큰 고리를 휘감은 넝쿨왕과 싸운다. 아무리 베어도 다시 자란다. 까망이 쓰러지고 모두 물러난다.",
+   "minutes": 11
+  },
+  {
+   "id": "m1005",
+   "chapter": 10,
+   "title": "쉬어야 이긴다",
+   "giver": "elder",
+   "prev": "m1004",
+   "where": {},
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "elder"
+    },
+    {
+     "type": "rest",
+     "count": 3
+    },
+    {
+     "type": "deliver",
+     "item": "festival_cake",
+     "count": 5,
+     "npc": "cafeowner"
+    }
+   ],
+   "reward": {
+    "exp": 4030,
+    "coins": 1460,
+    "items": []
+   },
+   "beat": "지친 마을에 촌장이 말한다. 오늘은 쉬자. 일손을 놓고 떡을 나눈다.",
+   "minutes": 13
+  },
+  {
+   "id": "m1006",
+   "chapter": 10,
+   "title": "온 섬의 노래",
+   "giver": "musician",
+   "prev": "m1005",
+   "where": {},
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "musician"
+    },
+    {
+     "type": "explore",
+     "map": "v_plaza",
+     "count": 1
+    }
+   ],
+   "reward": {
+    "exp": 820,
+    "coins": 295,
+    "items": []
+   },
+   "beat": "종달 악사의 노래에 온 마을이 따라 부른다. 여섯 고리석이 한꺼번에 환해진다.",
+   "minutes": 3
+  },
+  {
+   "id": "m1007",
+   "chapter": 10,
+   "title": "다시, 넝쿨왕",
+   "giver": "kkamang",
+   "prev": "m1006",
+   "where": {
+    "kkamang": "u_altar",
+    "guardian": "u_altar"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "boss",
+     "monster": "vine_king"
+    }
+   ],
+   "reward": {
+    "exp": 3400,
+    "coins": 1235,
+    "items": [
+     {
+      "item": "king_seed",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "기운을 돌려받은 섬에서 넝쿨왕은 더 자라지 못한다. 친구들과 함께 물리친다.",
+   "minutes": 11
+  },
+  {
+   "id": "m1008",
+   "chapter": 10,
+   "title": "고리를 넘어",
+   "giver": "guardian",
+   "prev": "m1007",
+   "where": {
+    "guardian": "u_altar"
+   },
+   "by_letter": false,
+   "done_at": "spot",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "hop"
+    }
+   ],
+   "reward": {
+    "exp": 720,
+    "coins": 260,
+    "items": [
+     {
+      "item": "ring_ribbon",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "큰 고리에 빛이 돈다. 주인공이 달려가 폴짝 넘는다. 뒤이어 친구들과 주민들이 넘는다. 축제가 되살아난다.",
+   "minutes": 2
+  },
+  {
+   "id": "m1009",
+   "chapter": 10,
+   "title": "돌고 도는 날들",
+   "giver": "elder",
+   "prev": "m1008",
+   "where": {
+    "elder": "v_plaza"
+   },
+   "by_letter": false,
+   "done_at": "giver",
+   "start_items": [],
+   "objectives": [
+    {
+     "type": "talk",
+     "npc": "elder"
+    }
+   ],
+   "reward": {
+    "exp": 500,
+    "coins": 180,
+    "items": [
+     {
+      "item": "ring_circlet",
+      "count": 1
+     },
+     {
+      "item": "ring_wings",
+      "count": 1
+     }
+    ]
+   },
+   "beat": "축제 다음 날. 촌장이 해마다 축제를 열겠다고 한다. 일하고 쉬는 날들이 다시 돈다.",
+   "minutes": 2
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+<label>이름 (2~10자)<input name="name" value="<%= name %>"></label>
+<div class="furs">
+  <% for (const f in furs) { %>
+    <label>
+      <input type="radio" name="fur" value="<%= f %>" <%= f === fur ? 'checked' : '' %>>
+      <span><img src="<%= assets %>faces/p_<%= f %>_happy.png" alt=""><%= furs[f] %></span>
+    </label>
+  <% } %>
+</div>

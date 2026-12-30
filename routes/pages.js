@@ -1,0 +1,30 @@
+const express = require('express');
+const c = require('../controllers/pageController');
+const { checkLogin, loadPlayer } = require('../middlewares/auth');
+const router = express.Router();
+
+router.use(checkLogin, loadPlayer);
+router.get('/shop/:npc', c.shop);
+router.post('/shop/:npc/buy/:item', c.buy);
+router.post('/shop/:npc/sell/:item', c.sell);
+router.get('/smith', c.smith);
+router.post('/smith/upgrade/:tool', c.upgrade);
+router.get('/cook', c.cook);
+router.post('/cook/:code', c.doCook);
+router.get('/closet', c.closet);
+router.put('/closet/:code', c.equip);
+router.get('/house', c.house);
+router.post('/house/place/:code', c.placeFurniture);
+router.route('/house/furniture/:id').put(c.moveFurniture).delete(c.removeFurniture);
+router.get('/houses/:owner/visit', c.visit);
+router.route('/houses/:owner/guestbook').get(c.guestbook).post(c.writeNote);
+router.route('/guestbook/:id').put(c.editNote).delete(c.deleteNote);
+router.get('/board', c.board);
+router.post('/board/accept/:id', c.acceptRequest);
+router.post('/board/report/:id', c.reportRequest);
+router.get('/ranking', c.ranking);
+router.get('/fishbook', c.fishbook);
+router.get('/mail', c.mail);
+router.get('/books', c.books);
+
+module.exports = router;

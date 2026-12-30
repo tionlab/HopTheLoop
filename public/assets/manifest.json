@@ -1,0 +1,2564 @@
+{
+ "tiles": [
+  "grass",
+  "path",
+  "soil",
+  "water",
+  "stone",
+  "wood",
+  "earth",
+  "meadow",
+  "moss",
+  "mud",
+  "sand",
+  "river",
+  "cave",
+  "drygrass",
+  "rockfloor",
+  "crystalfloor",
+  "snow",
+  "ice",
+  "ruin",
+  "cobble",
+  "plank"
+ ],
+ "props": {
+  "tree": {
+   "name": "나무",
+   "w": 122,
+   "h": 130,
+   "solid": true,
+   "flat": false
+  },
+  "bush": {
+   "name": "덤불",
+   "w": 40,
+   "h": 36,
+   "solid": true,
+   "flat": false
+  },
+  "flowers": {
+   "name": "꽃",
+   "w": 36,
+   "h": 28,
+   "solid": false,
+   "flat": false
+  },
+  "blueflower": {
+   "name": "파란 꽃",
+   "w": 29,
+   "h": 24,
+   "solid": false,
+   "flat": false
+  },
+  "rock": {
+   "name": "이끼 바위",
+   "w": 49,
+   "h": 46,
+   "solid": true,
+   "flat": false
+  },
+  "log": {
+   "name": "통나무",
+   "w": 70,
+   "h": 44,
+   "solid": true,
+   "flat": false
+  },
+  "mush_red": {
+   "name": "빨간 버섯",
+   "w": 82,
+   "h": 74,
+   "solid": true,
+   "flat": false
+  },
+  "mush_brown": {
+   "name": "갈색 버섯",
+   "w": 72,
+   "h": 68,
+   "solid": true,
+   "flat": false
+  },
+  "lilypad": {
+   "name": "연잎",
+   "w": 36,
+   "h": 22,
+   "solid": false,
+   "flat": true
+  },
+  "lily": {
+   "name": "연꽃",
+   "w": 41,
+   "h": 30,
+   "solid": false,
+   "flat": true
+  },
+  "reeds": {
+   "name": "부들",
+   "w": 38,
+   "h": 66,
+   "solid": false,
+   "flat": false
+  },
+  "stall": {
+   "name": "상점 가판대",
+   "w": 104,
+   "h": 128,
+   "solid": true,
+   "flat": false
+  },
+  "cafe": {
+   "name": "당근 카페",
+   "w": 190,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "fountain": {
+   "name": "분수",
+   "w": 128,
+   "h": 118,
+   "solid": true,
+   "flat": false
+  },
+  "board": {
+   "name": "게시판",
+   "w": 82,
+   "h": 86,
+   "solid": true,
+   "flat": false
+  },
+  "lamp": {
+   "name": "가로등",
+   "w": 20,
+   "h": 86,
+   "solid": true,
+   "flat": false
+  },
+  "bench": {
+   "name": "벤치",
+   "w": 50,
+   "h": 42,
+   "solid": true,
+   "flat": false
+  },
+  "sign": {
+   "name": "이정표",
+   "w": 40,
+   "h": 62,
+   "solid": true,
+   "flat": false
+  },
+  "burrow": {
+   "name": "토끼굴 입구",
+   "w": 140,
+   "h": 92,
+   "solid": true,
+   "flat": false
+  },
+  "pier": {
+   "name": "낚시 부두",
+   "w": 150,
+   "h": 122,
+   "solid": false,
+   "flat": true
+  },
+  "bucket": {
+   "name": "양동이",
+   "w": 30,
+   "h": 30,
+   "solid": false,
+   "flat": false
+  },
+  "counter": {
+   "name": "카페 계산대",
+   "w": 188,
+   "h": 150,
+   "solid": true,
+   "flat": false
+  },
+  "window": {
+   "name": "창문",
+   "w": 58,
+   "h": 84,
+   "solid": false,
+   "flat": false
+  },
+  "door": {
+   "name": "동그란 문",
+   "w": 90,
+   "h": 96,
+   "solid": false,
+   "flat": false
+  },
+  "guestbook": {
+   "name": "방명록 받침대",
+   "w": 52,
+   "h": 62,
+   "solid": true,
+   "flat": false
+  },
+  "hall": {
+   "name": "마을 회관",
+   "w": 168,
+   "h": 210,
+   "solid": true,
+   "flat": false
+  },
+  "house_a": {
+   "name": "주민 집 (빨강)",
+   "w": 190,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "house_b": {
+   "name": "주민 집 (파랑)",
+   "w": 174,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "house_c": {
+   "name": "주민 집 (노랑)",
+   "w": 160,
+   "h": 160,
+   "solid": true,
+   "flat": false
+  },
+  "smithy": {
+   "name": "대장간",
+   "w": 162,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "tailor_shop": {
+   "name": "옷가게",
+   "w": 170,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "carpenter_shop": {
+   "name": "목공소",
+   "w": 172,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "guardpost": {
+   "name": "토벌대 초소",
+   "w": 107,
+   "h": 120,
+   "solid": true,
+   "flat": false
+  },
+  "well": {
+   "name": "우물",
+   "w": 67,
+   "h": 84,
+   "solid": true,
+   "flat": false
+  },
+  "fence": {
+   "name": "나무 울타리",
+   "w": 83,
+   "h": 40,
+   "solid": true,
+   "flat": false
+  },
+  "flowerbed": {
+   "name": "화단",
+   "w": 50,
+   "h": 40,
+   "solid": false,
+   "flat": false
+  },
+  "mailbox": {
+   "name": "우체통",
+   "w": 39,
+   "h": 60,
+   "solid": true,
+   "flat": false
+  },
+  "cart": {
+   "name": "수레",
+   "w": 74,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "barrel": {
+   "name": "나무통",
+   "w": 39,
+   "h": 46,
+   "solid": true,
+   "flat": false
+  },
+  "crate": {
+   "name": "나무 상자",
+   "w": 36,
+   "h": 40,
+   "solid": true,
+   "flat": false
+  },
+  "stage": {
+   "name": "축제 무대",
+   "w": 150,
+   "h": 150,
+   "solid": true,
+   "flat": false
+  },
+  "fest_lantern": {
+   "name": "축제 등불 기둥",
+   "w": 50,
+   "h": 96,
+   "solid": true,
+   "flat": false
+  },
+  "ring_arch": {
+   "name": "작은 고리 아치",
+   "w": 100,
+   "h": 120,
+   "solid": true,
+   "flat": false
+  },
+  "bunny_statue": {
+   "name": "토끼 석상",
+   "w": 54,
+   "h": 90,
+   "solid": true,
+   "flat": false
+  },
+  "scarecrow": {
+   "name": "허수아비",
+   "w": 68,
+   "h": 96,
+   "solid": true,
+   "flat": false
+  },
+  "haystack": {
+   "name": "건초 더미",
+   "w": 65,
+   "h": 60,
+   "solid": true,
+   "flat": false
+  },
+  "beehive": {
+   "name": "벌통",
+   "w": 56,
+   "h": 60,
+   "solid": true,
+   "flat": false
+  },
+  "sunflower": {
+   "name": "해바라기",
+   "w": 40,
+   "h": 86,
+   "solid": false,
+   "flat": false
+  },
+  "stump": {
+   "name": "그루터기",
+   "w": 54,
+   "h": 36,
+   "solid": true,
+   "flat": false
+  },
+  "grass_tuft": {
+   "name": "풀 무더기",
+   "w": 18,
+   "h": 22,
+   "solid": false,
+   "flat": false
+  },
+  "vine_wall": {
+   "name": "덩굴 더미",
+   "w": 80,
+   "h": 90,
+   "solid": true,
+   "flat": false
+  },
+  "ringstone_off": {
+   "name": "고리석 (꺼짐)",
+   "w": 87,
+   "h": 120,
+   "solid": true,
+   "flat": false
+  },
+  "ringstone_on": {
+   "name": "고리석 (켜짐)",
+   "w": 78,
+   "h": 120,
+   "solid": true,
+   "flat": false
+  },
+  "pine": {
+   "name": "소나무",
+   "w": 96,
+   "h": 150,
+   "solid": true,
+   "flat": false
+  },
+  "bigmush": {
+   "name": "거대 버섯",
+   "w": 112,
+   "h": 130,
+   "solid": true,
+   "flat": false
+  },
+  "fern": {
+   "name": "고사리",
+   "w": 40,
+   "h": 30,
+   "solid": false,
+   "flat": false
+  },
+  "glowmush_patch": {
+   "name": "빛버섯 무리",
+   "w": 36,
+   "h": 34,
+   "solid": false,
+   "flat": false
+  },
+  "deadtree": {
+   "name": "마른 나무",
+   "w": 106,
+   "h": 120,
+   "solid": true,
+   "flat": false
+  },
+  "willow": {
+   "name": "버드나무",
+   "w": 114,
+   "h": 150,
+   "solid": true,
+   "flat": false
+  },
+  "hut": {
+   "name": "약초사 오두막",
+   "w": 193,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "wood_bridge": {
+   "name": "나무 다리",
+   "w": 88,
+   "h": 70,
+   "solid": false,
+   "flat": true
+  },
+  "vine_arch": {
+   "name": "덩굴 아치",
+   "w": 87,
+   "h": 110,
+   "solid": true,
+   "flat": false
+  },
+  "firefly_lamp": {
+   "name": "반딧불 등",
+   "w": 31,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "boat": {
+   "name": "나룻배",
+   "w": 108,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "waterfall": {
+   "name": "폭포",
+   "w": 206,
+   "h": 200,
+   "solid": true,
+   "flat": false
+  },
+  "cave_gate": {
+   "name": "동굴 입구",
+   "w": 172,
+   "h": 130,
+   "solid": true,
+   "flat": false
+  },
+  "river_rock": {
+   "name": "강 바위",
+   "w": 56,
+   "h": 40,
+   "solid": true,
+   "flat": false
+  },
+  "net_rack": {
+   "name": "그물 건조대",
+   "w": 67,
+   "h": 80,
+   "solid": true,
+   "flat": false
+  },
+  "stalagmite": {
+   "name": "석순",
+   "w": 56,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "torch": {
+   "name": "횃불",
+   "w": 26,
+   "h": 60,
+   "solid": true,
+   "flat": false
+  },
+  "windmill": {
+   "name": "큰 풍차",
+   "w": 159,
+   "h": 230,
+   "solid": true,
+   "flat": false
+  },
+  "cliff_rock": {
+   "name": "바위 절벽",
+   "w": 154,
+   "h": 130,
+   "solid": true,
+   "flat": false
+  },
+  "dry_bush": {
+   "name": "마른 덤불",
+   "w": 34,
+   "h": 34,
+   "solid": true,
+   "flat": false
+  },
+  "flag": {
+   "name": "바람 깃발",
+   "w": 34,
+   "h": 90,
+   "solid": true,
+   "flat": false
+  },
+  "tent": {
+   "name": "광부 천막",
+   "w": 142,
+   "h": 110,
+   "solid": true,
+   "flat": false
+  },
+  "minecart": {
+   "name": "광차",
+   "w": 83,
+   "h": 60,
+   "solid": true,
+   "flat": false
+  },
+  "ore_pile": {
+   "name": "광석 더미",
+   "w": 69,
+   "h": 44,
+   "solid": true,
+   "flat": false
+  },
+  "mine_gate": {
+   "name": "갱도 입구",
+   "w": 140,
+   "h": 130,
+   "solid": true,
+   "flat": false
+  },
+  "rope_bridge": {
+   "name": "구름다리",
+   "w": 92,
+   "h": 80,
+   "solid": false,
+   "flat": true
+  },
+  "crystal_big": {
+   "name": "큰 수정",
+   "w": 66,
+   "h": 110,
+   "solid": true,
+   "flat": false
+  },
+  "crystal_small": {
+   "name": "작은 수정",
+   "w": 30,
+   "h": 44,
+   "solid": true,
+   "flat": false
+  },
+  "snow_pine": {
+   "name": "눈 소나무",
+   "w": 119,
+   "h": 150,
+   "solid": true,
+   "flat": false
+  },
+  "igloo": {
+   "name": "이글루 집",
+   "w": 122,
+   "h": 110,
+   "solid": true,
+   "flat": false
+  },
+  "inn": {
+   "name": "눈꽃 여관",
+   "w": 196,
+   "h": 190,
+   "solid": true,
+   "flat": false
+  },
+  "snowman": {
+   "name": "눈사람",
+   "w": 52,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "ice_hole": {
+   "name": "얼음 낚시 구멍",
+   "w": 63,
+   "h": 30,
+   "solid": false,
+   "flat": true
+  },
+  "ice_rock": {
+   "name": "얼음 바위",
+   "w": 66,
+   "h": 60,
+   "solid": true,
+   "flat": false
+  },
+  "campfire": {
+   "name": "모닥불",
+   "w": 40,
+   "h": 44,
+   "solid": true,
+   "flat": false
+  },
+  "sled": {
+   "name": "썰매",
+   "w": 58,
+   "h": 40,
+   "solid": true,
+   "flat": false
+  },
+  "frozen_tree": {
+   "name": "얼어붙은 나무",
+   "w": 94,
+   "h": 120,
+   "solid": true,
+   "flat": false
+  },
+  "pillar": {
+   "name": "돌기둥",
+   "w": 72,
+   "h": 130,
+   "solid": true,
+   "flat": false
+  },
+  "pillar_broken": {
+   "name": "부러진 기둥",
+   "w": 36,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "ruin_wall": {
+   "name": "무너진 벽",
+   "w": 56,
+   "h": 80,
+   "solid": true,
+   "flat": false
+  },
+  "ring_gate": {
+   "name": "고리 문",
+   "w": 144,
+   "h": 170,
+   "solid": true,
+   "flat": false
+  },
+  "altar": {
+   "name": "제단",
+   "w": 104,
+   "h": 90,
+   "solid": true,
+   "flat": false
+  },
+  "great_ring": {
+   "name": "큰 고리",
+   "w": 147,
+   "h": 220,
+   "solid": true,
+   "flat": false
+  },
+  "brazier": {
+   "name": "화로",
+   "w": 41,
+   "h": 60,
+   "solid": true,
+   "flat": false
+  },
+  "vine_heart": {
+   "name": "넝쿨 뿌리",
+   "w": 130,
+   "h": 110,
+   "solid": true,
+   "flat": false
+  },
+  "treasure": {
+   "name": "보물 상자",
+   "w": 46,
+   "h": 44,
+   "solid": true,
+   "flat": false
+  },
+  "small_rock": {
+   "name": "작은 돌",
+   "w": 28,
+   "h": 22,
+   "solid": false,
+   "flat": false
+  },
+  "white_flower": {
+   "name": "흰 꽃",
+   "w": 30,
+   "h": 24,
+   "solid": false,
+   "flat": false
+  },
+  "stool": {
+   "name": "스툴",
+   "w": 32,
+   "h": 36,
+   "solid": true,
+   "flat": false
+  },
+  "cafe_menu": {
+   "name": "메뉴판",
+   "w": 58,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "cauldron": {
+   "name": "약초 솥",
+   "w": 53,
+   "h": 70,
+   "solid": true,
+   "flat": false
+  },
+  "herb_rack": {
+   "name": "약초 걸이",
+   "w": 82,
+   "h": 90,
+   "solid": true,
+   "flat": false
+  },
+  "potion_shelf": {
+   "name": "약병 선반",
+   "w": 68,
+   "h": 100,
+   "solid": true,
+   "flat": false
+  },
+  "hall_banner": {
+   "name": "마을 깃발",
+   "w": 53,
+   "h": 100,
+   "solid": false,
+   "flat": false
+  },
+  "reception": {
+   "name": "접수 책상",
+   "w": 124,
+   "h": 80,
+   "solid": true,
+   "flat": false
+  },
+  "mural": {
+   "name": "옛 벽화",
+   "w": 122,
+   "h": 120,
+   "solid": true,
+   "flat": false
+  },
+  "tree_2": {
+   "name": "나무",
+   "w": 88,
+   "h": 115,
+   "solid": true,
+   "flat": false,
+   "family": "tree"
+  },
+  "tree_3": {
+   "name": "나무",
+   "w": 130,
+   "h": 140,
+   "solid": true,
+   "flat": false,
+   "family": "tree"
+  },
+  "tree_4": {
+   "name": "나무",
+   "w": 125,
+   "h": 135,
+   "solid": true,
+   "flat": false,
+   "family": "tree"
+  },
+  "tree_5": {
+   "name": "나무",
+   "w": 83,
+   "h": 145,
+   "solid": true,
+   "flat": false,
+   "family": "tree"
+  },
+  "tree_6": {
+   "name": "나무",
+   "w": 48,
+   "h": 155,
+   "solid": true,
+   "flat": false,
+   "family": "tree"
+  },
+  "tree_7": {
+   "name": "나무",
+   "w": 172,
+   "h": 150,
+   "solid": true,
+   "flat": false,
+   "family": "tree"
+  },
+  "tree_8": {
+   "name": "나무",
+   "w": 122,
+   "h": 125,
+   "solid": true,
+   "flat": false,
+   "family": "tree"
+  },
+  "bush_2": {
+   "name": "덤불",
+   "w": 38,
+   "h": 34,
+   "solid": true,
+   "flat": false,
+   "family": "bush"
+  },
+  "bush_3": {
+   "name": "덤불",
+   "w": 40,
+   "h": 36,
+   "solid": true,
+   "flat": false,
+   "family": "bush"
+  },
+  "bush_4": {
+   "name": "덤불",
+   "w": 45,
+   "h": 28,
+   "solid": true,
+   "flat": false,
+   "family": "bush"
+  },
+  "bush_5": {
+   "name": "덤불",
+   "w": 24,
+   "h": 46,
+   "solid": true,
+   "flat": false,
+   "family": "bush"
+  },
+  "bush_6": {
+   "name": "덤불",
+   "w": 36,
+   "h": 32,
+   "solid": true,
+   "flat": false,
+   "family": "bush"
+  },
+  "rock_2": {
+   "name": "이끼 바위",
+   "w": 50,
+   "h": 32,
+   "solid": true,
+   "flat": false,
+   "family": "rock"
+  },
+  "rock_3": {
+   "name": "이끼 바위",
+   "w": 54,
+   "h": 50,
+   "solid": true,
+   "flat": false,
+   "family": "rock"
+  },
+  "rock_4": {
+   "name": "이끼 바위",
+   "w": 48,
+   "h": 44,
+   "solid": true,
+   "flat": false,
+   "family": "rock"
+  },
+  "rock_5": {
+   "name": "이끼 바위",
+   "w": 58,
+   "h": 40,
+   "solid": true,
+   "flat": false,
+   "family": "rock"
+  },
+  "rock_6": {
+   "name": "이끼 바위",
+   "w": 57,
+   "h": 38,
+   "solid": true,
+   "flat": false,
+   "family": "rock"
+  },
+  "grass_tuft_2": {
+   "name": "풀 무더기",
+   "w": 16,
+   "h": 30,
+   "solid": false,
+   "flat": false,
+   "family": "grass_tuft"
+  },
+  "grass_tuft_3": {
+   "name": "풀 무더기",
+   "w": 22,
+   "h": 20,
+   "solid": false,
+   "flat": false,
+   "family": "grass_tuft"
+  },
+  "grass_tuft_4": {
+   "name": "풀 무더기",
+   "w": 35,
+   "h": 24,
+   "solid": false,
+   "flat": false,
+   "family": "grass_tuft"
+  },
+  "grass_tuft_5": {
+   "name": "풀 무더기",
+   "w": 40,
+   "h": 18,
+   "solid": false,
+   "flat": false,
+   "family": "grass_tuft"
+  },
+  "small_rock_2": {
+   "name": "작은 돌",
+   "w": 36,
+   "h": 18,
+   "solid": false,
+   "flat": false,
+   "family": "small_rock"
+  },
+  "small_rock_3": {
+   "name": "작은 돌",
+   "w": 32,
+   "h": 20,
+   "solid": false,
+   "flat": false,
+   "family": "small_rock"
+  },
+  "small_rock_4": {
+   "name": "작은 돌",
+   "w": 26,
+   "h": 16,
+   "solid": false,
+   "flat": false,
+   "family": "small_rock"
+  },
+  "flowers_2": {
+   "name": "꽃",
+   "w": 20,
+   "h": 26,
+   "solid": false,
+   "flat": false,
+   "family": "flowers"
+  },
+  "flowers_3": {
+   "name": "꽃",
+   "w": 20,
+   "h": 24,
+   "solid": false,
+   "flat": false,
+   "family": "flowers"
+  },
+  "flowers_4": {
+   "name": "꽃",
+   "w": 29,
+   "h": 30,
+   "solid": false,
+   "flat": false,
+   "family": "flowers"
+  },
+  "flowers_5": {
+   "name": "꽃",
+   "w": 26,
+   "h": 26,
+   "solid": false,
+   "flat": false,
+   "family": "flowers"
+  },
+  "white_flower_2": {
+   "name": "흰 꽃",
+   "w": 23,
+   "h": 22,
+   "solid": false,
+   "flat": false,
+   "family": "white_flower"
+  },
+  "white_flower_3": {
+   "name": "흰 꽃",
+   "w": 30,
+   "h": 26,
+   "solid": false,
+   "flat": false,
+   "family": "white_flower"
+  },
+  "blueflower_2": {
+   "name": "파란 꽃",
+   "w": 26,
+   "h": 24,
+   "solid": false,
+   "flat": false,
+   "family": "blueflower"
+  },
+  "log_2": {
+   "name": "통나무",
+   "w": 52,
+   "h": 36,
+   "solid": true,
+   "flat": false,
+   "family": "log"
+  },
+  "log_3": {
+   "name": "통나무",
+   "w": 62,
+   "h": 40,
+   "solid": true,
+   "flat": false,
+   "family": "log"
+  },
+  "stump_2": {
+   "name": "그루터기",
+   "w": 30,
+   "h": 30,
+   "solid": true,
+   "flat": false,
+   "family": "stump"
+  },
+  "sunflower_2": {
+   "name": "해바라기",
+   "w": 56,
+   "h": 70,
+   "solid": false,
+   "flat": false,
+   "family": "sunflower"
+  },
+  "sunflower_3": {
+   "name": "해바라기",
+   "w": 36,
+   "h": 96,
+   "solid": false,
+   "flat": false,
+   "family": "sunflower"
+  },
+  "pine_2": {
+   "name": "소나무",
+   "w": 110,
+   "h": 130,
+   "solid": true,
+   "flat": false,
+   "family": "pine"
+  },
+  "pine_3": {
+   "name": "소나무",
+   "w": 152,
+   "h": 160,
+   "solid": true,
+   "flat": false,
+   "family": "pine"
+  },
+  "pine_4": {
+   "name": "소나무",
+   "w": 108,
+   "h": 145,
+   "solid": true,
+   "flat": false,
+   "family": "pine"
+  },
+  "pine_5": {
+   "name": "소나무",
+   "w": 108,
+   "h": 165,
+   "solid": true,
+   "flat": false,
+   "family": "pine"
+  },
+  "pine_6": {
+   "name": "소나무",
+   "w": 76,
+   "h": 105,
+   "solid": true,
+   "flat": false,
+   "family": "pine"
+  },
+  "fern_2": {
+   "name": "고사리",
+   "w": 41,
+   "h": 34,
+   "solid": false,
+   "flat": false,
+   "family": "fern"
+  },
+  "fern_3": {
+   "name": "고사리",
+   "w": 32,
+   "h": 26,
+   "solid": false,
+   "flat": false,
+   "family": "fern"
+  },
+  "fern_4": {
+   "name": "고사리",
+   "w": 38,
+   "h": 32,
+   "solid": false,
+   "flat": false,
+   "family": "fern"
+  },
+  "deadtree_2": {
+   "name": "마른 나무",
+   "w": 90,
+   "h": 110,
+   "solid": true,
+   "flat": false,
+   "family": "deadtree"
+  },
+  "deadtree_3": {
+   "name": "마른 나무",
+   "w": 88,
+   "h": 130,
+   "solid": true,
+   "flat": false,
+   "family": "deadtree"
+  },
+  "deadtree_4": {
+   "name": "마른 나무",
+   "w": 64,
+   "h": 90,
+   "solid": true,
+   "flat": false,
+   "family": "deadtree"
+  },
+  "bigmush_2": {
+   "name": "거대 버섯",
+   "w": 105,
+   "h": 120,
+   "solid": true,
+   "flat": false,
+   "family": "bigmush"
+  },
+  "bigmush_3": {
+   "name": "거대 버섯",
+   "w": 81,
+   "h": 140,
+   "solid": true,
+   "flat": false,
+   "family": "bigmush"
+  },
+  "bigmush_4": {
+   "name": "거대 버섯",
+   "w": 108,
+   "h": 110,
+   "solid": true,
+   "flat": false,
+   "family": "bigmush"
+  },
+  "glowmush_patch_2": {
+   "name": "빛버섯 무리",
+   "w": 29,
+   "h": 30,
+   "solid": false,
+   "flat": false,
+   "family": "glowmush_patch"
+  },
+  "glowmush_patch_3": {
+   "name": "빛버섯 무리",
+   "w": 31,
+   "h": 28,
+   "solid": false,
+   "flat": false,
+   "family": "glowmush_patch"
+  },
+  "willow_2": {
+   "name": "버드나무",
+   "w": 114,
+   "h": 140,
+   "solid": true,
+   "flat": false,
+   "family": "willow"
+  },
+  "willow_3": {
+   "name": "버드나무",
+   "w": 158,
+   "h": 160,
+   "solid": true,
+   "flat": false,
+   "family": "willow"
+  },
+  "reeds_2": {
+   "name": "부들",
+   "w": 33,
+   "h": 60,
+   "solid": false,
+   "flat": false,
+   "family": "reeds"
+  },
+  "reeds_3": {
+   "name": "부들",
+   "w": 54,
+   "h": 50,
+   "solid": false,
+   "flat": false,
+   "family": "reeds"
+  },
+  "reeds_4": {
+   "name": "부들",
+   "w": 42,
+   "h": 74,
+   "solid": false,
+   "flat": false,
+   "family": "reeds"
+  },
+  "dry_bush_2": {
+   "name": "마른 덤불",
+   "w": 36,
+   "h": 30,
+   "solid": true,
+   "flat": false,
+   "family": "dry_bush"
+  },
+  "dry_bush_3": {
+   "name": "마른 덤불",
+   "w": 43,
+   "h": 40,
+   "solid": true,
+   "flat": false,
+   "family": "dry_bush"
+  },
+  "dry_bush_4": {
+   "name": "마른 덤불",
+   "w": 34,
+   "h": 26,
+   "solid": true,
+   "flat": false,
+   "family": "dry_bush"
+  },
+  "cliff_rock_2": {
+   "name": "바위 절벽",
+   "w": 70,
+   "h": 110,
+   "solid": true,
+   "flat": false,
+   "family": "cliff_rock"
+  },
+  "cliff_rock_3": {
+   "name": "바위 절벽",
+   "w": 145,
+   "h": 120,
+   "solid": true,
+   "flat": false,
+   "family": "cliff_rock"
+  },
+  "cliff_rock_4": {
+   "name": "바위 절벽",
+   "w": 276,
+   "h": 100,
+   "solid": true,
+   "flat": false,
+   "family": "cliff_rock"
+  },
+  "cliff_rock_5": {
+   "name": "바위 절벽",
+   "w": 126,
+   "h": 140,
+   "solid": true,
+   "flat": false,
+   "family": "cliff_rock"
+  },
+  "ore_pile_2": {
+   "name": "광석 더미",
+   "w": 56,
+   "h": 40,
+   "solid": true,
+   "flat": false,
+   "family": "ore_pile"
+  },
+  "stalagmite_2": {
+   "name": "석순",
+   "w": 44,
+   "h": 90,
+   "solid": true,
+   "flat": false,
+   "family": "stalagmite"
+  },
+  "stalagmite_3": {
+   "name": "석순",
+   "w": 52,
+   "h": 60,
+   "solid": true,
+   "flat": false,
+   "family": "stalagmite"
+  },
+  "stalagmite_4": {
+   "name": "석순",
+   "w": 47,
+   "h": 50,
+   "solid": true,
+   "flat": false,
+   "family": "stalagmite"
+  },
+  "stalagmite_5": {
+   "name": "석순",
+   "w": 72,
+   "h": 80,
+   "solid": true,
+   "flat": false,
+   "family": "stalagmite"
+  },
+  "crystal_big_2": {
+   "name": "큰 수정",
+   "w": 76,
+   "h": 120,
+   "solid": true,
+   "flat": false,
+   "family": "crystal_big"
+  },
+  "crystal_big_3": {
+   "name": "큰 수정",
+   "w": 66,
+   "h": 100,
+   "solid": true,
+   "flat": false,
+   "family": "crystal_big"
+  },
+  "crystal_small_2": {
+   "name": "작은 수정",
+   "w": 30,
+   "h": 40,
+   "solid": true,
+   "flat": false,
+   "family": "crystal_small"
+  },
+  "crystal_small_3": {
+   "name": "작은 수정",
+   "w": 24,
+   "h": 36,
+   "solid": true,
+   "flat": false,
+   "family": "crystal_small"
+  },
+  "snow_pine_2": {
+   "name": "눈 소나무",
+   "w": 114,
+   "h": 130,
+   "solid": true,
+   "flat": false,
+   "family": "snow_pine"
+  },
+  "snow_pine_3": {
+   "name": "눈 소나무",
+   "w": 148,
+   "h": 165,
+   "solid": true,
+   "flat": false,
+   "family": "snow_pine"
+  },
+  "snow_pine_4": {
+   "name": "눈 소나무",
+   "w": 73,
+   "h": 110,
+   "solid": true,
+   "flat": false,
+   "family": "snow_pine"
+  },
+  "snow_pine_5": {
+   "name": "눈 소나무",
+   "w": 68,
+   "h": 155,
+   "solid": true,
+   "flat": false,
+   "family": "snow_pine"
+  },
+  "ice_rock_2": {
+   "name": "얼음 바위",
+   "w": 48,
+   "h": 46,
+   "solid": true,
+   "flat": false,
+   "family": "ice_rock"
+  },
+  "ice_rock_3": {
+   "name": "얼음 바위",
+   "w": 34,
+   "h": 70,
+   "solid": true,
+   "flat": false,
+   "family": "ice_rock"
+  },
+  "ice_rock_4": {
+   "name": "얼음 바위",
+   "w": 56,
+   "h": 52,
+   "solid": true,
+   "flat": false,
+   "family": "ice_rock"
+  },
+  "ice_rock_5": {
+   "name": "얼음 바위",
+   "w": 54,
+   "h": 40,
+   "solid": true,
+   "flat": false,
+   "family": "ice_rock"
+  },
+  "frozen_tree_2": {
+   "name": "얼어붙은 나무",
+   "w": 72,
+   "h": 100,
+   "solid": true,
+   "flat": false,
+   "family": "frozen_tree"
+  },
+  "frozen_tree_3": {
+   "name": "얼어붙은 나무",
+   "w": 84,
+   "h": 135,
+   "solid": true,
+   "flat": false,
+   "family": "frozen_tree"
+  },
+  "pillar_broken_2": {
+   "name": "부러진 기둥",
+   "w": 53,
+   "h": 60,
+   "solid": true,
+   "flat": false,
+   "family": "pillar_broken"
+  },
+  "pillar_broken_3": {
+   "name": "부러진 기둥",
+   "w": 42,
+   "h": 85,
+   "solid": true,
+   "flat": false,
+   "family": "pillar_broken"
+  },
+  "pillar_broken_4": {
+   "name": "부러진 기둥",
+   "w": 64,
+   "h": 50,
+   "solid": true,
+   "flat": false,
+   "family": "pillar_broken"
+  },
+  "pillar_broken_5": {
+   "name": "부러진 기둥",
+   "w": 34,
+   "h": 75,
+   "solid": true,
+   "flat": false,
+   "family": "pillar_broken"
+  },
+  "pillar_2": {
+   "name": "돌기둥",
+   "w": 60,
+   "h": 140,
+   "solid": true,
+   "flat": false,
+   "family": "pillar"
+  },
+  "pillar_3": {
+   "name": "돌기둥",
+   "w": 69,
+   "h": 120,
+   "solid": true,
+   "flat": false,
+   "family": "pillar"
+  },
+  "ruin_wall_2": {
+   "name": "무너진 벽",
+   "w": 78,
+   "h": 70,
+   "solid": true,
+   "flat": false,
+   "family": "ruin_wall"
+  },
+  "ruin_wall_3": {
+   "name": "무너진 벽",
+   "w": 70,
+   "h": 90,
+   "solid": true,
+   "flat": false,
+   "family": "ruin_wall"
+  },
+  "ruin_wall_4": {
+   "name": "무너진 벽",
+   "w": 86,
+   "h": 60,
+   "solid": true,
+   "flat": false,
+   "family": "ruin_wall"
+  },
+  "flowerbed_2": {
+   "name": "화단",
+   "w": 40,
+   "h": 38,
+   "solid": false,
+   "flat": false,
+   "family": "flowerbed"
+  },
+  "flowerbed_3": {
+   "name": "화단",
+   "w": 43,
+   "h": 42,
+   "solid": false,
+   "flat": false,
+   "family": "flowerbed"
+  }
+ },
+ "furniture": {
+  "bed": {
+   "name": "침대",
+   "w": 108,
+   "h": 96,
+   "price": 400,
+   "chapter": 1,
+   "flat": false,
+   "wall": false
+  },
+  "table": {
+   "name": "식탁",
+   "w": 112,
+   "h": 84,
+   "price": 300,
+   "chapter": 1,
+   "flat": false,
+   "wall": false
+  },
+  "chair": {
+   "name": "나무 의자",
+   "w": 36,
+   "h": 48,
+   "price": 180,
+   "chapter": 1,
+   "flat": false,
+   "wall": false
+  },
+  "bookshelf": {
+   "name": "책장",
+   "w": 74,
+   "h": 110,
+   "price": 500,
+   "chapter": 1,
+   "flat": false,
+   "wall": false
+  },
+  "plant": {
+   "name": "화분",
+   "w": 50,
+   "h": 56,
+   "price": 120,
+   "chapter": 1,
+   "flat": false,
+   "wall": false
+  },
+  "rug": {
+   "name": "동그란 깔개",
+   "w": 142,
+   "h": 70,
+   "price": 250,
+   "chapter": 1,
+   "flat": true,
+   "wall": false
+  },
+  "shelf": {
+   "name": "컵 선반",
+   "w": 51,
+   "h": 52,
+   "price": 220,
+   "chapter": 2,
+   "flat": false,
+   "wall": true
+  },
+  "hatshelf": {
+   "name": "모자 선반",
+   "w": 66,
+   "h": 52,
+   "price": 260,
+   "chapter": 2,
+   "flat": false,
+   "wall": true
+  },
+  "sofa": {
+   "name": "소파",
+   "w": 98,
+   "h": 70,
+   "price": 900,
+   "chapter": 2,
+   "flat": false,
+   "wall": false
+  },
+  "floor_lamp": {
+   "name": "스탠드",
+   "w": 39,
+   "h": 90,
+   "price": 350,
+   "chapter": 2,
+   "flat": false,
+   "wall": false
+  },
+  "flower_vase": {
+   "name": "꽃병",
+   "w": 26,
+   "h": 44,
+   "price": 200,
+   "chapter": 2,
+   "flat": false,
+   "wall": false
+  },
+  "desk": {
+   "name": "책상",
+   "w": 81,
+   "h": 70,
+   "price": 600,
+   "chapter": 3,
+   "flat": false,
+   "wall": false
+  },
+  "wardrobe": {
+   "name": "옷장",
+   "w": 74,
+   "h": 112,
+   "price": 1200,
+   "chapter": 3,
+   "flat": false,
+   "wall": false
+  },
+  "chest": {
+   "name": "보관 상자",
+   "w": 60,
+   "h": 54,
+   "price": 800,
+   "chapter": 3,
+   "flat": false,
+   "wall": false
+  },
+  "clock": {
+   "name": "벽시계",
+   "w": 44,
+   "h": 46,
+   "price": 450,
+   "chapter": 3,
+   "flat": false,
+   "wall": true
+  },
+  "painting_carrot": {
+   "name": "당근 그림",
+   "w": 46,
+   "h": 50,
+   "price": 500,
+   "chapter": 3,
+   "flat": false,
+   "wall": true
+  },
+  "carpet_red": {
+   "name": "빨간 카펫",
+   "w": 106,
+   "h": 64,
+   "price": 700,
+   "chapter": 4,
+   "flat": true,
+   "wall": false
+  },
+  "carpet_blue": {
+   "name": "파란 카펫",
+   "w": 124,
+   "h": 64,
+   "price": 700,
+   "chapter": 4,
+   "flat": true,
+   "wall": false
+  },
+  "mush_stool": {
+   "name": "버섯 의자",
+   "w": 50,
+   "h": 46,
+   "price": 650,
+   "chapter": 4,
+   "flat": false,
+   "wall": false
+  },
+  "stove": {
+   "name": "화덕",
+   "w": 81,
+   "h": 84,
+   "price": 1500,
+   "chapter": 4,
+   "flat": false,
+   "wall": false
+  },
+  "fireplace": {
+   "name": "벽난로",
+   "w": 104,
+   "h": 100,
+   "price": 2500,
+   "chapter": 5,
+   "flat": false,
+   "wall": false
+  },
+  "fish_tank": {
+   "name": "어항",
+   "w": 50,
+   "h": 60,
+   "price": 1800,
+   "chapter": 5,
+   "flat": false,
+   "wall": false
+  },
+  "carrot_cushion": {
+   "name": "당근 쿠션",
+   "w": 52,
+   "h": 40,
+   "price": 550,
+   "chapter": 5,
+   "flat": false,
+   "wall": false
+  },
+  "gramophone": {
+   "name": "축음기",
+   "w": 50,
+   "h": 70,
+   "price": 3200,
+   "chapter": 6,
+   "flat": false,
+   "wall": false
+  },
+  "trophy_case": {
+   "name": "트로피 장식장",
+   "w": 66,
+   "h": 104,
+   "price": 4000,
+   "chapter": 6,
+   "flat": false,
+   "wall": false
+  },
+  "crystal_lamp": {
+   "name": "수정 등",
+   "w": 39,
+   "h": 64,
+   "price": 3600,
+   "chapter": 7,
+   "flat": false,
+   "wall": false
+  },
+  "snow_doll": {
+   "name": "눈사람 인형",
+   "w": 44,
+   "h": 54,
+   "price": 2400,
+   "chapter": 8,
+   "flat": false,
+   "wall": false
+  },
+  "bunny_doll": {
+   "name": "토끼 인형",
+   "w": 32,
+   "h": 54,
+   "price": 1600,
+   "chapter": 8,
+   "flat": false,
+   "wall": false
+  },
+  "painting_ring": {
+   "name": "고리 그림",
+   "w": 49,
+   "h": 54,
+   "price": 10000,
+   "chapter": 9,
+   "flat": false,
+   "wall": true
+  },
+  "ring_ornament": {
+   "name": "고리 장식",
+   "w": 36,
+   "h": 70,
+   "price": 20000,
+   "chapter": 10,
+   "flat": false,
+   "wall": false
+  }
+ },
+ "nodes": {
+  "carrot_node": {
+   "name": "당근 포기",
+   "w": 40,
+   "h": 36
+  },
+  "weed": {
+   "name": "덩굴풀",
+   "w": 36,
+   "h": 34
+  },
+  "weed_big": {
+   "name": "큰 덩굴풀",
+   "w": 74,
+   "h": 54
+  },
+  "clover_node": {
+   "name": "클로버 무더기",
+   "w": 34,
+   "h": 26
+  },
+  "berry_node": {
+   "name": "숲딸기 덤불",
+   "w": 52,
+   "h": 44
+  },
+  "berry_empty": {
+   "name": "빈 덤불",
+   "w": 57,
+   "h": 44
+  },
+  "mushroom_node": {
+   "name": "버섯 무더기",
+   "w": 34,
+   "h": 30
+  },
+  "herb_node": {
+   "name": "약초 포기",
+   "w": 30,
+   "h": 30
+  },
+  "glow_node": {
+   "name": "빛버섯 포기",
+   "w": 34,
+   "h": 30
+  },
+  "reed_node": {
+   "name": "갈대 포기",
+   "w": 34,
+   "h": 60
+  },
+  "shell_node": {
+   "name": "조개",
+   "w": 30,
+   "h": 20
+  },
+  "branch_node": {
+   "name": "나뭇가지 더미",
+   "w": 54,
+   "h": 26
+  },
+  "drygrass_node": {
+   "name": "마른 풀 포기",
+   "w": 38,
+   "h": 34
+  },
+  "ore_copper": {
+   "name": "구리 광맥",
+   "w": 55,
+   "h": 50
+  },
+  "ore_iron": {
+   "name": "철 광맥",
+   "w": 55,
+   "h": 50
+  },
+  "ore_crystal": {
+   "name": "수정 광맥",
+   "w": 44,
+   "h": 54
+  },
+  "ore_empty": {
+   "name": "캐낸 바위",
+   "w": 54,
+   "h": 40
+  },
+  "snowherb_node": {
+   "name": "눈꽃풀 포기",
+   "w": 38,
+   "h": 28
+  },
+  "ice_node": {
+   "name": "얼음 결정",
+   "w": 38,
+   "h": 44
+  },
+  "pinecone_node": {
+   "name": "솔방울",
+   "w": 28,
+   "h": 20
+  },
+  "soil_hole": {
+   "name": "뽑힌 자리",
+   "w": 32,
+   "h": 14
+  },
+  "beehive": {
+   "name": "벌통",
+   "w": 56,
+   "h": 60
+  }
+ },
+ "items": [
+  "carrot",
+  "clover",
+  "weed_fiber",
+  "jelly_g",
+  "grass_seed",
+  "acorn",
+  "bee_fluff",
+  "honey",
+  "king_jelly",
+  "jelly_p",
+  "mushroom",
+  "spore",
+  "herb",
+  "thorn",
+  "branch",
+  "berry",
+  "glowshroom",
+  "wisp_ember",
+  "toad_oil",
+  "chief_petal",
+  "jelly_b",
+  "reed",
+  "shell",
+  "river_stone",
+  "claw",
+  "reed_tuft",
+  "bat_fur",
+  "catfish_whisker",
+  "dry_grass",
+  "copper",
+  "iron",
+  "pebble_core",
+  "wind_fluff",
+  "dust",
+  "crystal",
+  "scale",
+  "giant_heart",
+  "pine_cone",
+  "snow_herb",
+  "ice_shard",
+  "jelly_s",
+  "ice_wing",
+  "frost_fur",
+  "coal",
+  "bear_tuft",
+  "gear",
+  "shadow_thorn",
+  "bell_shard",
+  "light_dust",
+  "ring_piece",
+  "king_seed",
+  "f_minnow",
+  "f_medaka",
+  "f_crucian",
+  "f_snail",
+  "f_loach",
+  "f_shrimp",
+  "f_carp",
+  "f_goldfish",
+  "f_mooncarp",
+  "f_sweetfish",
+  "f_crayfish",
+  "f_catfish",
+  "f_mandarin",
+  "f_trout",
+  "f_salmon",
+  "f_rainbow",
+  "f_goldcarp",
+  "f_cavefish",
+  "f_glowfish",
+  "f_crystalfish",
+  "f_mudskipper",
+  "f_snakehead",
+  "f_smelt",
+  "f_icecrucian",
+  "f_cherry",
+  "f_lenok",
+  "f_snowtrout",
+  "f_frostcat",
+  "f_lightmedaka",
+  "f_ringfish",
+  "juice",
+  "clover_tea",
+  "acorn_bar",
+  "honey_carrot",
+  "carrot_cake",
+  "honey_tea",
+  "mush_soup",
+  "herb_porridge",
+  "berry_pie",
+  "glow_tea",
+  "grilled_fish",
+  "shrimp_fry",
+  "fish_stew",
+  "salmon_steak",
+  "spicy_stew",
+  "rice_cake",
+  "miner_lunch",
+  "crystal_candy",
+  "pine_soup",
+  "cocoa",
+  "snow_ice",
+  "festival_cake",
+  "ring_feast",
+  "lunch_box",
+  "sword",
+  "sickle",
+  "rod",
+  "pickaxe",
+  "worker_book",
+  "island_map",
+  "flyer",
+  "letter",
+  "old_bell",
+  "herb_note",
+  "antidote",
+  "kid_drawing",
+  "boat_ticket",
+  "lantern",
+  "mill_gear",
+  "rubbing",
+  "supply_box",
+  "drum",
+  "flute",
+  "music_sheet",
+  "ring_key",
+  "guardian_core",
+  "banner",
+  "ring_ribbon",
+  "gem"
+ ],
+ "ui": [
+  "bag",
+  "shop",
+  "closet",
+  "map",
+  "rank",
+  "energy",
+  "exp",
+  "chat",
+  "send",
+  "emote",
+  "pin",
+  "players",
+  "quest",
+  "friends",
+  "mail",
+  "settings",
+  "home",
+  "craft",
+  "cook",
+  "fishbook",
+  "lock",
+  "check",
+  "clock",
+  "arrow",
+  "target",
+  "mark_new",
+  "mark_done",
+  "rank1",
+  "rank2",
+  "rank3",
+  "rank4",
+  "rank5",
+  "e_heart",
+  "e_sweat",
+  "e_anger",
+  "e_music",
+  "e_zzz",
+  "e_sparkle",
+  "fx_hit",
+  "fx_dust",
+  "fx_splash",
+  "fx_leaf",
+  "fx_levelup",
+  "fx_slash",
+  "fx_heal",
+  "fx_bobber",
+  "coin"
+ ],
+ "chars": {
+  "p_white": {
+   "kind": "rabbit",
+   "sheet": "chars/p_white.png",
+   "atlas": "chars/p_white.json"
+  },
+  "p_cream": {
+   "kind": "rabbit",
+   "sheet": "chars/p_cream.png",
+   "atlas": "chars/p_cream.json"
+  },
+  "p_brown": {
+   "kind": "rabbit",
+   "sheet": "chars/p_brown.png",
+   "atlas": "chars/p_brown.json"
+  },
+  "p_gray": {
+   "kind": "rabbit",
+   "sheet": "chars/p_gray.png",
+   "atlas": "chars/p_gray.json"
+  },
+  "p_pink": {
+   "kind": "rabbit",
+   "sheet": "chars/p_pink.png",
+   "atlas": "chars/p_pink.json"
+  },
+  "mongsil": {
+   "kind": "rabbit",
+   "sheet": "chars/mongsil.png",
+   "atlas": "chars/mongsil.json"
+  },
+  "choco": {
+   "kind": "rabbit",
+   "sheet": "chars/choco.png",
+   "atlas": "chars/choco.json"
+  },
+  "somi": {
+   "kind": "rabbit",
+   "sheet": "chars/somi.png",
+   "atlas": "chars/somi.json"
+  },
+  "mocha": {
+   "kind": "rabbit",
+   "sheet": "chars/mocha.png",
+   "atlas": "chars/mocha.json"
+  },
+  "berry": {
+   "kind": "rabbit",
+   "sheet": "chars/berry.png",
+   "atlas": "chars/berry.json"
+  },
+  "kkamang": {
+   "kind": "rabbit",
+   "sheet": "chars/kkamang.png",
+   "atlas": "chars/kkamang.json"
+  },
+  "elder": {
+   "kind": "villager",
+   "sheet": "chars/elder.png",
+   "atlas": "chars/elder.json"
+  },
+  "clerk": {
+   "kind": "villager",
+   "sheet": "chars/clerk.png",
+   "atlas": "chars/clerk.json"
+  },
+  "librarian": {
+   "kind": "villager",
+   "sheet": "chars/librarian.png",
+   "atlas": "chars/librarian.json"
+  },
+  "grocer": {
+   "kind": "villager",
+   "sheet": "chars/grocer.png",
+   "atlas": "chars/grocer.json"
+  },
+  "smith": {
+   "kind": "villager",
+   "sheet": "chars/smith.png",
+   "atlas": "chars/smith.json"
+  },
+  "tailor": {
+   "kind": "villager",
+   "sheet": "chars/tailor.png",
+   "atlas": "chars/tailor.json"
+  },
+  "carpenter": {
+   "kind": "villager",
+   "sheet": "chars/carpenter.png",
+   "atlas": "chars/carpenter.json"
+  },
+  "cafeowner": {
+   "kind": "villager",
+   "sheet": "chars/cafeowner.png",
+   "atlas": "chars/cafeowner.json"
+  },
+  "postman": {
+   "kind": "villager",
+   "sheet": "chars/postman.png",
+   "atlas": "chars/postman.json"
+  },
+  "captain": {
+   "kind": "villager",
+   "sheet": "chars/captain.png",
+   "atlas": "chars/captain.json"
+  },
+  "foreman": {
+   "kind": "villager",
+   "sheet": "chars/foreman.png",
+   "atlas": "chars/foreman.json"
+  },
+  "beekeeper": {
+   "kind": "villager",
+   "sheet": "chars/beekeeper.png",
+   "atlas": "chars/beekeeper.json"
+  },
+  "herbalist": {
+   "kind": "villager",
+   "sheet": "chars/herbalist.png",
+   "atlas": "chars/herbalist.json"
+  },
+  "kid_kong": {
+   "kind": "villager",
+   "sheet": "chars/kid_kong.png",
+   "atlas": "chars/kid_kong.json"
+  },
+  "kid_pat": {
+   "kind": "villager",
+   "sheet": "chars/kid_pat.png",
+   "atlas": "chars/kid_pat.json"
+  },
+  "kid_bam": {
+   "kind": "villager",
+   "sheet": "chars/kid_bam.png",
+   "atlas": "chars/kid_bam.json"
+  },
+  "frog": {
+   "kind": "villager",
+   "sheet": "chars/frog.png",
+   "atlas": "chars/frog.json"
+  },
+  "ferryman": {
+   "kind": "villager",
+   "sheet": "chars/ferryman.png",
+   "atlas": "chars/ferryman.json"
+  },
+  "miner": {
+   "kind": "villager",
+   "sheet": "chars/miner.png",
+   "atlas": "chars/miner.json"
+  },
+  "windkeeper": {
+   "kind": "villager",
+   "sheet": "chars/windkeeper.png",
+   "atlas": "chars/windkeeper.json"
+  },
+  "innkeeper": {
+   "kind": "villager",
+   "sheet": "chars/innkeeper.png",
+   "atlas": "chars/innkeeper.json"
+  },
+  "snowsmith": {
+   "kind": "villager",
+   "sheet": "chars/snowsmith.png",
+   "atlas": "chars/snowsmith.json"
+  },
+  "guardian": {
+   "kind": "villager",
+   "sheet": "chars/guardian.png",
+   "atlas": "chars/guardian.json"
+  },
+  "merchant": {
+   "kind": "villager",
+   "sheet": "chars/merchant.png",
+   "atlas": "chars/merchant.json"
+  },
+  "musician": {
+   "kind": "villager",
+   "sheet": "chars/musician.png",
+   "atlas": "chars/musician.json"
+  },
+  "firefly": {
+   "kind": "villager",
+   "sheet": "chars/firefly.png",
+   "atlas": "chars/firefly.json"
+  }
+ },
+ "monsters": {
+  "slime_g": {
+   "kind": "monster",
+   "sheet": "monsters/slime_g.png",
+   "atlas": "monsters/slime_g.json"
+  },
+  "tumble": {
+   "kind": "monster",
+   "sheet": "monsters/tumble.png",
+   "atlas": "monsters/tumble.json"
+  },
+  "mouse": {
+   "kind": "monster",
+   "sheet": "monsters/mouse.png",
+   "atlas": "monsters/mouse.json"
+  },
+  "bee": {
+   "kind": "monster",
+   "sheet": "monsters/bee.png",
+   "atlas": "monsters/bee.json"
+  },
+  "king_slime": {
+   "kind": "boss",
+   "sheet": "monsters/king_slime.png",
+   "atlas": "monsters/king_slime.json"
+  },
+  "slime_p": {
+   "kind": "monster",
+   "sheet": "monsters/slime_p.png",
+   "atlas": "monsters/slime_p.json"
+  },
+  "shroom": {
+   "kind": "monster",
+   "sheet": "monsters/shroom.png",
+   "atlas": "monsters/shroom.json"
+  },
+  "vine": {
+   "kind": "monster",
+   "sheet": "monsters/vine.png",
+   "atlas": "monsters/vine.json"
+  },
+  "wisp": {
+   "kind": "monster",
+   "sheet": "monsters/wisp.png",
+   "atlas": "monsters/wisp.json"
+  },
+  "toad": {
+   "kind": "monster",
+   "sheet": "monsters/toad.png",
+   "atlas": "monsters/toad.json"
+  },
+  "vine_chief": {
+   "kind": "boss",
+   "sheet": "monsters/vine_chief.png",
+   "atlas": "monsters/vine_chief.json"
+  },
+  "slime_b": {
+   "kind": "monster",
+   "sheet": "monsters/slime_b.png",
+   "atlas": "monsters/slime_b.json"
+  },
+  "crab": {
+   "kind": "monster",
+   "sheet": "monsters/crab.png",
+   "atlas": "monsters/crab.json"
+  },
+  "reedling": {
+   "kind": "monster",
+   "sheet": "monsters/reedling.png",
+   "atlas": "monsters/reedling.json"
+  },
+  "bat": {
+   "kind": "monster",
+   "sheet": "monsters/bat.png",
+   "atlas": "monsters/bat.json"
+  },
+  "catfish": {
+   "kind": "boss",
+   "sheet": "monsters/catfish.png",
+   "atlas": "monsters/catfish.json"
+  },
+  "pebble": {
+   "kind": "monster",
+   "sheet": "monsters/pebble.png",
+   "atlas": "monsters/pebble.json"
+  },
+  "puff": {
+   "kind": "monster",
+   "sheet": "monsters/puff.png",
+   "atlas": "monsters/puff.json"
+  },
+  "whirl": {
+   "kind": "monster",
+   "sheet": "monsters/whirl.png",
+   "atlas": "monsters/whirl.json"
+  },
+  "lizard": {
+   "kind": "monster",
+   "sheet": "monsters/lizard.png",
+   "atlas": "monsters/lizard.json"
+  },
+  "rock_giant": {
+   "kind": "boss",
+   "sheet": "monsters/rock_giant.png",
+   "atlas": "monsters/rock_giant.json"
+  },
+  "slime_s": {
+   "kind": "monster",
+   "sheet": "monsters/slime_s.png",
+   "atlas": "monsters/slime_s.json"
+  },
+  "icebat": {
+   "kind": "monster",
+   "sheet": "monsters/icebat.png",
+   "atlas": "monsters/icebat.json"
+  },
+  "frostpup": {
+   "kind": "monster",
+   "sheet": "monsters/frostpup.png",
+   "atlas": "monsters/frostpup.json"
+  },
+  "snowimp": {
+   "kind": "monster",
+   "sheet": "monsters/snowimp.png",
+   "atlas": "monsters/snowimp.json"
+  },
+  "frost_bear": {
+   "kind": "boss",
+   "sheet": "monsters/frost_bear.png",
+   "atlas": "monsters/frost_bear.json"
+  },
+  "doll": {
+   "kind": "monster",
+   "sheet": "monsters/doll.png",
+   "atlas": "monsters/doll.json"
+  },
+  "shadowvine": {
+   "kind": "monster",
+   "sheet": "monsters/shadowvine.png",
+   "atlas": "monsters/shadowvine.json"
+  },
+  "bell": {
+   "kind": "monster",
+   "sheet": "monsters/bell.png",
+   "atlas": "monsters/bell.json"
+  },
+  "lostlight": {
+   "kind": "monster",
+   "sheet": "monsters/lostlight.png",
+   "atlas": "monsters/lostlight.json"
+  },
+  "vine_king": {
+   "kind": "boss",
+   "sheet": "monsters/vine_king.png",
+   "atlas": "monsters/vine_king.json"
+  }
+ },
+ "portraits": {
+  "size": 160,
+  "emotions": [
+   "idle",
+   "happy",
+   "sad",
+   "surprised",
+   "angry"
+  ],
+  "path": "portraits/<id>_<emotion>.png"
+ },
+ "wear": [
+  "straw_hat",
+  "flower_crown",
+  "red_cap",
+  "head_ribbon",
+  "leaf_hat",
+  "beret",
+  "carrot_hat",
+  "miner_helmet",
+  "earmuffs",
+  "knit_hat",
+  "small_crown",
+  "ring_circlet",
+  "red_scarf",
+  "blue_bandana",
+  "bow_tie",
+  "bell_collar",
+  "flower_lei",
+  "clover_charm",
+  "crystal_pendant",
+  "wool_muffler",
+  "medal",
+  "ring_necklace",
+  "backpack",
+  "fish_basket",
+  "cape",
+  "bee_wings",
+  "ring_wings",
+  "round_glasses",
+  "flower_sticker",
+  "sunglasses"
+ ],
+ "shadows": {
+  "beekeeper": "shadows/beekeeper.png",
+  "berry": "shadows/berry.png",
+  "cafeowner": "shadows/cafeowner.png",
+  "captain": "shadows/captain.png",
+  "carpenter": "shadows/carpenter.png",
+  "choco": "shadows/choco.png",
+  "clerk": "shadows/clerk.png",
+  "elder": "shadows/elder.png",
+  "ferryman": "shadows/ferryman.png",
+  "firefly": "shadows/firefly.png",
+  "foreman": "shadows/foreman.png",
+  "frog": "shadows/frog.png",
+  "grocer": "shadows/grocer.png",
+  "guardian": "shadows/guardian.png",
+  "herbalist": "shadows/herbalist.png",
+  "innkeeper": "shadows/innkeeper.png",
+  "kid_bam": "shadows/kid_bam.png",
+  "kid_kong": "shadows/kid_kong.png",
+  "kid_pat": "shadows/kid_pat.png",
+  "kkamang": "shadows/kkamang.png",
+  "librarian": "shadows/librarian.png",
+  "merchant": "shadows/merchant.png",
+  "miner": "shadows/miner.png",
+  "mocha": "shadows/mocha.png",
+  "mongsil": "shadows/mongsil.png",
+  "musician": "shadows/musician.png",
+  "p_brown": "shadows/p_brown.png",
+  "p_cream": "shadows/p_cream.png",
+  "p_gray": "shadows/p_gray.png",
+  "p_pink": "shadows/p_pink.png",
+  "p_white": "shadows/p_white.png",
+  "postman": "shadows/postman.png",
+  "smith": "shadows/smith.png",
+  "snowsmith": "shadows/snowsmith.png",
+  "somi": "shadows/somi.png",
+  "tailor": "shadows/tailor.png",
+  "windkeeper": "shadows/windkeeper.png",
+  "bat": "shadows/bat.png",
+  "bee": "shadows/bee.png",
+  "bell": "shadows/bell.png",
+  "catfish": "shadows/catfish.png",
+  "crab": "shadows/crab.png",
+  "doll": "shadows/doll.png",
+  "frost_bear": "shadows/frost_bear.png",
+  "frostpup": "shadows/frostpup.png",
+  "icebat": "shadows/icebat.png",
+  "king_slime": "shadows/king_slime.png",
+  "lizard": "shadows/lizard.png",
+  "lostlight": "shadows/lostlight.png",
+  "mouse": "shadows/mouse.png",
+  "pebble": "shadows/pebble.png",
+  "puff": "shadows/puff.png",
+  "reedling": "shadows/reedling.png",
+  "rock_giant": "shadows/rock_giant.png",
+  "shadowvine": "shadows/shadowvine.png",
+  "shroom": "shadows/shroom.png",
+  "slime_b": "shadows/slime_b.png",
+  "slime_g": "shadows/slime_g.png",
+  "slime_p": "shadows/slime_p.png",
+  "slime_s": "shadows/slime_s.png",
+  "snowimp": "shadows/snowimp.png",
+  "toad": "shadows/toad.png",
+  "tumble": "shadows/tumble.png",
+  "vine": "shadows/vine.png",
+  "vine_chief": "shadows/vine_chief.png",
+  "vine_king": "shadows/vine_king.png",
+  "whirl": "shadows/whirl.png",
+  "wisp": "shadows/wisp.png"
+ }
+}

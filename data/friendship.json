@@ -1,0 +1,821 @@
+[
+ {
+  "id": "fr_mongsil_1",
+  "friend": "mongsil",
+  "step": 1,
+  "title": "몽실이의 텃밭",
+  "after": "m110",
+  "objectives": [
+   {
+    "type": "gather",
+    "item": "carrot",
+    "count": 30
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 140,
+   "coins": 50,
+   "stage": "아는 사이"
+  },
+  "beat": "몽실이가 회관 뒤 작은 텃밭을 보여 준다. 같이 당근을 뽑는다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_mongsil_2",
+  "friend": "mongsil",
+  "step": 2,
+  "title": "할머니의 밀짚모자",
+  "after": "m211",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "weed_fiber",
+    "count": 30,
+    "npc": "mongsil"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 190,
+   "coins": 65,
+   "stage": "말동무"
+  },
+  "beat": "낡은 밀짚모자는 할머니가 물려준 것이다. 덩굴 섬유로 해진 데를 기운다.",
+  "minutes": 3
+ },
+ {
+  "id": "fr_mongsil_3",
+  "friend": "mongsil",
+  "step": 3,
+  "title": "비 오는 날",
+  "after": "m410",
+  "objectives": [
+   {
+    "type": "rest",
+    "count": 2
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 390,
+   "coins": 140,
+   "stage": "친구"
+  },
+  "beat": "비가 와서 밭일을 쉰다. 몽실이는 쉬는 날이 제일 좋다고 한다. 예전엔 섬을 떠날까 생각한 적도 있다.",
+  "minutes": 3
+ },
+ {
+  "id": "fr_mongsil_4",
+  "friend": "mongsil",
+  "step": 4,
+  "title": "꿀 당근 나눔",
+  "after": "m510",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "honey_carrot",
+    "count": 5
+   },
+   {
+    "type": "deliver",
+    "item": "honey_carrot",
+    "count": 5,
+    "npc": "mongsil"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 790,
+   "coins": 280,
+   "stage": "단짝"
+  },
+  "beat": "잔치가 끝나고도 나누는 맛을 잊지 못한 몽실이가 꿀 당근을 넉넉히 구워 들판 이웃들에게 돌리자고 한다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_mongsil_5",
+  "friend": "mongsil",
+  "step": 5,
+  "title": "눈밭의 당근",
+  "after": "m810",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "snow_herb",
+    "count": 10,
+    "npc": "mongsil"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1360,
+   "coins": 490,
+   "stage": "평생 친구"
+  },
+  "beat": "눈꽃 마을에서도 밭을 가꿀 수 있을까. 눈꽃풀로 시험해 본다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_mongsil_6",
+  "friend": "mongsil",
+  "step": 6,
+  "title": "다음 해의 씨앗",
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "king_seed",
+    "count": 1,
+    "npc": "mongsil"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 750,
+   "coins": 270,
+   "stage": "한 고리"
+  },
+  "beat": "넝쿨왕의 씨앗을 몽실이의 텃밭에 심는다. 꽃이 핀다.",
+  "minutes": 2
+ },
+ {
+  "id": "fr_choco_1",
+  "friend": "choco",
+  "step": 1,
+  "title": "토벌대 견습",
+  "after": "m207",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "tumble",
+    "count": 20
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 660,
+   "coins": 230,
+   "stage": "아는 사이"
+  },
+  "beat": "초코가 정식 대원이 되려고 연습한다. 같이 풀뭉치를 잡는다.",
+  "minutes": 12
+ },
+ {
+  "id": "fr_choco_2",
+  "friend": "choco",
+  "step": 2,
+  "title": "진 날",
+  "after": "m306",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "slime_p",
+    "count": 30
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1520,
+   "coins": 535,
+   "stage": "말동무"
+  },
+  "beat": "초코가 보라 슬라임에게 당하고 분해한다. 지는 법을 모른다.",
+  "minutes": 17
+ },
+ {
+  "id": "fr_choco_3",
+  "friend": "choco",
+  "step": 3,
+  "title": "대장의 방패",
+  "after": "m409",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "thorn",
+    "count": 20,
+    "npc": "choco"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 2430,
+   "coins": 870,
+   "stage": "친구"
+  },
+  "beat": "든든 대장의 낡은 방패에 가시를 덧대어 선물하려 한다.",
+  "minutes": 20
+ },
+ {
+  "id": "fr_choco_4",
+  "friend": "choco",
+  "step": 4,
+  "title": "쉬는 연습",
+  "after": "m607",
+  "objectives": [
+   {
+    "type": "rest",
+    "count": 2
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 510,
+   "coins": 185,
+   "stage": "단짝"
+  },
+  "beat": "다친 초코가 억지로 쉰다. 쉬는 것도 힘이 든다고 투덜댄다.",
+  "minutes": 3
+ },
+ {
+  "id": "fr_choco_5",
+  "friend": "choco",
+  "step": 5,
+  "title": "정식 대원",
+  "after": "m806",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "frostpup",
+    "count": 40
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 5700,
+   "coins": 2060,
+   "stage": "평생 친구"
+  },
+  "beat": "눈꽃 산에서 대원 시험을 치른다. 주인공이 지켜본다.",
+  "minutes": 23
+ },
+ {
+  "id": "fr_choco_6",
+  "friend": "choco",
+  "step": 6,
+  "title": "승부는 계속",
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "doll",
+    "count": 45
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 7840,
+   "coins": 2835,
+   "stage": "한 고리"
+  },
+  "beat": "축제 뒤에도 초코는 내기를 건다. 이번엔 지면 카페에서 쏘기.",
+  "minutes": 25
+ },
+ {
+  "id": "fr_somi_1",
+  "friend": "somi",
+  "step": 1,
+  "title": "첫 지도",
+  "after": "m201",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "clover",
+    "count": 10,
+    "npc": "somi"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 160,
+   "coins": 55,
+   "stage": "아는 사이"
+  },
+  "beat": "솜뭉치가 삐뚤빼뚤한 첫 지도를 보여 준다. 클로버 즙으로 초록 물감을 만들어 주인공의 토끼굴을 지도에 그려 넣는다.",
+  "minutes": 3
+ },
+ {
+  "id": "fr_somi_2",
+  "friend": "somi",
+  "step": 2,
+  "title": "무서운 숲",
+  "after": "m307",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "shroom",
+    "count": 20
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1000,
+   "coins": 355,
+   "stage": "말동무"
+  },
+  "beat": "숲이 무서워 못 들어가는 솜뭉치와 함께 걷는다.",
+  "minutes": 11
+ },
+ {
+  "id": "fr_somi_3",
+  "friend": "somi",
+  "step": 3,
+  "title": "길을 잃다",
+  "after": "m403",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "w_deep",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 610,
+   "coins": 220,
+   "stage": "친구"
+  },
+  "beat": "깊은 숲에서 둘이 길을 잃는다. 솜뭉치가 별을 보고 길을 찾는다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_somi_4",
+  "friend": "somi",
+  "step": 4,
+  "title": "강의 굽이",
+  "after": "m507",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "r_river",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 880,
+   "coins": 315,
+   "stage": "단짝"
+  },
+  "beat": "강의 굽이를 지도에 그려 넣는다. 뱃사공이 옛 뱃길을 알려 준다.",
+  "minutes": 6
+ },
+ {
+  "id": "fr_somi_5",
+  "friend": "somi",
+  "step": 5,
+  "title": "눈 위의 발자국",
+  "after": "m804",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "s_pass",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1700,
+   "coins": 610,
+   "stage": "평생 친구"
+  },
+  "beat": "눈 위 발자국으로 길을 표시한다. 겁이 줄었다.",
+  "minutes": 7
+ },
+ {
+  "id": "fr_somi_6",
+  "friend": "somi",
+  "step": 6,
+  "title": "고리섬 전도",
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "island_map",
+    "count": 1,
+    "npc": "librarian"
+   }
+  ],
+  "done_at": "spot",
+  "reward": {
+   "exp": 1200,
+   "coins": 435,
+   "stage": "한 고리"
+  },
+  "beat": "완성한 섬 지도를 회관에 건다. 다음 꿈은 섬 바깥 지도다.",
+  "minutes": 4
+ },
+ {
+  "id": "fr_mocha_1",
+  "friend": "mocha",
+  "step": 1,
+  "title": "고리 무늬",
+  "after": "m109",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "weed_fiber",
+    "count": 15,
+    "npc": "mocha"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 110,
+   "coins": 35,
+   "stage": "아는 사이"
+  },
+  "beat": "모카가 덩굴 섬유를 꼬아 고리 모양 책갈피를 만든다. 왜 자꾸 고리 무늬에 눈이 가는지, 어릴 때 읽은 그림책 이야기를 한다.",
+  "minutes": 4
+ },
+ {
+  "id": "fr_mocha_2",
+  "friend": "mocha",
+  "step": 2,
+  "title": "사서의 숙제",
+  "after": "m404",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "glowshroom",
+    "count": 6,
+    "npc": "mocha"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 560,
+   "coins": 200,
+   "stage": "말동무"
+  },
+  "beat": "사서가 낸 숙제를 하느라 밤을 새운다. 빛버섯으로 책을 읽는다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_mocha_3",
+  "friend": "mocha",
+  "step": 3,
+  "title": "틀린 가설",
+  "after": "m508",
+  "objectives": [
+   {
+    "type": "explore",
+    "map": "r_cave",
+    "count": 2
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 730,
+   "coins": 265,
+   "stage": "친구"
+  },
+  "beat": "모카의 가설이 틀렸다. 틀려도 괜찮다는 걸 배운다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_mocha_4",
+  "friend": "mocha",
+  "step": 4,
+  "title": "벽화의 글자",
+  "after": "m705",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "crystal",
+    "count": 8,
+    "npc": "mocha"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1320,
+   "coins": 475,
+   "stage": "단짝"
+  },
+  "beat": "벽화의 옛 글자를 읽으려고 수정으로 돋보기를 만든다.",
+  "minutes": 6
+ },
+ {
+  "id": "fr_mocha_5",
+  "friend": "mocha",
+  "step": 5,
+  "title": "돌이의 수수께끼",
+  "after": "m905",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "gear",
+    "count": 12,
+    "npc": "mocha"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4530,
+   "coins": 1640,
+   "stage": "평생 친구"
+  },
+  "beat": "돌이가 낸 수수께끼를 같이 푼다.",
+  "minutes": 16
+ },
+ {
+  "id": "fr_mocha_6",
+  "friend": "mocha",
+  "step": 6,
+  "title": "고리섬 이야기",
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "flyer",
+    "count": 1,
+    "npc": "mocha"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 750,
+   "coins": 270,
+   "stage": "한 고리"
+  },
+  "beat": "모카가 섬의 이야기를 책으로 쓴다. 2장에서 맡겨 둔 옛 축제 전단을 표지에 붙이고, 첫 장에 주인공 이름을 적는다.",
+  "minutes": 2
+ },
+ {
+  "id": "fr_berry_1",
+  "friend": "berry",
+  "step": 1,
+  "title": "새 메뉴",
+  "after": "m201",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "clover",
+    "count": 15,
+    "npc": "berry"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 270,
+   "coins": 95,
+   "stage": "아는 사이"
+  },
+  "beat": "딸기가 클로버 차를 새 메뉴로 내고 싶어 한다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_berry_2",
+  "friend": "berry",
+  "step": 2,
+  "title": "꿀의 맛",
+  "after": "m206",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "honey",
+    "count": 8,
+    "npc": "berry"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 250,
+   "coins": 85,
+   "stage": "말동무"
+  },
+  "beat": "꿀벌 꽃밭의 꿀로 꿀차를 만든다. 사장님 몰래 연습한다.",
+  "minutes": 4
+ },
+ {
+  "id": "fr_berry_3",
+  "friend": "berry",
+  "step": 3,
+  "title": "실패작",
+  "after": "m406",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "berry_pie",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 610,
+   "coins": 220,
+   "stage": "친구"
+  },
+  "beat": "딸기의 파이가 자꾸 탄다. 같이 다시 굽는다.",
+  "minutes": 5
+ },
+ {
+  "id": "fr_berry_4",
+  "friend": "berry",
+  "step": 4,
+  "title": "잔치의 주방",
+  "after": "m509",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "fish_stew",
+    "count": 3
+   },
+   {
+    "type": "deliver",
+    "item": "fish_stew",
+    "count": 3,
+    "npc": "berry"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1320,
+   "coins": 475,
+   "stage": "단짝"
+  },
+  "beat": "작은 잔치의 주방을 맡은 딸기를 돕는다.",
+  "minutes": 9
+ },
+ {
+  "id": "fr_berry_5",
+  "friend": "berry",
+  "step": 5,
+  "title": "눈꽃 빙수",
+  "after": "m803",
+  "objectives": [
+   {
+    "type": "cook",
+    "item": "snow_ice",
+    "count": 3
+   },
+   {
+    "type": "deliver",
+    "item": "snow_ice",
+    "count": 3,
+    "npc": "berry"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1670,
+   "coins": 605,
+   "stage": "평생 친구"
+  },
+  "beat": "눈꽃 마을에서 빙수를 떠올린다.",
+  "minutes": 7
+ },
+ {
+  "id": "fr_berry_6",
+  "friend": "berry",
+  "step": 6,
+  "title": "딸기의 가게",
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "ring_feast",
+    "count": 1,
+    "npc": "berry"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 4060,
+   "coins": 1470,
+   "stage": "한 고리"
+  },
+  "beat": "딸기가 언젠가 자기 가게를 열겠다고 말한다. 첫 손님은 주인공.",
+  "minutes": 13
+ },
+ {
+  "id": "fr_kkamang_1",
+  "friend": "kkamang",
+  "step": 1,
+  "title": "말 없는 도움",
+  "after": "m409",
+  "objectives": [
+   {
+    "type": "kill",
+    "monster": "toad",
+    "count": 30
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1900,
+   "coins": 680,
+   "stage": "아는 사이"
+  },
+  "beat": "늪에서 까망과 등을 맞대고 싸운다. 그는 고맙다는 말 대신 가 버린다.",
+  "minutes": 15
+ },
+ {
+  "id": "fr_kkamang_2",
+  "friend": "kkamang",
+  "step": 2,
+  "title": "새벽 일터",
+  "after": "m610",
+  "objectives": [
+   {
+    "type": "weed",
+    "count": 60
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1780,
+   "coins": 640,
+   "stage": "말동무"
+  },
+  "beat": "새벽부터 혼자 덩굴을 뽑는 까망 옆에서 말없이 같이 뽑는다.",
+  "minutes": 9
+ },
+ {
+  "id": "fr_kkamang_3",
+  "friend": "kkamang",
+  "step": 3,
+  "title": "쉬는 법",
+  "after": "m707",
+  "objectives": [
+   {
+    "type": "rest",
+    "count": 2
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 680,
+   "coins": 245,
+   "stage": "친구"
+  },
+  "beat": "까망이 처음으로 주스를 끝까지 마신다. 맛이 어떤지 모르겠다고 한다.",
+  "minutes": 3
+ },
+ {
+  "id": "fr_kkamang_4",
+  "friend": "kkamang",
+  "step": 4,
+  "title": "같이 낚시",
+  "after": "m805",
+  "objectives": [
+   {
+    "type": "fish",
+    "count": 30
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 3530,
+   "coins": 1275,
+   "stage": "단짝"
+  },
+  "beat": "얼음 구멍 앞에 나란히 앉는다. 기다리는 게 이런 거냐고 묻는다.",
+  "minutes": 14
+ },
+ {
+  "id": "fr_kkamang_5",
+  "friend": "kkamang",
+  "step": 5,
+  "title": "옛 밭",
+  "after": "m906",
+  "objectives": [
+   {
+    "type": "deliver",
+    "item": "carrot",
+    "count": 30,
+    "npc": "kkamang"
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 2130,
+   "coins": 770,
+   "stage": "평생 친구"
+  },
+  "beat": "가뭄에 버려진 옛 밭에 당근을 다시 심는다.",
+  "minutes": 7
+ },
+ {
+  "id": "fr_kkamang_6",
+  "friend": "kkamang",
+  "step": 6,
+  "title": "쉬는 날",
+  "after": "m1009",
+  "objectives": [
+   {
+    "type": "rest",
+    "count": 3
+   }
+  ],
+  "done_at": "giver",
+  "reward": {
+   "exp": 1210,
+   "coins": 440,
+   "stage": "한 고리"
+  },
+  "beat": "까망이 먼저 쉬자고 한다. 축제 다음 날 카페에 모두 모인다.",
+  "minutes": 4
+ }
+]

@@ -1,0 +1,35 @@
+<main class="page">
+  <header class="topbar">
+    <a class="back" href="/game"><img src="<%= assets %>ui/arrow.png">게임으로</a>
+    <h2><img src="<%= assets %>ui/settings.png">설정</h2>
+    <span class="chip"><img src="<%= assets %>ui/coin.png"><%= rabbit.coins %></span>
+  </header>
+  <section class="box me">
+    <img src="<%= assets %>faces/p_<%= rabbit.fur %>_idle.png" alt="">
+    <div><h3><%= rabbit.name %></h3><p>Lv.<%= rabbit.level %> · 기운 <%= rabbit.energy %> · 물고기 도감 <%= rabbit.fishbook.length %>종</p></div>
+  </section>
+  <section class="box">
+    <h3>이름 · 털 색 바꾸기</h3>
+    <% if (error) { %><p class="error"><%= error %></p><% } %>
+    <form class="stack" method="post" action="/rabbits/me?_method=PUT">
+      <%- include('partials/rabbit_form') %>
+      <button>바꾸기</button>
+    </form>
+  </section>
+  <section class="box">
+    <h3><img src="<%= assets %>ui/friends.png">친구</h3>
+    <% if (!friends.length) { %><p class="dim">아직 친구가 없어요. 몽실이 · 초코 · 솜뭉치 · 모카 · 딸기 · 까망의 부탁을 들어주면 가까워져요.</p><% } %>
+    <% friends.forEach((f) => { %>
+      <div class="row"><img src="<%= assets %>faces/<%= f.id %>_happy.png" alt=""><span><b><%= f.name %></b></span><span class="tag"><%= f.stage %></span></div>
+    <% }) %>
+  </section>
+  <section class="box">
+    <h3>계정</h3>
+    <form method="post" action="/auth/logout"><button class="ghost">로그아웃</button></form>
+    <form class="danger-zone" method="post" action="/rabbits/me?_method=DELETE">
+      <p>탈퇴하면 계정 · 토끼 · 토끼굴 · 방명록이 모두 지워지고 되돌릴 수 없어요.</p>
+      <label class="check"><input type="checkbox" name="sure" value="yes"> 정말 탈퇴할게요</label>
+      <button class="danger">HopTheLoop 탈퇴하기</button>
+    </form>
+  </section>
+</main>

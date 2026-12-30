@@ -1,0 +1,12 @@
+<main class="page">
+  <%- include('partials/top') %>
+  <section class="box">
+    <% if (!clothes.length) { %><p class="dim">가진 옷이 없어요. 마을 옷가게에서 살 수 있어요.</p><% } %>
+    <% clothes.forEach((code) => { const w = wearables[code]; %>
+      <form class="row" method="post" action="/closet/<%= code %>?_method=PUT">
+        <img src="<%= assets %><%= items[code].icon %>" alt=""><span><b><%= w.name %></b></span>
+        <% if (p.wear[w.slot] === code) { %><span class="tag">입는 중</span><button class="ghost">벗기</button><% } else { %><button>입기</button><% } %>
+      </form>
+    <% }) %>
+  </section>
+</main>

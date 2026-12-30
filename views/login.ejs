@@ -1,0 +1,15 @@
+<div class="auth login">
+  <img class="keyart" src="<%= assets %>keyart.jpg" alt="Hop the Loop">
+  <div class="card">
+    <nav class="tabs"><a class="on" href="/login">로그인</a><a href="/signup">가입하기</a></nav>
+    <h1>다시 왔구나!</h1>
+    <p class="sub">고리섬 친구들이 기다리고 있어요</p>
+    <% if (notice) { %><p class="notice"><%= notice %></p><% } %>
+    <% if (error) { %><p class="error"><%= error %></p><% } %>
+    <form method="post" action="/auth/login">
+      <label>아이디<input name="username"></label>
+      <label>비밀번호<input name="password" type="password"></label>
+      <button>로그인</button>
+    </form>
+  </div>
+</div>

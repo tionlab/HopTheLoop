@@ -1,0 +1,70 @@
+{
+ "kinds": [
+  {
+   "kind": "kill",
+   "text": "{target} {n}마리 토벌",
+   "count": [
+    15,
+    30
+   ],
+   "minutes": 9
+  },
+  {
+   "kind": "weed",
+   "text": "덩굴풀 {n}포기 뽑기",
+   "count": [
+    20,
+    40
+   ],
+   "minutes": 5
+  },
+  {
+   "kind": "gather",
+   "text": "{target} {n}개 모으기",
+   "count": [
+    10,
+    20
+   ],
+   "minutes": 5
+  },
+  {
+   "kind": "fish",
+   "text": "물고기 {n}마리 낚기",
+   "count": [
+    8,
+    15
+   ],
+   "minutes": 6
+  },
+  {
+   "kind": "mine",
+   "text": "광맥 {n}번 캐기",
+   "count": [
+    15,
+    30
+   ],
+   "minutes": 6
+  },
+  {
+   "kind": "cook",
+   "text": "{target} {n}개 만들기",
+   "count": [
+    2,
+    4
+   ],
+   "minutes": 6
+  },
+  {
+   "kind": "deliver",
+   "text": "{npc}에게 {target} {n}개 전하기",
+   "count": [
+    5,
+    10
+   ],
+   "minutes": 6
+  }
+ ],
+ "reward": "exp = round(exp_per_minute(level) * minutes * exp_bonus), coins = round(coins_per_minute(level) * minutes)",
+ "exp_per_minute": "(12 + 7 * level) * 2.08",
+ "coins_per_minute": "(3 + 2.3 * level) * 2.08"
+}

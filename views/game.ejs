@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hop the Loop</title>
+  <link rel="stylesheet" href="/css/style.css?v=<%= ver %>">
+</head>
+<body class="game">
+<div id="loading">
+  <div class="dots"><i></i><i></i><i></i></div>
+  <div class="loadbar"><div id="loadBar"></div></div>
+</div>
+
+<div id="screen">
+  <div id="world"></div>
+  <div id="tint"></div>
+
+  <div id="hud">
+    <img id="hudFace" alt="">
+    <div>
+      <b id="lv"></b>
+      <div class="stat"><img src="<%= assets %>ui/energy.png" alt=""><div class="bar energy"><div id="energyBar"></div><span id="energyText"></span></div></div>
+      <div class="stat"><img src="<%= assets %>ui/exp.png" alt=""><div class="bar"><div id="expBar"></div></div></div>
+      <div class="stat"><img src="<%= assets %>ui/coin.png" alt=""><span id="coins"></span></div>
+    </div>
+  </div>
+
+  <div id="quest">
+    <div class="qhead"><img src="<%= assets %>ui/quest.png" alt="">퀘스트</div>
+    <div id="questList"></div>
+  </div>
+
+  <div id="chat">
+    <div id="chatLog"></div>
+    <input id="chatInput" maxlength="60" placeholder="Enter 로 채팅 · 1~6 감정 표시">
+  </div>
+
+  <div id="menu">
+    <button id="bagBtn"><img src="<%= assets %>ui/bag.png" alt="">가방</button>
+    <button id="mapBtn"><img src="<%= assets %>ui/map.png" alt="">지도</button>
+    <a href="/closet"><img src="<%= assets %>ui/closet.png" alt="">옷장</a>
+    <a href="/house"><img src="<%= assets %>ui/home.png" alt="">집</a>
+    <a href="/fishbook"><img src="<%= assets %>ui/fishbook.png" alt="">도감</a>
+    <a href="/mail"><img src="<%= assets %>ui/mail.png" alt="">편지</a>
+    <a href="/ranking"><img src="<%= assets %>ui/rank.png" alt="">랭킹</a>
+    <a href="/rabbits/me"><img src="<%= assets %>ui/settings.png" alt="">설정</a>
+  </div>
+
+  <div id="bag" class="panel" hidden>
+    <div class="phead"><b id="bagTitle">가방</b><button class="close" id="bagClose">닫기</button></div>
+    <div id="bagList"></div>
+    <div id="bagInfo"></div>
+  </div>
+
+  <div id="mapView" class="panel" hidden>
+    <div class="phead"><b id="mapName"></b><button class="close" id="mapClose">닫기</button></div>
+    <div id="mapBox"><img id="mapImg" alt=""><div id="mapDot"></div></div>
+  </div>
+
+  <div id="reel" hidden><div id="reelGreen"></div><div id="reelMark"></div></div>
+
+  <div id="dialog" hidden>
+    <img id="dlgFace" alt="">
+    <div>
+      <b id="dlgName"></b>
+      <p id="dlgText"></p>
+      <a id="dlgShop" class="button" hidden>가게 보기</a>
+    </div>
+  </div>
+
+  <div id="toasts"></div>
+</div>
+<script src="/game/data.js?v=<%= dataVer %>"></script>
+<script src="/js/game.js?v=<%= ver %>"></script>
+</body>
+</html>
